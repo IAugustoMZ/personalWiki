@@ -1,6 +1,6 @@
 # Databricks Certified Machine Learning Practitioner Associate
 
-29 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
+31 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
 
 ## Tópicos cobertos
 
@@ -38,6 +38,8 @@
 - Tuning distribuído: configuração de jobs, grid/random/Bayesian search, Optuna multiobjetivo e multimodelo, Ray Tune e paralelismo
 
 - Ray ecosystem e conceitos do Ray Tune: trainables, search spaces, search algorithms, schedulers, trials e ResultGrid
+- Deployment com Spark: overhead de planejamento e coordenação, throughput versus latência, modelos single-node em DataFrames e inferência nativa com SparkML
+- Inferência com Spark: padrões de batch, streaming e tempo real, `mlflow.pyfunc.spark_udf` para modelos single-node, pipelines SparkML e endpoints de serving
 
 ## Notas
 
@@ -70,11 +72,15 @@
 - `26_dtb_mlpa_04112026.md`
 - `27_dtb_mlpa_05112026.md`
 - `28_dtb_mlpa_09112026.md`
+- `29_dtb_mlpa_11112026.md`
+- `30_dtb_mlpa_13112026.md`
 
 ## Questões de revisão
 
 80 perguntas (20 por nível: `easy`, `medium`, `hard`, `expert`) em [`questions/databricks_mlpa_round1.json`](../../../questions/databricks_mlpa_round1.json), registradas no banco de questões do timesheet.
 
 Rodada 2: mais 80 perguntas (20 por nível) em [`questions/databricks_mlpa_round2.json`](../../../questions/databricks_mlpa_round2.json), registradas no mesmo tópico do timesheet. Total: 160 perguntas.
+
+Rodada 3: mais 120 perguntas aprovadas (30 por nível) em [`questions/databricks_mlpa_round3.json`](../../../questions/databricks_mlpa_round3.json), registradas no tópico 50 do timesheet (IDs 2501–2620). Cada nível inclui 18 perguntas conceituais, 6 de código e 6 de equações. Total: 280 perguntas, 70 por nível.
 
 Voltar para [Databricks Certifications](../README.md).

@@ -37,4 +37,8 @@
 
 As notas vão de `00_def_spkbst_19092025.md` a `33_def_spkbst_06042026.md`.
 
+## Questões de revisão
+
+A [rodada 1](../../../questions/pyspark_kafka_processamento_batch_streaming_round1.json) reúne 80 perguntas aprovadas (20 por nível; 11 conceituais, 5 de código e 4 de equações em cada nível), registradas no tópico 51 do timesheet (*Data Engineering › Fundamentals › PySpark e Kafka: Processamento Batch e Streaming*). Cobrem RDDs e DataFrames, particionamento, janelas e watermarks, checkpointing, arquitetura do Kafka, ACKs e garantias de entrega, KRaft, KSQL e monitoramento. Consulte o [catálogo de questões](../../../questions/README.md) para as outras rodadas.
+
 Voltar para [Formação Engenheiro de Dados](../README.md).

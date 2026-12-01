@@ -1,0 +1,1137 @@
+{
+  "source_folder": "courses/data_engineer_formation/pyspark_kafka_processamento_batch_streaming",
+  "source_round": "round1",
+  "generated_on": "2026-12-01",
+  "status": "registered",
+  "topic": {
+    "subsubcategory_id": 51,
+    "name": "PySpark e Kafka: Processamento Batch e Streaming",
+    "category": "Data Engineering",
+    "subcategory": "Fundamentals"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which statement describes a Spark RDD (Resilient Distributed Dataset)?",
+      "options": {
+        "A": "A mutable table stored on a single driver machine",
+        "B": "An immutable collection of objects split into partitions spread across the cluster",
+        "C": "A Kafka topic replicated across brokers",
+        "D": "A SQL view that disappears when the session ends"
+      },
+      "correct_option": "B",
+      "explanation": "An RDD is Spark's original abstraction: an immutable collection divided into partitions that live on different nodes and are processed in parallel. Because it is immutable, every transformation produces a new RDD, which is also what lets Spark rebuild lost partitions."
+    },
+    {
+      "number": 2,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "In Spark, which of the following operations is an **action** (it triggers execution of the pending transformations)?",
+      "options": {
+        "A": "`map()`",
+        "B": "`filter()`",
+        "C": "`union()`",
+        "D": "`collect()`"
+      },
+      "correct_option": "D",
+      "explanation": "Transformations such as `map`, `filter` and `union` are lazy: they only extend the execution plan. Actions such as `collect`, `count`, `take` and `reduce` return a result to the driver or write output, which forces Spark to run the plan."
+    },
+    {
+      "number": 3,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "After a Kafka consumer has read a message, what normally happens to that message in the topic?",
+      "options": {
+        "A": "It stays in the topic until the configured retention time or size limit is reached",
+        "B": "It is deleted immediately",
+        "C": "It is moved to a dead letter topic",
+        "D": "It is copied to HDFS and removed from the broker"
+      },
+      "correct_option": "A",
+      "explanation": "Kafka does not delete messages on consumption. Messages are retained for a configurable period (or size), so other consumers can read the same data later and consumers can replay history."
+    },
+    {
+      "number": 4,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "In Kafka, within which scope is an offset unique?",
+      "options": {
+        "A": "Across the whole cluster",
+        "B": "Across all topics of a broker",
+        "C": "Within a single partition of a topic",
+        "D": "Across a consumer group only"
+      },
+      "correct_option": "C",
+      "explanation": "An offset is a sequential identifier of a message inside one partition. Different partitions can have the same offset numbers, and each is tracked independently."
+    },
+    {
+      "number": 5,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "What does a producer setting of `acks=all` mean in Kafka?",
+      "options": {
+        "A": "The producer does not wait for any confirmation",
+        "B": "The producer waits for the leader and all in-sync replicas to confirm the write",
+        "C": "Only the leader of the partition confirms the write",
+        "D": "Every consumer in the group must confirm the message"
+      },
+      "correct_option": "B",
+      "explanation": "With `acks=all` (or -1) the write is acknowledged only after the leader and all in-sync replicas have it. This gives the strongest protection against message loss, at the cost of latency."
+    },
+    {
+      "number": 6,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Why is Parquet generally preferred over CSV for analytical workloads on large data?",
+      "options": {
+        "A": "It stores each row as a plain text line for easy reading",
+        "B": "It requires no schema at all",
+        "C": "It can only be read by Spark",
+        "D": "It stores data by column with efficient compression and an embedded schema"
+      },
+      "correct_option": "D",
+      "explanation": "Parquet is a columnar format: queries read only the columns they need, similar values compress well, and the schema travels with the file. CSV is text, uncompressed by default and schema-less."
+    },
+    {
+      "number": 7,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "What does the 'A' (acyclic) in Directed Acyclic Graph (DAG) guarantee for a Spark plan or an Airflow workflow?",
+      "options": {
+        "A": "No task can depend on itself, directly or indirectly, so there are no infinite loops",
+        "B": "Every task runs on a different machine",
+        "C": "Tasks always run strictly one after another",
+        "D": "Tasks never need to be retried"
+      },
+      "correct_option": "A",
+      "explanation": "A DAG flows in one direction and has no cycles, so execution order is well defined and loops are impossible. Independent branches can still run in parallel."
+    },
+    {
+      "number": 8,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "In Kafka, what is the effect of giving messages the same key?",
+      "options": {
+        "A": "They are stored in different topics",
+        "B": "They are delivered only once to all consumers",
+        "C": "Messages with the same key are sent to the same partition",
+        "D": "They are compressed together"
+      },
+      "correct_option": "C",
+      "explanation": "The key is hashed to choose the partition, so related messages land in the same partition and keep their relative order. Without a key, the producer spreads messages across partitions."
+    },
+    {
+      "number": 9,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "What is the main benefit of KRaft in Apache Kafka?",
+      "options": {
+        "A": "It replaces the need for partitions",
+        "B": "Kafka manages its own metadata and no longer depends on an external Zookeeper cluster",
+        "C": "It turns Kafka into an ACID database",
+        "D": "It removes the need for brokers"
+      },
+      "correct_option": "B",
+      "explanation": "KRaft uses the Raft consensus protocol so brokers act as controllers and keep cluster metadata in internal logs. This simplifies deployment and operations compared to running Zookeeper separately."
+    },
+    {
+      "number": 10,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "What is the purpose of a watermark in a Spark streaming query?",
+      "options": {
+        "A": "To encrypt messages in transit",
+        "B": "To choose the Kafka partition of a message",
+        "C": "To compress micro-batches",
+        "D": "To define how long to wait for late data before old state can be dropped"
+      },
+      "correct_option": "D",
+      "explanation": "A watermark sets the tolerated lateness of events. Once the watermark passes a window, Spark can discard its state, freeing memory while still handling out-of-order data within the tolerance."
+    },
+    {
+      "number": 11,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "How does the classic Spark Streaming (DStream) module process a continuous data stream?",
+      "options": {
+        "A": "It splits the stream into small micro-batches, each processed as an RDD",
+        "B": "It processes each record in its own thread with no batching",
+        "C": "It waits for the whole stream to finish before processing",
+        "D": "It stores the whole stream in a SQL table first"
+      },
+      "correct_option": "A",
+      "explanation": "A DStream is a sequence of RDDs, one per micro-batch interval. This lets Spark reuse its batch engine, with parallelism and fault tolerance, for near-real-time workloads."
+    },
+    {
+      "number": 12,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Complete the PySpark line so that a new column `square` is added to the DataFrame:\n\n```python\ndf = df.____('square', col('value') ** 2)\n```",
+      "options": {
+        "A": "addColumn",
+        "B": "select",
+        "C": "withColumn",
+        "D": "setColumn"
+      },
+      "correct_option": "C",
+      "explanation": "`DataFrame.withColumn(colName, col)` adds a new column or replaces an existing one using an expression. It is a lazy DataFrame transformation."
+    },
+    {
+      "number": 13,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Complete the code so that SQL can be run against the DataFrame:\n\n```python\ndf.____('sales')\nspark.sql('SELECT region, SUM(amount) FROM sales GROUP BY region')\n```",
+      "options": {
+        "A": "saveAsTable",
+        "B": "createOrReplaceTempView",
+        "C": "registerKafkaTopic",
+        "D": "persistView"
+      },
+      "correct_option": "B",
+      "explanation": "A DataFrame must be registered as a temporary view before it can be queried with `spark.sql`. The view lives only for the Spark session and is not stored physically."
+    },
+    {
+      "number": 14,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Which Spark property enables automatic adjustment of the ingestion rate in Spark Streaming?\n\n```properties\n____ = true\n```",
+      "options": {
+        "A": "spark.streaming.receiver.maxRate",
+        "B": "spark.task.maxFailures",
+        "C": "spark.dynamicAllocation.enabled",
+        "D": "spark.streaming.backpressure.enabled"
+      },
+      "correct_option": "D",
+      "explanation": "Backpressure adapts the ingestion rate to the observed micro-batch processing time. `receiver.maxRate` is a different setting: a fixed upper limit (rate limiting)."
+    },
+    {
+      "number": 15,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Complete the window specification so that rows are grouped by department and ordered by salary:\n\n```python\nw = Window.____('dept').orderBy('salary')\n```",
+      "options": {
+        "A": "partitionBy",
+        "B": "groupBy",
+        "C": "splitBy",
+        "D": "bucketBy"
+      },
+      "correct_option": "A",
+      "explanation": "A window is defined with `partitionBy` (the groups) and `orderBy` (the ordering inside each group). Functions such as `rank`, `lag` and running sums are then applied `over(w)`."
+    },
+    {
+      "number": 16,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "A consumer should read only messages that arrive after it starts. Complete the configuration:\n\n```python\nconf = {'group.id': 'g1', 'auto.offset.reset': '____'}\n```",
+      "options": {
+        "A": "earliest",
+        "B": "none",
+        "C": "latest",
+        "D": "beginning"
+      },
+      "correct_option": "C",
+      "explanation": "`auto.offset.reset` defines where to start when there is no saved offset: `earliest` reads from the first available message, `latest` only new messages, and `none` raises an error."
+    },
+    {
+      "number": 17,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "A topic has $P = 4$ partitions and a consumer group has $C = 6$ consumers. Since each partition is assigned to at most one consumer of the group, how many consumers are actively reading, given $\\min(C, P)$?",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "10",
+        "D": "2"
+      },
+      "correct_option": "B",
+      "explanation": "Each partition is read by exactly one consumer within a group, so the number of active consumers is $\\min(C,P) = \\min(6,4) = 4$. The other two stay idle until a rebalance."
+    },
+    {
+      "number": 18,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "A pipeline processes $N = 6000$ messages in $t = 30$ seconds. Using $T = N/t$, what is its throughput?",
+      "options": {
+        "A": "20 messages per second",
+        "B": "180000 messages per second",
+        "C": "2000 messages per second",
+        "D": "200 messages per second"
+      },
+      "correct_option": "D",
+      "explanation": "Throughput is volume per unit of time: $6000 / 30 = 200$ messages per second."
+    },
+    {
+      "number": 19,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "A Kafka topic uses replication factor $R = 3$. For high availability each replica must be on a different broker, so the cluster needs $B \\ge R$ brokers. What is the minimum number of brokers?",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "6"
+      },
+      "correct_option": "A",
+      "explanation": "Each copy of a partition must live on a different broker to avoid a single point of failure, so $B \\ge R = 3$."
+    },
+    {
+      "number": 20,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "An RDD has $P = 8$ partitions and the cluster has $C = 8$ CPU cores. Using $\\text{waves} = \\lceil P / C \\rceil$, in how many rounds of tasks is a stage processed?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "1",
+        "D": "64"
+      },
+      "correct_option": "C",
+      "explanation": "Each partition is processed by one task on one core. With as many cores as partitions, all tasks run simultaneously: $\\lceil 8/8 \\rceil = 1$ wave."
+    },
+    {
+      "number": 21,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A DataFrame has 200 partitions and you want 10 before writing files, avoiding a full shuffle. Which call is appropriate?",
+      "options": {
+        "A": "`repartition(10)`, because it never shuffles",
+        "B": "`collect()`, to merge partitions in the driver",
+        "C": "`cache()`, which merges partitions in memory",
+        "D": "`coalesce(10)`, which reduces partitions while minimizing data movement"
+      },
+      "correct_option": "D",
+      "explanation": "`coalesce` is intended to reduce the number of partitions and tries to avoid a full shuffle. `repartition` can increase or decrease the count but always performs a complete shuffle."
+    },
+    {
+      "number": 22,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A producer uses `acks=1`. In which situation can an acknowledged message still be lost?",
+      "options": {
+        "A": "The leader confirms the write and crashes before the followers replicate it",
+        "B": "A consumer reads the message twice",
+        "C": "The topic has more than one partition",
+        "D": "The message has a key"
+      },
+      "correct_option": "A",
+      "explanation": "With `acks=1` only the partition leader confirms. If it fails before replication, the new leader lacks the message even though the producer received an ACK. `acks=all` closes this gap."
+    },
+    {
+      "number": 23,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Kafka's default delivery guarantee is *at least once*. What must the consuming application be prepared for?",
+      "options": {
+        "A": "Lost messages in every failure",
+        "B": "Messages arriving in random order within a partition",
+        "C": "Duplicate messages, for example after a retry or restart",
+        "D": "Messages that are deleted on read"
+      },
+      "correct_option": "C",
+      "explanation": "At-least-once never loses acknowledged messages but may redeliver them. Consumers should be idempotent or deduplicate. Exactly-once needs extra configuration such as Kafka transactions."
+    },
+    {
+      "number": 24,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Which stream join does **not** require a time window, and why?",
+      "options": {
+        "A": "Stream-to-stream, because both sides arrive at the same time",
+        "B": "Stream-to-table, because the table holds current state rather than a time-bounded stream",
+        "C": "Table-to-stream is impossible in KSQL",
+        "D": "None; every join needs a window"
+      },
+      "correct_option": "B",
+      "explanation": "Stream-to-stream joins need a window because events from both streams arrive at different times and must be matched within an interval. A table is a materialized, updatable state, so enrichment needs no window."
+    },
+    {
+      "number": 25,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "In a Zookeeper-based Kafka cluster, Zookeeper becomes unavailable while brokers keep running. What can still work?",
+      "options": {
+        "A": "Creating new topics",
+        "B": "Electing a new leader after a broker failure",
+        "C": "Rebalancing consumer groups",
+        "D": "Producing and consuming on partitions whose leaders were already elected"
+      },
+      "correct_option": "D",
+      "explanation": "Brokers cache metadata, so existing leaders keep serving reads and writes. Operations that need coordination (leader election, topic changes, rebalancing) fail until Zookeeper is back, so stability is only limited."
+    },
+    {
+      "number": 26,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "What is the difference between a tumbling window and a sliding window?",
+      "options": {
+        "A": "Tumbling windows do not overlap; sliding windows overlap and are recomputed every slide interval",
+        "B": "Tumbling windows overlap; sliding windows do not",
+        "C": "Tumbling windows are keyed by user inactivity; sliding windows are fixed",
+        "D": "There is no difference except the name"
+      },
+      "correct_option": "A",
+      "explanation": "A tumbling window splits time into fixed, independent intervals. A sliding window has a length and a slide interval smaller than the length, so windows overlap and one event can belong to several windows."
+    },
+    {
+      "number": 27,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Why does the DataFrame API usually outperform hand-written RDD code?",
+      "options": {
+        "A": "RDDs cannot be distributed",
+        "B": "DataFrames store data only in the driver",
+        "C": "The Catalyst optimizer can plan and optimize the structured operations",
+        "D": "DataFrames avoid shuffles entirely"
+      },
+      "correct_option": "C",
+      "explanation": "DataFrames carry schema and use high-level, declarative operations that Catalyst can optimize automatically. RDDs give fine control but optimization is manual and error-prone."
+    },
+    {
+      "number": 28,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Why should `collect()` be used cautiously on a large dataset?",
+      "options": {
+        "A": "It deletes the source data",
+        "B": "It brings all data to the driver's memory, risking slowness and out-of-memory errors",
+        "C": "It always triggers a shuffle on the cluster only",
+        "D": "It converts the RDD to a Kafka topic"
+      },
+      "correct_option": "B",
+      "explanation": "`collect()` materializes the whole result in the driver. For large data prefer `take`, `count`, `first`, an aggregation or writing to storage."
+    },
+    {
+      "number": 29,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Which statement correctly characterizes Kafka compared with a database?",
+      "options": {
+        "A": "It is a relational database with joins and indexes",
+        "B": "It guarantees ACID transactions across topics by default",
+        "C": "It stores data forever with no configuration",
+        "D": "It is a streaming platform with time/size based retention and no ACID transactions or indexed SQL queries by itself"
+      },
+      "correct_option": "D",
+      "explanation": "Kafka is built for transmitting and processing event streams. Retention is configurable, and advanced querying needs add-ons such as Kafka Streams or KSQL."
+    },
+    {
+      "number": 30,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "What does checkpointing give a Spark streaming query after a failure?",
+      "options": {
+        "A": "It can resume from the last saved state and Kafka offsets instead of reprocessing everything",
+        "B": "It guarantees zero latency",
+        "C": "It removes the need for a Kafka cluster",
+        "D": "It disables retries"
+      },
+      "correct_option": "A",
+      "explanation": "Checkpoints periodically persist progress (offsets) and, for stateful queries, the operator state in resilient storage. After a restart processing continues from the last checkpoint."
+    },
+    {
+      "number": 31,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A team wants to run a job every few seconds, continuously, on events as they arrive. Which tool is a better fit than Apache Airflow?",
+      "options": {
+        "A": "Airflow with a cron schedule every second",
+        "B": "A nightly shell script",
+        "C": "A streaming platform such as Kafka with a stream processor",
+        "D": "Manual execution"
+      },
+      "correct_option": "C",
+      "explanation": "Airflow orchestrates scheduled, dependency-driven batch workflows. Very high frequency or continuous execution is better handled by streaming technology."
+    },
+    {
+      "number": 32,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Complete the Structured Streaming source so it subscribes to the `orders` topic:\n\n```python\n(spark.readStream.format('kafka')\n  .option('kafka.bootstrap.servers', 'broker:9092')\n  .option('____', 'orders')\n  .load())\n```",
+      "options": {
+        "A": "topicName",
+        "B": "subscribe",
+        "C": "consume",
+        "D": "listen"
+      },
+      "correct_option": "B",
+      "explanation": "The Kafka source option `subscribe` selects the topic(s) to read. Other selectors are `subscribePattern` and `assign`."
+    },
+    {
+      "number": 33,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Complete the line that tolerates events up to 10 minutes late:\n\n```python\nevents = df.____('event_time', '10 minutes')\n```",
+      "options": {
+        "A": "withDelay",
+        "B": "setLateness",
+        "C": "toleratedBy",
+        "D": "withWatermark"
+      },
+      "correct_option": "D",
+      "explanation": "`withWatermark(column, delay)` declares how late events may arrive; state older than that can be discarded."
+    },
+    {
+      "number": 34,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Complete the writer so the query can recover after a failure:\n\n```python\nquery = (df.writeStream\n  .format('parquet')\n  .option('____', '/chk/orders')\n  .start('/data/orders'))\n```",
+      "options": {
+        "A": "checkpointLocation",
+        "B": "recoveryPath",
+        "C": "stateDir",
+        "D": "savepoint"
+      },
+      "correct_option": "A",
+      "explanation": "`checkpointLocation` points to a resilient path where offsets and state are stored so the query restarts from where it stopped."
+    },
+    {
+      "number": 35,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Complete the producer configuration to require confirmation from all in-sync replicas:\n\n```python\nproducer = Producer({'bootstrap.servers': 'b1:9092', '____': 'all'})\n```",
+      "options": {
+        "A": "retries",
+        "B": "linger.ms",
+        "C": "acks",
+        "D": "group.id"
+      },
+      "correct_option": "C",
+      "explanation": "The producer parameter `acks` controls how many replicas must confirm a write: 0, 1 or all. `all` gives the strongest durability."
+    },
+    {
+      "number": 36,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Limit how many Kafka records each micro-batch reads:\n\n```python\n.option('____', 10000)\n```",
+      "options": {
+        "A": "maxRate",
+        "B": "maxOffsetsPerTrigger",
+        "C": "batch.size",
+        "D": "fetch.max.bytes"
+      },
+      "correct_option": "B",
+      "explanation": "`maxOffsetsPerTrigger` caps the number of offsets processed per trigger, balancing throughput and latency. `batch.size` is a producer setting and `fetch.max.bytes` a consumer fetch setting."
+    },
+    {
+      "number": 37,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A sliding window has length $w = 10$ minutes and slide $s = 2$ minutes. Using $\\lceil w/s \\rceil$, in how many windows does one event appear?",
+      "options": {
+        "A": "2",
+        "B": "10",
+        "C": "20",
+        "D": "5"
+      },
+      "correct_option": "D",
+      "explanation": "Windows start every 2 minutes and each lasts 10, so an event falls in $\\lceil 10/2 \\rceil = 5$ overlapping windows."
+    },
+    {
+      "number": 38,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A stage has $P = 200$ partitions and the cluster offers $C = 40$ cores. With $\\text{waves} = \\lceil P/C \\rceil$ and equal task durations, how many waves are needed?",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "40",
+        "D": "8000"
+      },
+      "correct_option": "A",
+      "explanation": "40 tasks run at once, so 200 tasks need $\\lceil 200/40 \\rceil = 5$ waves. More cores or fewer partitions change the number of waves."
+    },
+    {
+      "number": 39,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A topic has replication factor $R = 3$. Using that data stays available while at least one replica survives, up to how many brokers holding replicas of a partition can fail ($R-1$)?",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "0"
+      },
+      "correct_option": "C",
+      "explanation": "With 3 copies, any 2 can be lost and one still serves the data: $R - 1 = 2$. Losing all 3 loses the partition."
+    },
+    {
+      "number": 40,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "An autoencoder reconstructs $x=(2,4)$ as $\\hat{x}=(1,6)$. Using $\\text{MSE} = \\frac{1}{n}\\sum_i (x_i-\\hat{x}_i)^2$, what is the reconstruction error?",
+      "options": {
+        "A": "5",
+        "B": "2.5",
+        "C": "1.5",
+        "D": "3"
+      },
+      "correct_option": "B",
+      "explanation": "$((2-1)^2 + (4-6)^2)/2 = (1+4)/2 = 2.5$. An input whose error exceeds a chosen threshold is flagged as anomalous."
+    },
+    {
+      "number": 41,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A topic has 2 partitions and a consumer group is scaled to 3 consumers, but throughput does not improve. Why?",
+      "options": {
+        "A": "Each partition goes to only one consumer in the group, so one consumer stays idle",
+        "B": "Kafka cannot assign more than one consumer per topic",
+        "C": "The third consumer duplicates the work of the first",
+        "D": "Consumer groups work only with replication factor 3"
+      },
+      "correct_option": "A",
+      "explanation": "Parallelism in a group is capped by the number of partitions. To use more consumers, increase the partition count (planning for key ordering) or reduce consumers."
+    },
+    {
+      "number": 42,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "After a `groupBy` on a key, a few tasks run for much longer than the rest. What is the most likely cause and a sensible approach?",
+      "options": {
+        "A": "Too many Kafka brokers; remove brokers",
+        "B": "The DataFrame is cached; unpersist it",
+        "C": "Skewed keys concentrate data in few partitions; rebalance with a better key distribution or partition count",
+        "D": "The driver lacks a watermark"
+      },
+      "correct_option": "C",
+      "explanation": "Hash partitioning sends all rows of a key to one partition, so a hot key creates stragglers. Check partition sizes, change or salt the key, or tune the number of partitions."
+    },
+    {
+      "number": 43,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A producer with `acks=1` loses acknowledged messages when the leader crashes. Which configuration change best prevents this?",
+      "options": {
+        "A": "Increase `linger.ms`",
+        "B": "Use `acks=all` together with `min.insync.replicas` of at least 2",
+        "C": "Switch to `acks=0`",
+        "D": "Lower the number of partitions"
+      },
+      "correct_option": "B",
+      "explanation": "Waiting for the in-sync replicas guarantees the message exists on more than one broker before acknowledgement. `min.insync.replicas` ensures enough replicas are in sync when a write is accepted."
+    },
+    {
+      "number": 44,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A stateful streaming aggregation keeps growing in memory over days. What is the most likely missing piece?",
+      "options": {
+        "A": "More Kafka partitions",
+        "B": "A larger `batch.size`",
+        "C": "A JDBC driver",
+        "D": "A watermark, so old window state can be released"
+      },
+      "correct_option": "D",
+      "explanation": "Without a watermark Spark must keep state for every window forever in case late data arrives. A watermark bounds that state."
+    },
+    {
+      "number": 45,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A consumer commits its offset **before** processing each message and crashes mid-processing. What is the consequence?",
+      "options": {
+        "A": "That message may be skipped (lost), because the committed offset is already past it",
+        "B": "The message is processed twice",
+        "C": "The topic is deleted",
+        "D": "The partition is rebalanced to the producer"
+      },
+      "correct_option": "A",
+      "explanation": "Committing after successful processing yields at-least-once (possible duplicates). Committing before yields at-most-once (possible loss)."
+    },
+    {
+      "number": 46,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "Which windowing strategy best fits grouping a user's clicks into visits separated by periods of inactivity?",
+      "options": {
+        "A": "Tumbling window of fixed size",
+        "B": "Sliding window of fixed size",
+        "C": "Session window, which closes after a gap of inactivity",
+        "D": "No windowing, plain `map`"
+      },
+      "correct_option": "C",
+      "explanation": "Sessions have variable length defined by gaps, so fixed windows split or merge them incorrectly."
+    },
+    {
+      "number": 47,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "In a Zookeeper-based cluster, a broker dies while Zookeeper is also down. What is the expected result for partitions led by that broker?",
+      "options": {
+        "A": "A follower is promoted immediately",
+        "B": "They stay unavailable, because no new leader can be elected",
+        "C": "Consumers read from the producer",
+        "D": "Kafka automatically switches to KRaft"
+      },
+      "correct_option": "B",
+      "explanation": "Leader election needs the coordination service. Until it returns, partitions led by the failed broker are inaccessible. KRaft removes this external dependency."
+    },
+    {
+      "number": 48,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A team wants fast writes of a huge time series with global replication and no single point of failure, and rarely needs joins. Which store fits best?",
+      "options": {
+        "A": "A single relational database with ACID joins",
+        "B": "A CSV file on one server",
+        "C": "An Airflow metadata database",
+        "D": "Apache Cassandra"
+      },
+      "correct_option": "D",
+      "explanation": "Cassandra is a peer-to-peer, column-oriented store with high write throughput, tunable consistency and multi-datacenter replication. It is not meant for complex joins or ad-hoc queries."
+    },
+    {
+      "number": 49,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "Events arrive up to 15 minutes late but the watermark is set to 2 minutes. What happens to the late events?",
+      "options": {
+        "A": "Those later than the watermark are dropped from the windows already closed",
+        "B": "They are always processed correctly",
+        "C": "The query fails with an error",
+        "D": "Spark waits indefinitely"
+      },
+      "correct_option": "A",
+      "explanation": "State older than the watermark is discarded, so very late events cannot update their windows. Increase the tolerance, accepting more memory use."
+    },
+    {
+      "number": 50,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "Why can heavy use of Python UDFs slow a Spark job compared with built-in functions?",
+      "options": {
+        "A": "UDFs always run on the driver",
+        "B": "Built-ins can't use partitions",
+        "C": "Built-in functions are optimized by Spark, while UDFs are opaque to the optimizer and cost extra serialization",
+        "D": "UDFs disable checkpointing"
+      },
+      "correct_option": "C",
+      "explanation": "Built-ins are understood and optimized by Catalyst and run natively. UDFs are black boxes, and Python UDFs also move data between JVM and Python."
+    },
+    {
+      "number": 51,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A KSQL/Kafka Streams stream-to-stream join returns nothing although both topics have matching keys. What is a likely cause?",
+      "options": {
+        "A": "Tables are not supported",
+        "B": "The matching events fall outside the join's time window",
+        "C": "The topics lack replication",
+        "D": "The consumer group has no id"
+      },
+      "correct_option": "B",
+      "explanation": "Stream-stream joins only match events whose timestamps are within the defined window. Increase the window or check event time alignment."
+    },
+    {
+      "number": 52,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Complete the window to order each customer's rows by timestamp:\n\n```python\nw = Window.partitionBy('cust').____('ts')\ndf.withColumn('prev', lag('amount', 1).over(w))\n```",
+      "options": {
+        "A": "sortWithin",
+        "B": "groupBy",
+        "C": "rangeBy",
+        "D": "orderBy"
+      },
+      "correct_option": "D",
+      "explanation": "`lag` needs an ordered window, so `orderBy` is required; otherwise the previous row would be undefined."
+    },
+    {
+      "number": 53,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Complete the streaming deduplication so duplicates by ID are dropped with bounded state:\n\n```python\n(df.withWatermark('ts', '10 minutes')\n   .____('event_id'))\n```",
+      "options": {
+        "A": "dropDuplicates",
+        "B": "distinct",
+        "C": "coalesce",
+        "D": "dropna"
+      },
+      "correct_option": "A",
+      "explanation": "`dropDuplicates` on a key together with a watermark removes duplicates while letting Spark discard old state."
+    },
+    {
+      "number": 54,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Complete the 5-minute event-time grouping:\n\n```python\ndf.groupBy(____(col('ts'), '5 minutes'), 'key').count()\n```",
+      "options": {
+        "A": "bucket",
+        "B": "partition",
+        "C": "window",
+        "D": "trunc_ts"
+      },
+      "correct_option": "C",
+      "explanation": "`pyspark.sql.functions.window(timeColumn, windowDuration)` creates event-time windows for aggregations."
+    },
+    {
+      "number": 55,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "To commit offsets manually only after processing, complete the setting:\n\n```python\nconf = {'group.id': 'g1', 'enable.auto.commit': ____}\n```",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "'earliest'"
+      },
+      "correct_option": "B",
+      "explanation": "With auto commit disabled, the application commits after processing succeeds, avoiding loss at the cost of possible duplicates."
+    },
+    {
+      "number": 56,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Reduce a DataFrame from 200 partitions to 10 without a full shuffle:\n\n```python\ndf = df.____(10)\n```",
+      "options": {
+        "A": "repartition",
+        "B": "explode",
+        "C": "persist",
+        "D": "coalesce"
+      },
+      "correct_option": "D",
+      "explanation": "`coalesce` merges existing partitions, minimizing data movement; `repartition` does a full shuffle."
+    },
+    {
+      "number": 57,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "A topic receives $5\\ \\text{MB/s}$, is retained for 2 days ($172800$ s) and has replication factor $3$. Using $S = \\text{rate} \\times \\text{time} \\times R$, what is the total disk required?",
+      "options": {
+        "A": "About 2.59 TB",
+        "B": "About 0.86 TB",
+        "C": "About 8.6 GB",
+        "D": "About 25.9 TB"
+      },
+      "correct_option": "A",
+      "explanation": "$5 \\times 172800 = 864000$ MB per copy; times 3 is $2{,}592{,}000$ MB, about 2.59 TB."
+    },
+    {
+      "number": 58,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "A consumer has lag $L = 180$ messages, consumes at $50$ msg/s while producers add $20$ msg/s. Using $t = L/(r_c - r_p)$, how long to catch up?",
+      "options": {
+        "A": "3.6 seconds",
+        "B": "9 seconds",
+        "C": "6 seconds",
+        "D": "180 seconds"
+      },
+      "correct_option": "C",
+      "explanation": "The backlog shrinks at $50-20 = 30$ msg/s, so $180/30 = 6$ s."
+    },
+    {
+      "number": 59,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "Adam updates the first moment by $m_t = \\beta_1 m_{t-1} + (1-\\beta_1) g_t$. With $\\beta_1 = 0.9$, $m_{t-1}=0$ and $g_t = 2$, what is $m_t$?",
+      "options": {
+        "A": "1.8",
+        "B": "0.2",
+        "C": "2",
+        "D": "0.9"
+      },
+      "correct_option": "B",
+      "explanation": "$0.9 \\times 0 + 0.1 \\times 2 = 0.2$. The first moment is a moving average of gradients."
+    },
+    {
+      "number": 60,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "A stream reads at most $M = 10000$ offsets per trigger every $\\Delta = 5$ s, while producers emit $3000$ msg/s. At what rate (msg/s) does the backlog change, $r = \\text{arrival} - M/\\Delta$?",
+      "options": {
+        "A": "It shrinks by 1000 msg/s",
+        "B": "It grows by 3000 msg/s",
+        "C": "It stays constant",
+        "D": "It grows by 1000 msg/s"
+      },
+      "correct_option": "D",
+      "explanation": "Capacity is $10000/5 = 2000$ msg/s; arrival is 3000, so the backlog grows by 1000 msg/s."
+    },
+    {
+      "number": 61,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "You must design a payments pipeline that cannot lose or duplicate transactions. Which combination is the most appropriate in Kafka?",
+      "options": {
+        "A": "`acks=0` for speed",
+        "B": "`acks=1` with auto commit",
+        "C": "`acks=all`, idempotent/transactional producer, adequate `min.insync.replicas`, and commits tied to processing",
+        "D": "Single partition without replication"
+      },
+      "correct_option": "C",
+      "explanation": "Exactly-once needs acks from all in-sync replicas, an idempotent or transactional producer, enough replicas, and consumer offsets committed atomically with output. It costs latency and throughput."
+    },
+    {
+      "number": 62,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "An organization with a running Zookeeper-based cluster and a team starting a new cluster ask about KRaft. What is the best recommendation?",
+      "options": {
+        "A": "Migrate everything overnight",
+        "B": "Plan a staged migration for the existing cluster and use KRaft from the start for the new one",
+        "C": "Never use KRaft",
+        "D": "Use Zookeeper for new clusters"
+      },
+      "correct_option": "B",
+      "explanation": "KRaft is the standard for recent versions. New clusters should start with it, while existing ones need a planned, tested migration."
+    },
+    {
+      "number": 63,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Your team already has Spark skills and needs historical batch plus streaming from Kafka with ML. Which is the most defensible choice?",
+      "options": {
+        "A": "Kafka Streams only",
+        "B": "MongoDB only",
+        "C": "Airflow for streaming",
+        "D": "Spark Structured Streaming on Kafka with HDFS/object storage for history"
+      },
+      "correct_option": "D",
+      "explanation": "A single engine for batch and streaming, plus ML libraries, reduces operational complexity. Kafka Streams/KSQL fit Kafka-centric logic without a separate cluster."
+    },
+    {
+      "number": 64,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "For disaster recovery of Kafka across regions, when is active-active preferable to active-passive?",
+      "options": {
+        "A": "When near-zero failover time justifies higher cost and conflict/duplication handling",
+        "B": "When the budget is the only concern",
+        "C": "When clusters are in one rack",
+        "D": "Never"
+      },
+      "correct_option": "A",
+      "explanation": "Active-passive is simpler and cheaper but failover takes time. Active-active gives resilience and capacity but requires handling duplicates, offset translation and conflicts."
+    },
+    {
+      "number": 65,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Consumer lag keeps rising and the number of out-of-sync replicas increases. What is the most useful first investigation?",
+      "options": {
+        "A": "Disable monitoring",
+        "B": "Increase retention to infinity",
+        "C": "Broker/network health and replication latency, then consumer capacity and partitioning",
+        "D": "Remove all consumers"
+      },
+      "correct_option": "C",
+      "explanation": "Rising OSR hints at connectivity or broker problems; lag may be a downstream effect. Correlate broker metrics, network, and consumer throughput."
+    },
+    {
+      "number": 66,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "You must choose the number of partitions for a new high-volume topic whose messages require per-key ordering. What is the best reasoning?",
+      "options": {
+        "A": "Use one partition always",
+        "B": "Size for target throughput and consumer parallelism with headroom, because repartitioning later changes key-to-partition mapping",
+        "C": "Use as many as possible regardless of cost",
+        "D": "Choose randomly"
+      },
+      "correct_option": "B",
+      "explanation": "Partitions bound parallelism but add overhead. Increasing them later remaps keys and breaks ordering for existing keys."
+    },
+    {
+      "number": 67,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Producers need to add a field to events without breaking existing consumers. What is the strategy?",
+      "options": {
+        "A": "Rename fields freely",
+        "B": "Stop all consumers first",
+        "C": "Send JSON without schema",
+        "D": "Use a Schema Registry with a compatibility mode (e.g. backward) and evolve schemas through it"
+      },
+      "correct_option": "D",
+      "explanation": "A registry versions schemas and validates compatibility, allowing independent evolution of producers and consumers."
+    },
+    {
+      "number": 68,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "An autoencoder-based anomaly detector uses a reconstruction-error threshold. What governance practice matters most?",
+      "options": {
+        "A": "Document the threshold decision, monitor drift and revisit it, since it affects the business",
+        "B": "Hardcode it silently",
+        "C": "Set it to 0",
+        "D": "Use the training loss only"
+      },
+      "correct_option": "A",
+      "explanation": "Thresholds are hyperparameters with business impact (false alarms vs misses) and should be documented and reviewed as data shifts."
+    },
+    {
+      "number": 69,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "How should HDFS, Spark and Kafka be positioned in a unified architecture?",
+      "options": {
+        "A": "Kafka as the only database",
+        "B": "HDFS for message delivery",
+        "C": "Kafka for real-time ingestion, Spark for processing, HDFS as durable historical storage",
+        "D": "Spark as storage"
+      },
+      "correct_option": "C",
+      "explanation": "Each tool covers a different concern: ingestion/backbone, compute, persistent storage. Combining them supports real-time and batch."
+    },
+    {
+      "number": 70,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Which workload is the poorest fit for Apache Cassandra?",
+      "options": {
+        "A": "High-rate IoT writes",
+        "B": "Ad-hoc analytics with complex joins and ACID transactions",
+        "C": "Globally replicated profiles",
+        "D": "Low-latency catalogs"
+      },
+      "correct_option": "B",
+      "explanation": "Cassandra favors known query patterns and scale. Complex joins and strong transactions are better served by relational or analytical warehouses."
+    },
+    {
+      "number": 71,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "You add brokers to an overloaded cluster. What should you do to actually relieve the load?",
+      "options": {
+        "A": "Nothing; load moves automatically in all cases",
+        "B": "Delete topics",
+        "C": "Lower the replication factor to 0",
+        "D": "Reassign partitions to the new brokers, keep RF ≤ brokers, and monitor balance afterwards"
+      },
+      "correct_option": "D",
+      "explanation": "New brokers hold no existing partitions until they are redistributed. Verify balance, replication layout and metrics after expansion."
+    },
+    {
+      "number": 72,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Complete the producer settings for strong durability:\n\n```properties\nacks=____\nenable.idempotence=true\nmin.insync.replicas=2\n```",
+      "options": {
+        "A": "all",
+        "B": "0",
+        "C": "1",
+        "D": "none"
+      },
+      "correct_option": "A",
+      "explanation": "`acks=all` plus idempotence and `min.insync.replicas` gives strong durability without duplicates from retries."
+    },
+    {
+      "number": 73,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "To replay a topic's full history in a new streaming query, complete:\n\n```python\n.option('startingOffsets', '____')\n```",
+      "options": {
+        "A": "latest",
+        "B": "committed",
+        "C": "earliest",
+        "D": "none"
+      },
+      "correct_option": "C",
+      "explanation": "`earliest` starts from the first available offset; `latest` only reads new data. It applies when there is no checkpoint."
+    },
+    {
+      "number": 74,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Make each micro-batch write idempotent by completing:\n\n```python\n(df.writeStream.____(write_batch)\n   .option('checkpointLocation', '/chk/x').start())\n```",
+      "options": {
+        "A": "foreachRow",
+        "B": "foreachBatch",
+        "C": "mapBatch",
+        "D": "sinkEach"
+      },
+      "correct_option": "B",
+      "explanation": "`foreachBatch` gives access to each micro-batch DataFrame and its id, enabling idempotent writes."
+    },
+    {
+      "number": 75,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Create a topic with 6 partitions replicated 3 times:\n\n```bash\nkafka-topics.sh --create --topic t --partitions 6 --____ 3\n```",
+      "options": {
+        "A": "replicas",
+        "B": "copies",
+        "C": "redundancy",
+        "D": "replication-factor"
+      },
+      "correct_option": "D",
+      "explanation": "`--replication-factor` sets the number of copies per partition."
+    },
+    {
+      "number": 76,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Complete the KSQL stream-stream join with a time bound:\n\n```sql\nSELECT * FROM clicks c\n  JOIN views v ____ 5 MINUTES ON c.id = v.id;\n```",
+      "options": {
+        "A": "WITHIN",
+        "B": "DURING",
+        "C": "LIMIT",
+        "D": "WINDOW"
+      },
+      "correct_option": "A",
+      "explanation": "Stream-stream joins require a `WITHIN` interval defining how far apart matching events may be."
+    },
+    {
+      "number": 77,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "Target ingest is $100$ MB/s; a producer can push $10$ MB/s per partition and a consumer read $20$ MB/s per partition. Using $P \\ge \\max(T/p, T/c)$, what is the minimum partition count?",
+      "options": {
+        "A": "5",
+        "B": "20",
+        "C": "10",
+        "D": "2"
+      },
+      "correct_option": "C",
+      "explanation": "$\\max(100/10, 100/20) = \\max(10,5) = 10$. The slowest side defines the minimum."
+    },
+    {
+      "number": 78,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "A topic has $R=3$ and `min.insync.replicas` $= 2$ with `acks=all`. Writes remain possible with how many replicas down ($R - m$)?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "0",
+        "D": "3"
+      },
+      "correct_option": "B",
+      "explanation": "$3-2 = 1$. If two replicas are down, writes are rejected."
+    },
+    {
+      "number": 79,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "A stream receives $45000$ msg/s but the job processes $36000$ msg/s with a $10$ s batch. How many records pile up per batch ($(\\lambda - \\mu)\\cdot \\Delta$)?",
+      "options": {
+        "A": "9000",
+        "B": "450000",
+        "C": "0",
+        "D": "90000"
+      },
+      "correct_option": "D",
+      "explanation": "$(45000-36000) \\times 10 = 90000$ per batch, so the job is unstable."
+    },
+    {
+      "number": 80,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "Reconstruction errors have $\\mu=0.04$ and $\\sigma=0.01$. With threshold $\\tau = \\mu + k\\sigma$ and $k=3$, what is $\\tau$?",
+      "options": {
+        "A": "0.07",
+        "B": "0.043",
+        "C": "0.13",
+        "D": "0.01"
+      },
+      "correct_option": "A",
+      "explanation": "$0.04 + 3\\times 0.01 = 0.07$."
+    }
+  ],
+  "approved_by": "i.augustomz",
+  "approved_on": "2026-12-01",
+  "category_confirmed_on": "2026-12-01"
+}
