@@ -36,6 +36,7 @@
 | [`databricks_mlpa_round1.json`](databricks_mlpa_round1.json) | Databricks ML Practitioner Associate, rodada 1 (80 perguntas, 20 por nível) | [Databricks ML Practitioner](../certifications/databricks/machine_learning_practitioner_associate/README.md) |
 | [`databricks_mlpa_round2.json`](databricks_mlpa_round2.json) | Databricks ML Practitioner Associate, rodada 2 (80 perguntas, 20 por nível) | [Databricks ML Practitioner](../certifications/databricks/machine_learning_practitioner_associate/README.md) |
 | [`databricks_mlpa_round3.json`](databricks_mlpa_round3.json) | Databricks ML Practitioner Associate, rodada 3 (120 perguntas aprovadas e registradas, 30 por nível) | [Databricks ML Practitioner](../certifications/databricks/machine_learning_practitioner_associate/README.md) |
+| [`pyspark_kafka_processamento_batch_streaming_round1.json`](pyspark_kafka_processamento_batch_streaming_round1.json) | PySpark e Kafka: processamento batch e streaming, rodada 1 (80 perguntas aprovadas e registradas, 20 por nível) | [PySpark e Kafka](../courses/data_engineer_formation/pyspark_kafka_processamento_batch_streaming/README.md) |
 
 ## Validação
 

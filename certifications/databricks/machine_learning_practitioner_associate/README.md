@@ -1,6 +1,6 @@
 # Databricks Certified Machine Learning Practitioner Associate
 
-30 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
+31 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
 
 ## Tópicos cobertos
 
@@ -39,6 +39,7 @@
 
 - Ray ecosystem e conceitos do Ray Tune: trainables, search spaces, search algorithms, schedulers, trials e ResultGrid
 - Deployment com Spark: overhead de planejamento e coordenação, throughput versus latência, modelos single-node em DataFrames e inferência nativa com SparkML
+- Inferência com Spark: padrões de batch, streaming e tempo real, `mlflow.pyfunc.spark_udf` para modelos single-node, pipelines SparkML e endpoints de serving
 
 ## Notas
 
@@ -72,6 +73,7 @@
 - `27_dtb_mlpa_05112026.md`
 - `28_dtb_mlpa_09112026.md`
 - `29_dtb_mlpa_11112026.md`
+- `30_dtb_mlpa_13112026.md`
 
 ## Questões de revisão
 
