@@ -1,0 +1,319 @@
+{
+  "source_folder": "courses/data_engineer_formation/armazenamento_gestao_dados_datalake_datalakehouse",
+  "source_round": "round1",
+  "generated_on": "2026-12-02",
+  "category_confirmed_on": "2026-12-02",
+  "status": "registered",
+  "topic": {
+    "subsubcategory_id": 52,
+    "name": "Armazenamento e Gestão de Dados com Datalake e Datalakehouse",
+    "category": "Data Engineering",
+    "subcategory": "Data Storage"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which layer of a medallion architecture keeps records exactly as they were extracted from the source systems, including inconsistent ones?",
+      "options": {
+        "A": "Silver (cleaned data)",
+        "B": "Gold (curated data)",
+        "C": "Bronze (raw data)",
+        "D": "Metadata layer"
+      },
+      "correct_option": "C",
+      "explanation": "The raw layer preserves original records, errors included, so they can be audited or reprocessed later."
+    },
+    {
+      "number": 2,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "In ACID transactions, what does atomicity guarantee?",
+      "options": {
+        "A": "Each transaction completes in full or has no effect",
+        "B": "Data is always encrypted at rest",
+        "C": "Queries run in parallel across executors",
+        "D": "Every table keeps its full version history"
+      },
+      "correct_option": "A",
+      "explanation": "Atomicity makes a transaction all-or-nothing, so partially written data is never visible to readers."
+    },
+    {
+      "number": 3,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which access control model grants permissions to roles or groups instead of to each individual user?",
+      "options": {
+        "A": "WORM (write once, read many)",
+        "B": "RBAC (role-based access control)",
+        "C": "ELT (extract, load, transform)",
+        "D": "Presto distributed query"
+      },
+      "correct_option": "B",
+      "explanation": "Role-based access control assigns permissions to roles, and users inherit them through role membership."
+    },
+    {
+      "number": 4,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Complete the Delta Lake call that removes the rows matching a condition.\n\n```python\ndelta_table.____(condition=\"id = 1\")\n```",
+      "options": {
+        "A": "delete",
+        "B": "remove",
+        "C": "drop",
+        "D": "truncate"
+      },
+      "correct_option": "A",
+      "explanation": "The DeltaTable API exposes delete(condition) to remove matching rows. The other names are not methods of that API."
+    },
+    {
+      "number": 5,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "Object storage costs USD 0.023 per GB per month. Using 1 TB = 1,000 GB, what is the monthly cost of storing 10 TB? Use $\\text{cost} = \\text{price} \\times \\text{GB}$.",
+      "options": {
+        "A": "USD 230",
+        "B": "USD 2,300",
+        "C": "USD 23",
+        "D": "USD 0.23"
+      },
+      "correct_option": "A",
+      "explanation": "10 TB is 10,000 GB, and 0.023 × 10,000 = 230, so the monthly cost is USD 230."
+    },
+    {
+      "number": 6,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A company stores years of raw logs in cheap object storage, but analysts cannot tell which datasets exist, who owns them, or whether they can be trusted. Which missing component would address this most directly?",
+      "options": {
+        "A": "Faster network links",
+        "B": "Real-time ingestion",
+        "C": "A larger number of executors",
+        "D": "A data catalog with metadata and governance"
+      },
+      "correct_option": "D",
+      "explanation": "Without cataloguing, metadata and ownership, a lake turns into a data swamp: the data exists but cannot be found or trusted."
+    },
+    {
+      "number": 7,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A pipeline must add today's new rows to an existing Delta table and keep every earlier row. Which write mode fits?",
+      "options": {
+        "A": "overwrite",
+        "B": "errorifexists",
+        "C": "ignore",
+        "D": "append"
+      },
+      "correct_option": "D",
+      "explanation": "Append adds the new rows and keeps existing data. Overwrite would replace the table and remove the earlier rows."
+    },
+    {
+      "number": 8,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "An incremental sync in append-with-deduplication mode writes repeated changes to a destination table. Which state should the destination hold for each record?",
+      "options": {
+        "A": "Every version ever received, in arrival order",
+        "B": "Only the first version ever received",
+        "C": "One deduplicated, most recent version per primary key",
+        "D": "Only records that were deleted at the source"
+      },
+      "correct_option": "C",
+      "explanation": "Deduplication collapses repeated copies so each primary key appears once, normally with its latest state."
+    },
+    {
+      "number": 9,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Complete the write that replaces all existing data in a Delta table at a path.\n\n```python\ndf.write.format(\"delta\").mode(\"____\").save(\"/mnt/gold/sales\")\n```",
+      "options": {
+        "A": "append",
+        "B": "update",
+        "C": "overwrite",
+        "D": "ignore"
+      },
+      "correct_option": "C",
+      "explanation": "Overwrite replaces the table contents. Append keeps them, ignore skips the write when data already exists, and update is not a DataFrame write mode."
+    },
+    {
+      "number": 10,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A project costs USD 80,000 and returns USD 100,000 in benefits. Using $\\text{ROI} = \\dfrac{\\text{Benefits} - \\text{Costs}}{\\text{Costs}}$, what is its return on investment?",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "80%",
+        "D": "125%"
+      },
+      "correct_option": "B",
+      "explanation": "(100,000 − 80,000) / 80,000 = 0.25, which is a 25% return."
+    },
+    {
+      "number": 11,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A gold table showed wrong totals after a faulty job overwrote it yesterday. Which Delta feature lets the team inspect the earlier state of the table and restore it?",
+      "options": {
+        "A": "Z-ordering",
+        "B": "Broadcast joins",
+        "C": "Schema evolution",
+        "D": "Table version history (time travel)"
+      },
+      "correct_option": "D",
+      "explanation": "Delta records every commit in its transaction log, so earlier versions of the table can be queried and restored."
+    },
+    {
+      "number": 12,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A team needs ACID updates on the same stored files, SQL analytics for BI, and machine learning on raw unstructured files, all without copying data between systems. Which architecture fits best?",
+      "options": {
+        "A": "A traditional data warehouse only",
+        "B": "A plain data lake only",
+        "C": "A lakehouse",
+        "D": "Flat CSV exports on a shared folder"
+      },
+      "correct_option": "C",
+      "explanation": "A lakehouse combines low-cost open storage for raw and unstructured data with transactional guarantees and analytics management on the same data."
+    },
+    {
+      "number": 13,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "A job writes a DataFrame that contains a new column into an existing Delta table and fails with a schema mismatch. Complete the write option that lets the table adopt the new column.\n\n```python\n(df.write.format(\"delta\")\n    .mode(\"append\")\n    .option(\"____\", \"true\")\n    .save(path))\n```",
+      "options": {
+        "A": "mergeSchema",
+        "B": "inferSchema",
+        "C": "header",
+        "D": "multiLine"
+      },
+      "correct_option": "A",
+      "explanation": "mergeSchema lets a Delta write add new columns to the table schema. inferSchema, header and multiLine are reader options for other file formats."
+    },
+    {
+      "number": 14,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A first-year plan shows a total cost of USD 195,000 for a platform handling 10 TB, and USD 245,000 for a platform handling 100 TB. Which conclusion is best supported?",
+      "options": {
+        "A": "The 100 TB platform costs less per TB",
+        "B": "The 100 TB platform costs more in total but less per TB",
+        "C": "The cost per TB is identical in both cases",
+        "D": "Total cost alone decides which platform is better"
+      },
+      "correct_option": "B",
+      "explanation": "Per TB, 195,000 / 10 = 19,500 and 245,000 / 100 = 2,450. Scale lowers the unit cost while the total rises."
+    },
+    {
+      "number": 15,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "A design has a base annual cost of USD 100,000, must include 15% tax, and is spread over 10 TB. Using $\\text{cost per TB} = \\dfrac{1.15 \\times C_{base}}{V}$, what is the cost per TB?",
+      "options": {
+        "A": "USD 9,500",
+        "B": "USD 10,000",
+        "C": "USD 11,500",
+        "D": "USD 15,000"
+      },
+      "correct_option": "C",
+      "explanation": "1.15 × 100,000 = 115,000, and 115,000 / 10 = 11,500 per TB."
+    },
+    {
+      "number": 16,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A regulated company must honour erasure requests across its lakehouse tables. Which strategy best meets the requirement?",
+      "options": {
+        "A": "Copy the data monthly into a new bucket",
+        "B": "Encrypt the bucket and keep all data",
+        "C": "Turn off table versioning so old files are never kept",
+        "D": "Delete the rows with a Delta DELETE, then VACUUM past the retention window"
+      },
+      "correct_option": "D",
+      "explanation": "DELETE removes the rows from the current version, but older files remain until VACUUM removes them after the retention period. Both steps are needed for physical removal."
+    },
+    {
+      "number": 17,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "An on-premises data lake must move to the cloud with minimal downtime for its consumers. Which sequence is the strongest plan?",
+      "options": {
+        "A": "Shut down the source, then copy everything",
+        "B": "Run an initial bulk copy, sync incremental changes while both systems run, validate, then cut over",
+        "C": "Rewrite every pipeline before moving any data",
+        "D": "Move only the dashboards and leave the data behind"
+      },
+      "correct_option": "B",
+      "explanation": "Bulk copy followed by incremental sync keeps both sides current, and validation before cutover lowers the risk of switching to incomplete data."
+    },
+    {
+      "number": 18,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Complete the decorator that declares a materialized table in a declarative Delta Live Tables pipeline.\n\n```python\n@____\ndef gold_sales():\n    return spark.table(\"silver_sales\").groupBy(\"region\").count()\n```",
+      "options": {
+        "A": "dlt.table",
+        "B": "spark.cache",
+        "C": "delta.optimize",
+        "D": "mlflow.pyfunc"
+      },
+      "correct_option": "A",
+      "explanation": "dlt.table registers the function's result as a pipeline table managed by Delta Live Tables. The other options are not table-declaring decorators."
+    },
+    {
+      "number": 19,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "On-premises hardware costs USD 35,000 and is amortised over 5 years, plus USD 20,000 of operating cost per year. Using $C_{\\text{on-prem}} = \\dfrac{\\text{CAPEX}}{Y} + \\text{OPEX}$, the cloud option costs USD 60,000 per year. Which judgment is best?",
+      "options": {
+        "A": "Cloud is cheaper by USD 33,000 per year",
+        "B": "Both cost the same once tax is included",
+        "C": "On-premises is cheaper by USD 33,000 per year on these numbers alone, but staff, power and upgrade costs are still missing",
+        "D": "On-premises is never cheaper than cloud"
+      },
+      "correct_option": "C",
+      "explanation": "The formula gives USD 27,000 per year on-premises against USD 60,000 in the cloud. Excluding staffing, power and maintenance makes the comparison incomplete, so the decision needs a total cost of ownership."
+    },
+    {
+      "number": 20,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Analysts must see customer records with personal identifiers masked, while data engineers see raw values, all within one governed lakehouse. Which design is best?",
+      "options": {
+        "A": "Maintain a separate masked copy of the table for analysts",
+        "B": "Apply column-level masking or row filters in the governance layer, driven by group membership",
+        "C": "Share one administrator login with both teams",
+        "D": "Mask the values separately in each dashboard"
+      },
+      "correct_option": "B",
+      "explanation": "Policy-based masking enforces one source of truth, and what each user sees follows their role, without duplicating data or relying on each consumer to mask it."
+    }
+  ],
+  "approved_by": "user",
+  "approved_on": "2026-12-02",
+  "registered_question_ids": [
+    2701,
+    2702,
+    2703,
+    2704,
+    2705,
+    2706,
+    2707,
+    2708,
+    2709,
+    2710,
+    2711,
+    2712,
+    2713,
+    2714,
+    2715,
+    2716,
+    2717,
+    2718,
+    2719,
+    2720
+  ]
+}
