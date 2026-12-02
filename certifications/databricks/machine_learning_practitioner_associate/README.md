@@ -74,6 +74,7 @@
 - `28_dtb_mlpa_09112026.md`
 - `29_dtb_mlpa_11112026.md`
 - `30_dtb_mlpa_13112026.md`
+- `31_dtb_mlpa_17112026.md`
 
 ## Questões de revisão
 
