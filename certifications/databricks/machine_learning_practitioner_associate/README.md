@@ -1,6 +1,6 @@
 # Databricks Certified Machine Learning Practitioner Associate
 
-31 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
+32 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
 
 ## Tópicos cobertos
 
@@ -75,6 +75,7 @@
 - `29_dtb_mlpa_11112026.md`
 - `30_dtb_mlpa_13112026.md`
 - `31_dtb_mlpa_17112026.md`
+- `32_dtb_mlpa_18112026.md`
 
 ## Questões de revisão
 
