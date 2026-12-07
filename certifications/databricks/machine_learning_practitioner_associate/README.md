@@ -89,4 +89,6 @@ Rodada 2: mais 80 perguntas (20 por nível) em [`questions/databricks_mlpa_round
 
 Rodada 3: mais 120 perguntas aprovadas (30 por nível) em [`questions/databricks_mlpa_round3.json`](../../../questions/databricks_mlpa_round3.json), registradas no tópico 50 do timesheet (IDs 2501–2620). Cada nível inclui 18 perguntas conceituais, 6 de código e 6 de equações. Total: 280 perguntas, 70 por nível.
 
+Rodada 4: mais 40 perguntas aprovadas (10 por nível) em [`questions/databricks_mlpa_round4.json`](../../../questions/databricks_mlpa_round4.json), registradas no tópico 50 do timesheet (IDs 2721–2760). Cada nível inclui 6 perguntas conceituais, 2 de código e 2 de equações. Total: 320 perguntas, 80 por nível.
+
 Voltar para [Databricks Certifications](../README.md).
