@@ -1,0 +1,668 @@
+{
+  "source_folder": "certifications/databricks/machine_learning_practitioner_associate",
+  "source_round": "round4",
+  "generated_on": "2026-12-07",
+  "category_confirmed_on": "2026-12-07",
+  "status": "registered",
+  "topic": {
+    "subsubcategory_id": 50,
+    "name": "Databricks Certified Machine Learning Practitioner Associate",
+    "category": "Certifications",
+    "subcategory": "Databricks"
+  },
+  "approved_by": "user",
+  "approved_on": "2026-12-07",
+  "approval_message": "all 40 questions approved",
+  "approved_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "imported_on": "2026-12-07",
+  "import_method": "Direct SQLite transaction on timesheet personal_organizer.db (backend not running; same validator and duplicate rules as POST /learning/questions/import)",
+  "import_result": {
+    "inserted_count": 40,
+    "skipped_count": 0,
+    "question_ids": [
+      2721,
+      2722,
+      2723,
+      2724,
+      2725,
+      2726,
+      2727,
+      2728,
+      2729,
+      2730,
+      2731,
+      2732,
+      2733,
+      2734,
+      2735,
+      2736,
+      2737,
+      2738,
+      2739,
+      2740,
+      2741,
+      2742,
+      2743,
+      2744,
+      2745,
+      2746,
+      2747,
+      2748,
+      2749,
+      2750,
+      2751,
+      2752,
+      2753,
+      2754,
+      2755,
+      2756,
+      2757,
+      2758,
+      2759,
+      2760
+    ]
+  },
+  "questions": [
+    {
+      "number": 1,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which Lakeflow Jobs trigger starts a run automatically when new files land in a monitored cloud storage location?",
+      "options": {
+        "A": "Manual trigger",
+        "B": "Scheduled (cron) trigger",
+        "C": "File arrival trigger",
+        "D": "Webhook notification"
+      },
+      "correct_option": "C",
+      "explanation": "The file arrival trigger starts a job run when new files appear in a monitored location, so runs follow data availability instead of a fixed clock."
+    },
+    {
+      "number": 2,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "In a multi-task job, what is the default rule for when a task with upstream dependencies runs?",
+      "options": {
+        "A": "All succeeded",
+        "B": "At least one succeeded",
+        "C": "None failed",
+        "D": "All done"
+      },
+      "correct_option": "A",
+      "explanation": "By default a task runs only after every upstream task has succeeded. Other rules, such as all done or at least one failed, change when a task runs."
+    },
+    {
+      "number": 3,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which Databricks capability tracks experiments, manages models and automates their deployment across environments?",
+      "options": {
+        "A": "Databricks Git Folders",
+        "B": "Managed MLflow",
+        "C": "Unity Catalog lineage",
+        "D": "Lakeflow Jobs"
+      },
+      "correct_option": "B",
+      "explanation": "Managed MLflow tracks runs and parameters, manages model versions and supports deploying them across environments."
+    },
+    {
+      "number": 4,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which MLOps continuous practice is concerned with tracking model performance and data drift in production?",
+      "options": {
+        "A": "Continuous Integration (CI)",
+        "B": "Continuous Training (CT)",
+        "C": "Continuous Deployment (CD)",
+        "D": "Continuous Monitoring (CM)"
+      },
+      "correct_option": "D",
+      "explanation": "Continuous Monitoring watches production data and model metrics, and triggers alerts or retraining when performance drops or drift appears."
+    },
+    {
+      "number": 5,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which Databricks feature provides version control of code and notebooks for collaborative development?",
+      "options": {
+        "A": "Model Serving",
+        "B": "Databricks Git Folders",
+        "C": "Feature Store",
+        "D": "Declarative Pipelines"
+      },
+      "correct_option": "B",
+      "explanation": "Databricks Git Folders connect workspace code and notebooks to a Git repository so teams can version and collaborate on them."
+    },
+    {
+      "number": 6,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "What is the top-level unit of orchestration in Lakeflow Jobs?",
+      "options": {
+        "A": "Task",
+        "B": "Job",
+        "C": "Trigger",
+        "D": "Parameter"
+      },
+      "correct_option": "B",
+      "explanation": "A Job is the top-level orchestration unit. It is made of one or more Tasks linked by control flow."
+    },
+    {
+      "number": 7,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Which MLflow call records a numeric result, such as accuracy, for the current run?\n\n```python\nimport mlflow\n\nwith mlflow.start_run():\n    mlflow.____(\"accuracy\", 0.92)\n```",
+      "options": {
+        "A": "log_metric",
+        "B": "log_param",
+        "C": "log_model",
+        "D": "set_tag"
+      },
+      "correct_option": "A",
+      "explanation": "log_metric stores a numeric value for the run. log_param records inputs such as hyperparameters, log_model saves a model artifact and set_tag adds labels."
+    },
+    {
+      "number": 8,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Which alias name is a common convention for the model version that currently serves production traffic?\n\n```python\nfrom mlflow import MlflowClient\n\nclient = MlflowClient()\nclient.set_registered_model_alias(\"churn_model\", \"____\", 3)\n```",
+      "options": {
+        "A": "Champion",
+        "B": "Archived",
+        "C": "Staging",
+        "D": "Latest"
+      },
+      "correct_option": "A",
+      "explanation": "Model Registry aliases are named pointers to a model version. Champion is a common alias for the version serving production traffic."
+    },
+    {
+      "number": 9,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "A serverless Lakeflow Jobs compute is stated to start in under 60 seconds, written as $t < 60\\ \\text{s}$. Which measured startup time satisfies this requirement?",
+      "options": {
+        "A": "$45\\ \\text{s}$",
+        "B": "$60\\ \\text{s}$",
+        "C": "$75\\ \\text{s}$",
+        "D": "$90\\ \\text{s}$"
+      },
+      "correct_option": "A",
+      "explanation": "The inequality is strict, so the startup must be less than 60 seconds. Exactly 60 seconds does not qualify."
+    },
+    {
+      "number": 10,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "$\\text{Precision} = \\dfrac{TP}{TP + FP}$. A classifier has $TP = 40$ and $FP = 10$. What is its precision?",
+      "options": {
+        "A": "0.20",
+        "B": "0.40",
+        "C": "0.80",
+        "D": "0.50"
+      },
+      "correct_option": "C",
+      "explanation": "Precision = 40 / (40 + 10) = 0.80. It measures how many predicted positives are truly positive."
+    },
+    {
+      "number": 11,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A model has passed staging tests and must now reach production with controlled risk. Which pipeline in the CD stage moves the validated model to production?",
+      "options": {
+        "A": "Deployment to production pipeline",
+        "B": "Drift detection pipeline",
+        "C": "Feedback loop pipeline",
+        "D": "Logging and monitoring pipeline"
+      },
+      "correct_option": "A",
+      "explanation": "The production deployment pipeline moves the validated model live, using canary or blue/green strategies to reduce risk."
+    },
+    {
+      "number": 12,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A fan-in task should run as soon as any one of its upstream tasks succeeds. Which dependency rule fits?",
+      "options": {
+        "A": "All succeeded",
+        "B": "None failed",
+        "C": "At least 1 succeeded",
+        "D": "All done"
+      },
+      "correct_option": "C",
+      "explanation": "At least one succeeded runs the task once any upstream task completes successfully, which suits fan-in patterns where only one branch is expected to succeed."
+    },
+    {
+      "number": 13,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A training task produces the ID of the best model version, and a downstream deployment task needs that value. Which Lakeflow mechanism shares a custom value between tasks in the same job?",
+      "options": {
+        "A": "Webhooks",
+        "B": "Task values",
+        "C": "Git Folders",
+        "D": "Triggers"
+      },
+      "correct_option": "B",
+      "explanation": "Task values are custom values set by one task and retrieved by another task within the same job."
+    },
+    {
+      "number": 14,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Which event is NOT one of the supported notification events for a Lakeflow Job?",
+      "options": {
+        "A": "On start",
+        "B": "On success",
+        "C": "On failure",
+        "D": "On deletion"
+      },
+      "correct_option": "D",
+      "explanation": "Job notifications fire on start, on success, on failure and on a duration warning. An on-deletion event is not part of this set."
+    },
+    {
+      "number": 15,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "In a continuous training pipeline, which stage tests a newly trained candidate against the current production version before promotion?",
+      "options": {
+        "A": "Model training pipeline",
+        "B": "Model evaluation pipeline",
+        "C": "Data collection pipeline",
+        "D": "Model tuning pipeline"
+      },
+      "correct_option": "B",
+      "explanation": "The model evaluation pipeline compares candidate models with production versions to confirm an improvement before promotion."
+    },
+    {
+      "number": 16,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A team routes 5% of live traffic to a new model version and watches error rates before a full rollout. Which deployment strategy is this?",
+      "options": {
+        "A": "Canary",
+        "B": "Big bang",
+        "C": "Recreate",
+        "D": "Batch replacement"
+      },
+      "correct_option": "A",
+      "explanation": "A canary release exposes a small share of users to the new version first, limiting the impact if it misbehaves."
+    },
+    {
+      "number": 17,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Which metric name makes this evaluator return the area under the ROC curve?\n\n```python\nfrom pyspark.ml.evaluation import BinaryClassificationEvaluator\n\nevaluator = BinaryClassificationEvaluator(metricName=\"____\")\n```",
+      "options": {
+        "A": "areaUnderROC",
+        "B": "rmse",
+        "C": "silhouette",
+        "D": "r2"
+      },
+      "correct_option": "A",
+      "explanation": "BinaryClassificationEvaluator supports areaUnderROC and areaUnderPR. rmse and r2 belong to regression evaluators and silhouette to clustering evaluators."
+    },
+    {
+      "number": 18,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Which MLflow call saves the trained model as an artifact of the current run?\n\n```python\nimport mlflow\n\nwith mlflow.start_run():\n    mlflow.____(model, artifact_path=\"model\")\n```",
+      "options": {
+        "A": "log_model",
+        "B": "log_metric",
+        "C": "log_param",
+        "D": "set_tag"
+      },
+      "correct_option": "A",
+      "explanation": "log_model stores the model with its flavor metadata so it can be reloaded or registered. The others record scalar metrics, parameters or tags."
+    },
+    {
+      "number": 19,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "With precision $P = 0.8$ and recall $R = 0.6$, what is the F1 score? Use $F_1 = 2 \\cdot \\dfrac{P \\cdot R}{P + R}$.",
+      "options": {
+        "A": "0.48",
+        "B": "0.60",
+        "C": "0.69",
+        "D": "0.70"
+      },
+      "correct_option": "C",
+      "explanation": "F1 = 2 x (0.8 x 0.6) / (0.8 + 0.6) = 0.96 / 1.4, which is about 0.69. The harmonic mean is pulled toward the lower of the two values."
+    },
+    {
+      "number": 20,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A regression model's errors on two rows are 3 and 4. Using $\\text{RMSE} = \\sqrt{\\dfrac{1}{n}\\sum_{i}(y_i - \\hat{y}_i)^2}$, what is the RMSE?",
+      "options": {
+        "A": "3.50",
+        "B": "3.54",
+        "C": "3.75",
+        "D": "3.00"
+      },
+      "correct_option": "B",
+      "explanation": "MSE = (9 + 16) / 2 = 12.5, so RMSE = sqrt(12.5), which is about 3.54."
+    },
+    {
+      "number": 21,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A clean-up task must run after every upstream task reaches a final state, whether they succeeded, failed or were excluded. Which dependency rule fits?",
+      "options": {
+        "A": "All done",
+        "B": "All succeeded",
+        "C": "None failed",
+        "D": "At least 1 failed"
+      },
+      "correct_option": "A",
+      "explanation": "All done runs the task once every upstream task has finished in any terminal state, so clean-up is not skipped because of failures."
+    },
+    {
+      "number": 22,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A load test reveals latency problems that appear only under production-like traffic, and the team wants to catch them before users are affected. Which pipeline is designed for this?",
+      "options": {
+        "A": "Staging-validation pipeline",
+        "B": "Drift detection pipeline",
+        "C": "Feedback loop pipeline",
+        "D": "Logging pipeline"
+      },
+      "correct_option": "A",
+      "explanation": "Staging validation runs integration, end-to-end and performance tests in a pre-production environment, which catches issues before release."
+    },
+    {
+      "number": 23,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A regulated team requires that training data never leave the production environment. Which deployment pattern fits best?",
+      "options": {
+        "A": "Deploy code",
+        "B": "Deploy models",
+        "C": "Export the dataset to a shared drive",
+        "D": "Copy notebook outputs manually"
+      },
+      "correct_option": "A",
+      "explanation": "Deploy code promotes the training pipeline itself, which runs where the data lives, so the data does not move. Deploy models moves trained artifacts instead."
+    },
+    {
+      "number": 24,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A job must run every time new files arrive in a cloud storage path, without a fixed schedule. Which trigger should you choose?",
+      "options": {
+        "A": "Scheduled (cron)",
+        "B": "File arrival",
+        "C": "Manual",
+        "D": "API"
+      },
+      "correct_option": "B",
+      "explanation": "A file arrival trigger fires when new objects appear in the monitored location, so runs follow data availability rather than the clock."
+    },
+    {
+      "number": 25,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A serving endpoint must always load whichever model version is marked as production, and the team wants to promote a new version without changing endpoint code. Which mechanism does this?",
+      "options": {
+        "A": "Hard-coded version number in the endpoint code",
+        "B": "Local file path to a pickle file",
+        "C": "Registered model alias",
+        "D": "Git tag on the training notebook"
+      },
+      "correct_option": "C",
+      "explanation": "A registered model alias points at a version by name. Moving the alias changes what is served without modifying the consuming code."
+    },
+    {
+      "number": 26,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A developer commits a change to a feature engineering script. Which validation should run in continuous integration?",
+      "options": {
+        "A": "Feature engineering validation pipeline",
+        "B": "Production deployment pipeline",
+        "C": "Drift detection pipeline",
+        "D": "Feedback loop collection"
+      },
+      "correct_option": "A",
+      "explanation": "CI validates the quality and consistency of features produced by updated feature code, catching regressions before models train on them."
+    },
+    {
+      "number": 27,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Which function wraps a single-node model as a Spark UDF for batch scoring?\n\n```python\nimport mlflow\n\nudf = mlflow.pyfunc.____(spark, model_uri=model_uri)\nscored = df.withColumn(\"prediction\", udf(*feature_cols))\n```",
+      "options": {
+        "A": "spark_udf",
+        "B": "load_model",
+        "C": "log_model",
+        "D": "predict"
+      },
+      "correct_option": "A",
+      "explanation": "mlflow.pyfunc.spark_udf distributes a single-node pyfunc model across Spark executors for batch inference."
+    },
+    {
+      "number": 28,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Which direction should be set to optimize a validation accuracy objective?\n\n```python\nimport optuna\n\nstudy = optuna.create_study(direction=\"____\")\n```",
+      "options": {
+        "A": "maximize",
+        "B": "minimize",
+        "C": "ascending",
+        "D": "descending"
+      },
+      "correct_option": "A",
+      "explanation": "Optuna's direction parameter accepts maximize or minimize. Accuracy is better when higher, so maximize is correct."
+    },
+    {
+      "number": 29,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "A fraud model scores 1,000 transactions, of which 50 are fraud. It flags 20 fraud cases and misses 30. Using $\\text{Recall} = \\dfrac{TP}{TP + FN}$, what is the recall?",
+      "options": {
+        "A": "0.40",
+        "B": "0.20",
+        "C": "0.60",
+        "D": "0.02"
+      },
+      "correct_option": "A",
+      "explanation": "Recall = 20 / (20 + 30) = 0.40. Accuracy can look high on imbalanced data, while recall shows what share of real fraud cases is caught."
+    },
+    {
+      "number": 30,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "Model A has precision 0.90 and recall 0.50. Model B has precision 0.60 and recall 0.80. Using $F_1 = 2 \\cdot \\dfrac{P \\cdot R}{P + R}$, which model has the higher F1 score?",
+      "options": {
+        "A": "Model A, F1 about 0.64",
+        "B": "Model B, F1 about 0.69",
+        "C": "Both are equal",
+        "D": "Cannot compare without accuracy"
+      },
+      "correct_option": "B",
+      "explanation": "Model B has F1 of about 0.69 against about 0.64 for Model A. F1 balances precision and recall, so a model strong on only one side can still rank lower."
+    },
+    {
+      "number": 31,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A platform team wants identical, auditable promotion of ML jobs, endpoints and registry settings from development to production. Which approach best achieves this?",
+      "options": {
+        "A": "Keep ML assets as code in version control and deploy them through CI/CD",
+        "B": "Recreate each resource by hand in every workspace",
+        "C": "Copy notebooks between workspaces on release day",
+        "D": "Rely on production monitoring alerts to catch differences"
+      },
+      "correct_option": "A",
+      "explanation": "Treating assets as code makes changes reviewable, reproducible and identical across environments. Manual setup drifts over time."
+    },
+    {
+      "number": 32,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A small team has no MLOps setup and wants the highest-leverage first step before adding orchestration. What should it do first?",
+      "options": {
+        "A": "Automate retraining every minute",
+        "B": "Buy a dashboard tool",
+        "C": "Add real-time serving to every model",
+        "D": "Build separate development and production environments with governed data and versioned code"
+      },
+      "correct_option": "D",
+      "explanation": "Environment separation with versioned code and governed data gives later testing, promotion and orchestration a reliable base. Automating later stages without it multiplies risk."
+    },
+    {
+      "number": 33,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A team needs the fastest possible rollback for a critical model and can afford to run two full production stacks temporarily. Which strategy fits?",
+      "options": {
+        "A": "Blue/green deployment",
+        "B": "Canary deployment",
+        "C": "In-place update",
+        "D": "Shadow-only logging"
+      },
+      "correct_option": "A",
+      "explanation": "Blue/green keeps the previous environment running in parallel, so traffic can switch back immediately. Canary needs no duplicate stack but shifts only part of the traffic at a time."
+    },
+    {
+      "number": 34,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Model alerts fire constantly on single noisy predictions. Which monitoring design best catches real degradation with fewer false alarms?",
+      "options": {
+        "A": "Alert on every single prediction error",
+        "B": "Alert when a metric breaches its threshold over a sustained window, tied to a business KPI",
+        "C": "Disable monitoring for stable models",
+        "D": "Alert only after users report problems"
+      },
+      "correct_option": "B",
+      "explanation": "Windowed thresholds smooth out noise, and linking them to business KPIs ensures alerts reflect real impact, which reduces alert fatigue."
+    },
+    {
+      "number": 35,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A single workflow must cover streaming ingestion, batch ETL and model training with consistent dependencies and retries. Which requirement points toward a unified orchestrator rather than separate cron scripts?",
+      "options": {
+        "A": "Each step must run on a different cloud",
+        "B": "Tasks must avoid any shared data",
+        "C": "Dependencies between heterogeneous steps must be managed and observed in one place",
+        "D": "Jobs must never be scheduled"
+      },
+      "correct_option": "C",
+      "explanation": "A unified orchestrator tracks dependencies, retries, state and lineage across ETL, streaming and ML tasks, which separate scripts cannot provide reliably."
+    },
+    {
+      "number": 36,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Which description best matches a hybrid deployment pattern?",
+      "options": {
+        "A": "Store models in a spreadsheet and deploy them by email",
+        "B": "Deploy only notebooks and never version the models",
+        "C": "Train once in production and never redeploy",
+        "D": "Promote trained model artifacts for inference, while retraining code runs in each environment against its own governed data"
+      },
+      "correct_option": "D",
+      "explanation": "The hybrid pattern combines the reproducibility of shipping artifacts with the data-access control of running training code in each environment."
+    },
+    {
+      "number": 37,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Which TuneConfig keyword accepts a trial scheduler such as ASHA for early stopping?\n\n```python\nfrom ray import tune\n\ntuner = tune.Tuner(\n    train_fn,\n    param_space=search_space,\n    tune_config=tune.TuneConfig(num_samples=20, ____=asha),\n)\n```",
+      "options": {
+        "A": "scheduler",
+        "B": "reporter",
+        "C": "storage_path",
+        "D": "callbacks"
+      },
+      "correct_option": "A",
+      "explanation": "The scheduler parameter controls how trials are run and stopped early, and ASHA is a scheduler. storage_path and callbacks are configured elsewhere in Ray Tune."
+    },
+    {
+      "number": 38,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Which Spark ML tuner performs k-fold cross-validation over a parameter grid?\n\n```python\nfrom pyspark.ml.tuning import ParamGridBuilder\n\ncv = ____(estimator=pipeline, estimatorParamMaps=grid, evaluator=evaluator, numFolds=3)\n```",
+      "options": {
+        "A": "CrossValidator",
+        "B": "TrainValidationSplit",
+        "C": "ParamGridBuilder",
+        "D": "Pipeline"
+      },
+      "correct_option": "A",
+      "explanation": "CrossValidator splits the data into k folds and evaluates each parameter combination. TrainValidationSplit uses one train/validation split and takes a trainRatio instead of numFolds."
+    },
+    {
+      "number": 39,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "Each true positive is worth 100 USD and each false positive costs 20 USD, so $V = 100 \\cdot TP - 20 \\cdot FP$. What is the value of a threshold that flags 50 true positives and 100 false positives?",
+      "options": {
+        "A": "2000 USD",
+        "B": "3000 USD",
+        "C": "4000 USD",
+        "D": "5000 USD"
+      },
+      "correct_option": "B",
+      "explanation": "V = 100 x 50 - 20 x 100 = 5000 - 2000 = 3000 USD. Thresholds should be chosen by expected value, not by accuracy alone."
+    },
+    {
+      "number": 40,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "An exponentially weighted monitor updates as $m_t = \\alpha x_t + (1-\\alpha)\\, m_{t-1}$. With $\\alpha = 0.5$, a previous smoothed value $m_{t-1} = 10$ and a new observation $x_t = 20$, what is $m_t$?",
+      "options": {
+        "A": "12.5",
+        "B": "10",
+        "C": "20",
+        "D": "15"
+      },
+      "correct_option": "D",
+      "explanation": "m_t = 0.5 x 20 + 0.5 x 10 = 15. A smaller alpha reacts more slowly to new observations and smooths noise more strongly."
+    }
+  ]
+}

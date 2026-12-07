@@ -1,6 +1,6 @@
 # Databricks Certified Machine Learning Practitioner Associate
 
-33 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
+35 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
 
 ## Tópicos cobertos
 
@@ -41,6 +41,7 @@
 - Deployment com Spark: overhead de planejamento e coordenação, throughput versus latência, modelos single-node em DataFrames e inferência nativa com SparkML
 - Inferência com Spark: padrões de batch, streaming e tempo real, `mlflow.pyfunc.spark_udf` para modelos single-node, pipelines SparkML e endpoints de serving
 - Padrões de deployment (deploy models, deploy code e híbrido: vantagens, desvantagens, controle de acesso a dados, reprodutibilidade e CI/CD) e princípios de operacionalização de ML (CI/CD orquestrado, testes unitários/integração/end-to-end, canary e blue/green, monitoramento e alertas, ML assets as code)
+- Streamlining MLOps (práticas CI, CT, CD e CM com seus pipelines; Lakeflow Jobs: Jobs e Tasks, gatilhos, controle de fluxo e dependências, parametrização com task values, webhooks, observabilidade com timeline view; Managed MLflow e Databricks Git Folders)
 
 ## Notas
 
@@ -78,6 +79,7 @@
 - `31_dtb_mlpa_17112026.md`
 - `32_dtb_mlpa_18112026.md`
 - `33_dtb_mlpa_19112026.md`
+- `34_dtb_mlpa_23112026.md`
 
 ## Questões de revisão
 
@@ -86,5 +88,7 @@
 Rodada 2: mais 80 perguntas (20 por nível) em [`questions/databricks_mlpa_round2.json`](../../../questions/databricks_mlpa_round2.json), registradas no mesmo tópico do timesheet. Total: 160 perguntas.
 
 Rodada 3: mais 120 perguntas aprovadas (30 por nível) em [`questions/databricks_mlpa_round3.json`](../../../questions/databricks_mlpa_round3.json), registradas no tópico 50 do timesheet (IDs 2501–2620). Cada nível inclui 18 perguntas conceituais, 6 de código e 6 de equações. Total: 280 perguntas, 70 por nível.
+
+Rodada 4: mais 40 perguntas aprovadas (10 por nível) em [`questions/databricks_mlpa_round4.json`](../../../questions/databricks_mlpa_round4.json), registradas no tópico 50 do timesheet (IDs 2721–2760). Cada nível inclui 6 perguntas conceituais, 2 de código e 2 de equações. Total: 320 perguntas, 80 por nível.
 
 Voltar para [Databricks Certifications](../README.md).
