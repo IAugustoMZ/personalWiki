@@ -1,6 +1,6 @@
 # Databricks Certified Machine Learning Practitioner Associate
 
-36 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
+37 notas sobre preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação, deployment, monitoramento e operacionalização de modelos de machine learning na plataforma Databricks.
 
 ## Tópicos cobertos
 
@@ -43,6 +43,7 @@
 - Padrões de deployment (deploy models, deploy code e híbrido: vantagens, desvantagens, controle de acesso a dados, reprodutibilidade e CI/CD) e princípios de operacionalização de ML (CI/CD orquestrado, testes unitários/integração/end-to-end, canary e blue/green, monitoramento e alertas, ML assets as code)
 - Streamlining MLOps (práticas CI, CT, CD e CM com seus pipelines; Lakeflow Jobs: Jobs e Tasks, gatilhos, controle de fluxo e dependências, parametrização com task values, webhooks, observabilidade com timeline view; Managed MLflow e Databricks Git Folders)
 - Testes automatizados em MLOps (pirâmide de testes: unitários, integração e end-to-end; execução em CI e ambientes separados)
+- Monitoramento clássico versus moderno (data profiling em tabelas Delta: snapshot, timeseries e inference tables; métricas de perfil, drift e qualidade de modelo; métricas customizadas em SQL; alertas e dashboards automáticos no Unity Catalog)
 
 ## Notas
 
@@ -82,6 +83,7 @@
 - `33_dtb_mlpa_19112026.md`
 - `34_dtb_mlpa_23112026.md`
 - `35_dtb_mlpa_24112026.md`
+- `36_dtb_mlpa_25112026.md`
 
 ## Questões de revisão
 
