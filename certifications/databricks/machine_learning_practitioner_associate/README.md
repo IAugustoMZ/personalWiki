@@ -48,6 +48,8 @@
 
 ## Notas
 
+Notas com a seção **Databricks notebook examples** trazem trechos de código pensados para rodar em notebooks Databricks, com `spark`, `display()` e `dbutils` disponíveis no runtime.
+
 - `00_dtb_mlpa_12082026.md`
 - `01_dtb_mlpa_14082026.md`
 - `02_dtb_mlpa_17082026.md`
