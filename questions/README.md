@@ -39,6 +39,7 @@
 | [`databricks_mlpa_round4.json`](databricks_mlpa_round4.json) | Databricks ML Practitioner Associate, rodada 4 (40 perguntas aprovadas e registradas, 10 por nível; tópico 50 do timesheet, IDs 2721–2760) | [Databricks ML Practitioner](../certifications/databricks/machine_learning_practitioner_associate/README.md) |
 | [`armazenamento_gestao_dados_datalake_datalakehouse_round1.json`](armazenamento_gestao_dados_datalake_datalakehouse_round1.json) | Armazenamento e Gestão de Dados com Datalake e Datalakehouse, rodada 1 (20 perguntas aprovadas e registradas, 5 por nível; tópico 52 do timesheet, IDs 2701–2720) | [Armazenamento e Gestão de Dados](../courses/data_engineer_formation/armazenamento_gestao_dados_datalake_datalakehouse/README.md) |
 | [`pyspark_kafka_processamento_batch_streaming_round1.json`](pyspark_kafka_processamento_batch_streaming_round1.json) | PySpark e Kafka: processamento batch e streaming, rodada 1 (80 perguntas aprovadas e registradas, 20 por nível) | [PySpark e Kafka](../courses/data_engineer_formation/pyspark_kafka_processamento_batch_streaming/README.md) |
+| [`modeling_dw_round1.json`](modeling_dw_round1.json) | Modelagem, Implementação e Governança de Data Warehouses, rodada 1 (80 perguntas aprovadas e registradas, 20 por nível; tópico 53 do timesheet, IDs 2761–2840) | [Modelagem, Implementação e Governança de DW](../courses/data_engineer_formation/modeling_implementation_governance_data_warehouses/README.md) |
 
 ## Validação
 
@@ -61,6 +62,21 @@ python questions/validate_questions.py questions/spanish_duolingo_levels_01_41_r
 ```
 
 O script confere quantidade por nível, alternativas, referências a material não visível ao aluno, blocos de código, equações LaTeX e marcadores de Markdown.
+
+## Registro no timesheet
+
+Depois da aprovação item a item no chat, as perguntas aprovadas são gravadas direto no banco SQLite do timesheet (`../../timesheet_appointment/personal_organizer_back/database/personal_organizer.db`) pelo script `register_questions.py`. Ele é uma alternativa ao endpoint `POST /learning/questions/import` e grava as mesmas linhas.
+
+```bash
+# Simulação (padrão): valida a rodada e mostra o que seria gravado, sem escrever nada
+python questions/register_questions.py questions/<rodada>.json --approve 1 3 6 --topic-id 53
+
+# Cria o tópico confirmado e grava os itens aprovados (faz backup do banco antes, numa única transação)
+python questions/register_questions.py questions/<rodada>.json --approve all \
+    --new-topic "Modelagem, Implementação e Governança de Data Warehouses" --subcategory-id 20 --apply
+```
+
+Itens cujo enunciado já existe no tópico são pulados e informados na saída.
 
 ## Estratégia de uso
 
