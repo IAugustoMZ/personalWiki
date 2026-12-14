@@ -62,6 +62,21 @@ python questions/validate_questions.py questions/spanish_duolingo_levels_01_41_r
 
 O script confere quantidade por nível, alternativas, referências a material não visível ao aluno, blocos de código, equações LaTeX e marcadores de Markdown.
 
+## Registro no timesheet
+
+Depois da aprovação item a item no chat, as perguntas aprovadas são gravadas direto no banco SQLite do timesheet (`../../timesheet_appointment/personal_organizer_back/database/personal_organizer.db`) pelo script `register_questions.py`. Ele é uma alternativa ao endpoint `POST /learning/questions/import` e grava as mesmas linhas.
+
+```bash
+# Simulação (padrão): valida a rodada e mostra o que seria gravado, sem escrever nada
+python questions/register_questions.py questions/<rodada>.json --approve 1 3 6 --topic-id 53
+
+# Cria o tópico confirmado e grava os itens aprovados (faz backup do banco antes, numa única transação)
+python questions/register_questions.py questions/<rodada>.json --approve all \
+    --new-topic "Modelagem, Implementação e Governança de Data Warehouses" --subcategory-id 20 --apply
+```
+
+Itens cujo enunciado já existe no tópico são pulados e informados na saída.
+
 ## Estratégia de uso
 
 1. Leia uma nota ou módulo.

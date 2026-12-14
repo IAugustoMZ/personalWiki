@@ -87,8 +87,24 @@ separately from vocabulary, so do not let vocabulary questions fill that quota.
    `1 3 6 9 11 16`.
 6. **Regenerate the rest.** Replace every unapproved number in place, keeping its number and
    flavor, and present only the replaced questions. Repeat from step 4.
-7. **Register approved questions.** Call `POST /learning/questions/import` with the approved items
-   (requires `QUESTION_IMPORT_ENABLED=true`). Items already in the topic are skipped and reported.
+7. **Register approved questions in the timesheet SQLite database.** Use the CLI harness, not the
+   HTTP endpoint. The database is `../../timesheet_appointment/personal_organizer_back/database/personal_organizer.db`
+   (relative to the wiki root, so `Projects/timesheet_appointment`). Always dry-run first:
+   ```bash
+   # Dry run: validates the round and lists what would be written. Writes nothing.
+   python questions/register_questions.py questions/<round>.json --approve 1 3 6 --topic-id <id>
+
+   # Create the confirmed topic under its subcategory, then insert the approved items.
+   python questions/register_questions.py questions/<round>.json --approve all \
+       --new-topic "<topic name>" --subcategory-id <id> --apply
+   ```
+   `--apply` copies the database beside itself (`personal_organizer.before-register-<UTC>.db`) and
+   writes everything in one transaction. It writes the same rows as the import endpoint:
+   `learning_question` (difficulty upper-cased, `source='LLM'`, explanation) and four
+   `learning_choice` rows. Items already in the topic are skipped and reported. Use `--topic-id` for an
+   existing topic, or `--new-topic` with `--subcategory-id` only after the user has confirmed the topic.
+   The timesheet repo is a separate git repository; applying changes its tracked `.db` file, so do not
+   commit that repo unless the user asks.
 8. **Save the audit record.** Write the approved items to `questions/<folder-slug>_roundN.json`,
    with `approved_by`, `approved_on`, `topic` and each item's `number`, `kind` (`concept`, `code`, `equation` or `grammar`), `difficulty`,
    `question_text`, `options`, `correct_option`, `explanation`. Commit only when the user asks.
