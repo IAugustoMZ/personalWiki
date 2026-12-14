@@ -1,0 +1,1301 @@
+{
+  "source_folder": "courses/data_engineer_formation/modeling_implementation_governance_data_warehouses",
+  "source_round": "round1",
+  "generated_on": "2026-12-14",
+  "status": "registered",
+  "topic": {
+    "subsubcategory_id": 53,
+    "name": "Modelagem, Implementação e Governança de Data Warehouses",
+    "category": "Data Engineering",
+    "subcategory": "Data Storage",
+    "exists": true,
+    "created_on": "2026-12-14"
+  },
+  "approved_by": "user",
+  "approved_on": "2026-12-14",
+  "questions": [
+    {
+      "number": 1,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which slowly changing dimension type overwrites the old attribute value with the new one and keeps no history?",
+      "options": {
+        "A": "Type 2",
+        "B": "Type 3",
+        "C": "Type 1",
+        "D": "Type 5"
+      },
+      "correct_option": "C",
+      "explanation": "Type 1 simply overwrites the value. It is the simplest option, but it cannot answer questions about what the value used to be.",
+      "question_id": 2761
+    },
+    {
+      "number": 2,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "In a star schema, what does the central fact table typically contain?",
+      "options": {
+        "A": "Descriptive text attributes used for filtering",
+        "B": "Quantitative measures and foreign keys to the dimension tables",
+        "C": "Only the natural keys from the source systems",
+        "D": "A full copy of every dimension attribute"
+      },
+      "correct_option": "B",
+      "explanation": "Fact tables hold measurable events, such as sales amounts, plus foreign keys that link each event to its descriptive dimensions.",
+      "question_id": 2762
+    },
+    {
+      "number": 3,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which description best fits a data mart?",
+      "options": {
+        "A": "A centralized store that consolidates every source for the whole company",
+        "B": "A transactional database used by the order-entry application",
+        "C": "A focused subset of the warehouse built for one department or business function",
+        "D": "A backup copy of the warehouse kept in a separate region"
+      },
+      "correct_option": "C",
+      "explanation": "A data mart is narrower and cheaper than an enterprise warehouse, and it is built around the needs of one area.",
+      "question_id": 2763
+    },
+    {
+      "number": 4,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "What is a surrogate key in a data warehouse?",
+      "options": {
+        "A": "The business identifier used by the source system",
+        "B": "A system-generated artificial key with no meaning outside the warehouse",
+        "C": "A combination of all dimension attributes",
+        "D": "A key that changes whenever the source record changes"
+      },
+      "correct_option": "B",
+      "explanation": "Surrogate keys decouple the warehouse from source key changes, guarantee uniqueness and make it easier to track history.",
+      "question_id": 2764
+    },
+    {
+      "number": 5,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which backup type saves only the data changed or added since the last backup of any type?",
+      "options": {
+        "A": "Full",
+        "B": "Differential",
+        "C": "Incremental",
+        "D": "Snapshot"
+      },
+      "correct_option": "C",
+      "explanation": "Incremental backups are the smallest and fastest to take, but restoring one requires the full backup plus every incremental in order.",
+      "question_id": 2765
+    },
+    {
+      "number": 6,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "When is a full load usually the right choice instead of an incremental load?",
+      "options": {
+        "A": "Every night, to keep the warehouse updated with small daily changes",
+        "B": "For the initial setup, after significant structural changes in the source, or to recover from corrupted data",
+        "C": "Whenever the source system runs in a different cloud",
+        "D": "When the warehouse has no staging area"
+      },
+      "correct_option": "B",
+      "explanation": "A full load re-extracts everything. It costs more time and volume, but it gives a clean baseline after large changes or corruption.",
+      "question_id": 2766
+    },
+    {
+      "number": 7,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Which keyword fills the blank so the statement creates a schema?\n\n```sql\n____ SCHEMA sales_dw AUTHORIZATION analytics_role;\n```",
+      "options": {
+        "A": "CREATE",
+        "B": "ALTER",
+        "C": "DROP",
+        "D": "UPDATE"
+      },
+      "correct_option": "A",
+      "explanation": "CREATE SCHEMA defines a logical container for tables and can grant authorization to a role. ALTER changes an existing object and DROP removes it.",
+      "question_id": 2767
+    },
+    {
+      "number": 8,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Which clause fills the blank so that only groups whose average amount exceeds 100 are returned?\n\n```sql\nSELECT region, AVG(amount) AS avg_amount\nFROM sales\nGROUP BY region\n____ avg_amount > 100;\n```",
+      "options": {
+        "A": "WHERE",
+        "B": "HAVING",
+        "C": "ORDER BY",
+        "D": "LIKE"
+      },
+      "correct_option": "B",
+      "explanation": "Aggregate results cannot be filtered in WHERE. HAVING filters after grouping and aggregation.",
+      "question_id": 2768
+    },
+    {
+      "number": 9,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Which clause fills the blank so that only one customer is changed?\n\n```sql\nUPDATE customers\nSET status = 'inactive'\n____ customer_id = 42;\n```",
+      "options": {
+        "A": "WHERE",
+        "B": "HAVING",
+        "C": "FROM",
+        "D": "SET"
+      },
+      "correct_option": "A",
+      "explanation": "Without a WHERE clause, UPDATE changes every row in the table, so the filter must always be checked before running it.",
+      "question_id": 2769
+    },
+    {
+      "number": 10,
+      "kind": "code",
+      "difficulty": "easy",
+      "question_text": "Which word fills the blank in this trigger definition?\n\n```sql\nCREATE TRIGGER trg_orders_audit\nBEFORE INSERT ON orders\nFOR EACH ROW EXECUTE ____ log_order_insert();\n```",
+      "options": {
+        "A": "FUNCTION",
+        "B": "VIEW",
+        "C": "CURSOR",
+        "D": "SCHEMA"
+      },
+      "correct_option": "A",
+      "explanation": "A trigger runs a function for each affected row. The function holds the reusable logic, while the trigger only decides when it fires.",
+      "question_id": 2770
+    },
+    {
+      "number": 11,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "A Type 2 dimension member starts with one row. Each of its $k$ changes adds exactly one new row. How many rows does the member have afterwards?\n\n$$\\text{rows} = f(k)$$\n\nWhich expression gives $f(k)$?",
+      "options": {
+        "A": "$k$",
+        "B": "$2^k$",
+        "C": "$k+1$",
+        "D": "$k^2$"
+      },
+      "correct_option": "C",
+      "explanation": "Type 2 keeps every version as its own row, so the count grows by one per change: $f(k) = 1 + k$.",
+      "question_id": 2771
+    },
+    {
+      "number": 12,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "A full backup is taken on day $0$, and an incremental backup is taken on each day from $1$ to $k$. Restoring day $k$ requires the full backup and every incremental after it. How many backups must be restored in total?",
+      "options": {
+        "A": "$k$",
+        "B": "$1$",
+        "C": "$k+1$",
+        "D": "$2$"
+      },
+      "correct_option": "C",
+      "explanation": "The restore needs the full backup plus each incremental from day 1 to day $k$, which is $1 + k$ backups in total.",
+      "question_id": 2772
+    },
+    {
+      "number": 13,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "A table is split by hash into $p$ equally sized partitions that hold $N$ rows in total. How many rows does each partition hold on average?",
+      "options": {
+        "A": "$N/p$",
+        "B": "$p/N$",
+        "C": "$N-p$",
+        "D": "$N \\cdot p$"
+      },
+      "correct_option": "A",
+      "explanation": "With an even distribution, each partition holds the total divided by the number of partitions: $N/p$.",
+      "question_id": 2773
+    },
+    {
+      "number": 14,
+      "kind": "equation",
+      "difficulty": "easy",
+      "question_text": "A fact table has $R = 10^6$ rows and each row takes $B = 100$ bytes, so its size is $S = R \\cdot B$. What is $S$ in megabytes, where $1$ MB $= 10^6$ bytes?",
+      "options": {
+        "A": "$100$ MB",
+        "B": "$10$ MB",
+        "C": "$1000$ MB",
+        "D": "$1$ MB"
+      },
+      "correct_option": "A",
+      "explanation": "$S = 10^6 \\cdot 100 = 10^8$ bytes, which is $100$ MB.",
+      "question_id": 2774
+    },
+    {
+      "number": 15,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which Redshift feature lets a query read data stored in Amazon S3 without loading it into the cluster first?",
+      "options": {
+        "A": "Concurrency scaling",
+        "B": "Redshift Spectrum",
+        "C": "Workload management",
+        "D": "Automated snapshots"
+      },
+      "correct_option": "B",
+      "explanation": "Spectrum extends Redshift queries to external data in S3, so the data can be read where it is stored.",
+      "question_id": 2775
+    },
+    {
+      "number": 16,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which AWS service manages the encryption keys used to protect data at rest in a warehouse?",
+      "options": {
+        "A": "Amazon CloudWatch",
+        "B": "AWS CloudTrail",
+        "C": "AWS KMS",
+        "D": "Amazon S3 lifecycle rules"
+      },
+      "correct_option": "C",
+      "explanation": "KMS creates and controls the keys that encrypt data at rest. CloudTrail records API activity and CloudWatch monitors metrics and logs.",
+      "question_id": 2776
+    },
+    {
+      "number": 17,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which orchestration service is a fully managed, serverless workflow engine on AWS?",
+      "options": {
+        "A": "Apache Airflow",
+        "B": "AWS Step Functions",
+        "C": "Luigi",
+        "D": "Prefect"
+      },
+      "correct_option": "B",
+      "explanation": "Step Functions coordinates steps as a state machine with no servers to manage. Airflow, Luigi and Prefect are usually run as software you host yourself.",
+      "question_id": 2777
+    },
+    {
+      "number": 18,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "What does a materialized view do differently from a regular view?",
+      "options": {
+        "A": "It runs its query every time it is read, so it always returns fresh data",
+        "B": "It stores the query result physically, so it must be refreshed to pick up source changes",
+        "C": "It can reference only one table",
+        "D": "It cannot be queried by end users"
+      },
+      "correct_option": "B",
+      "explanation": "A materialized view trades storage space and refresh time for faster reads on expensive queries.",
+      "question_id": 2778
+    },
+    {
+      "number": 19,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "In a migration strategy, what does lift-and-shift (re-host) mean?",
+      "options": {
+        "A": "Rebuilding the data model around new business requirements",
+        "B": "Moving the warehouse to the new platform with a simple dump and restore and few changes",
+        "C": "Splitting the warehouse permanently between on-premises and cloud",
+        "D": "Migrating only the reporting tools"
+      },
+      "correct_option": "B",
+      "explanation": "Lift-and-shift is the fastest route to the cloud, but it carries the old design and its problems to the new platform.",
+      "question_id": 2779
+    },
+    {
+      "number": 20,
+      "kind": "concept",
+      "difficulty": "easy",
+      "question_text": "Which Redshift maintenance command reorders rows and reclaims space left by many updates and deletes?",
+      "options": {
+        "A": "ANALYZE",
+        "B": "VACUUM",
+        "C": "COPY",
+        "D": "UNLOAD"
+      },
+      "correct_option": "B",
+      "explanation": "VACUUM restores sort order and reclaims space left by deleted rows. ANALYZE refreshes the statistics the planner uses.",
+      "question_id": 2780
+    },
+    {
+      "number": 21,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A customer moves to another city, and the dimension is designed as Type 2. What should happen to the dimension table?",
+      "options": {
+        "A": "The existing row's city is overwritten",
+        "B": "A new row with a new surrogate key is added, and the previous row is marked inactive",
+        "C": "Nothing changes, and the move is stored only in the fact table",
+        "D": "A new column is added for every customer"
+      },
+      "correct_option": "B",
+      "explanation": "Type 2 preserves history by adding a version row. Validity columns show which row was current at each point in time.",
+      "question_id": 2781
+    },
+    {
+      "number": 22,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Two source systems use different codes for the same customers. How do surrogate keys help when loading one customer dimension?",
+      "options": {
+        "A": "They copy the source codes unchanged so both systems match",
+        "B": "They give every record a warehouse-generated unique identifier, so conflicting source keys do not collide",
+        "C": "They delete duplicate customers automatically",
+        "D": "They remove the need for a primary key"
+      },
+      "correct_option": "B",
+      "explanation": "Surrogate keys are independent of source identifiers, so integration can map conflicting natural keys without collisions.",
+      "question_id": 2782
+    },
+    {
+      "number": 23,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "When is an incremental load a better choice than a full load?",
+      "options": {
+        "A": "Right after a large change in the source structure",
+        "B": "When the source changes constantly but only a small volume changes each cycle",
+        "C": "When data is suspected to be corrupted",
+        "D": "For the very first load of a new warehouse"
+      },
+      "correct_option": "B",
+      "explanation": "Incremental loads move only the rows that are new or changed since the last successful load, which keeps the warehouse current at lower cost.",
+      "question_id": 2783
+    },
+    {
+      "number": 24,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Why does denormalization often speed up reporting?",
+      "options": {
+        "A": "It removes the need for indexes",
+        "B": "It reduces the number of joins a query needs, at the cost of extra redundancy and storage",
+        "C": "It guarantees that each value is stored once",
+        "D": "It makes writes faster by removing constraints"
+      },
+      "correct_option": "B",
+      "explanation": "Denormalized tables answer questions with fewer joins. The trade-off is duplicated data that must stay consistent during loads.",
+      "question_id": 2784
+    },
+    {
+      "number": 25,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Which index type is most suitable for a column with few distinct values that is often used in several combined filters?",
+      "options": {
+        "A": "B-tree",
+        "B": "Bitmap",
+        "C": "Clustered",
+        "D": "Full-text"
+      },
+      "correct_option": "B",
+      "explanation": "Bitmap indexes store a bit map per value and combine cheaply across several low-cardinality filters.",
+      "question_id": 2785
+    },
+    {
+      "number": 26,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Why are many indexes on a large fact table a concern during loading?",
+      "options": {
+        "A": "Indexes make queries return wrong results",
+        "B": "Each inserted row must update every index, which adds overhead to large loads",
+        "C": "Indexes exist only in memory and are lost after each load",
+        "D": "Indexes prevent the use of surrogate keys"
+      },
+      "correct_option": "B",
+      "explanation": "Many indexes slow bulk loads, so a common pattern is to disable them, load the data, and rebuild them afterwards.",
+      "question_id": 2786
+    },
+    {
+      "number": 27,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Which statement about Redshift snapshots is correct?",
+      "options": {
+        "A": "Automated snapshots are taken on a schedule, such as every 8 hours or after 5 GB of changes, and are saved to Amazon S3",
+        "B": "Manual snapshots are taken automatically every 8 hours",
+        "C": "Snapshots store only the cluster configuration, not the data",
+        "D": "Snapshots cannot be restored to a new cluster"
+      },
+      "correct_option": "A",
+      "explanation": "A snapshot captures schema, data and configuration at a point in time, and it can restore or clone a cluster. Automated snapshots follow a schedule, while manual ones are taken on demand.",
+      "question_id": 2787
+    },
+    {
+      "number": 28,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A customer table has an email for every row, but 40% of the rows have no postal address. Which data quality dimension is affected?",
+      "options": {
+        "A": "Accuracy",
+        "B": "Completeness",
+        "C": "Timeliness",
+        "D": "Relevance"
+      },
+      "correct_option": "B",
+      "explanation": "Completeness checks whether all expected values are present. Accuracy asks whether the values that do exist are correct.",
+      "question_id": 2788
+    },
+    {
+      "number": 29,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "Why would a team start with a departmental data mart rather than a full enterprise warehouse?",
+      "options": {
+        "A": "Marts need no ETL at all",
+        "B": "Marts are cheaper and faster to deliver and simpler to change, which suits one department's needs",
+        "C": "Marts replace data governance entirely",
+        "D": "Marts always hold more data than the warehouse"
+      },
+      "correct_option": "B",
+      "explanation": "A mart delivers value sooner for one area, but teams still need shared definitions to avoid conflicting numbers later.",
+      "question_id": 2789
+    },
+    {
+      "number": 30,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "In reverse ETL, what is the first step?",
+      "options": {
+        "A": "Choose the reverse ETL tool",
+        "B": "Define which data must be synchronized back to operational tools",
+        "C": "Monitor the sync jobs",
+        "D": "Map fields in the target system"
+      },
+      "correct_option": "B",
+      "explanation": "Scope comes first. Deciding what to send determines which tool, transformations and field mappings are needed.",
+      "question_id": 2790
+    },
+    {
+      "number": 31,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "A table serves both short interactive queries and long batch jobs. Which Redshift feature routes queries into queues with memory and time limits so the critical work is not starved?",
+      "options": {
+        "A": "Concurrency scaling",
+        "B": "Workload management (WLM)",
+        "C": "Automated snapshots",
+        "D": "Redshift Spectrum"
+      },
+      "correct_option": "B",
+      "explanation": "WLM places queries into queues and sets memory and timeout limits per queue, so priority work keeps its resources.",
+      "question_id": 2791
+    },
+    {
+      "number": 32,
+      "kind": "concept",
+      "difficulty": "medium",
+      "question_text": "What is the main advantage of a differential backup over an incremental backup when a restore is needed?",
+      "options": {
+        "A": "It is always smaller than any incremental backup",
+        "B": "A restore needs only the last full backup and the latest differential backup",
+        "C": "It never needs a full backup",
+        "D": "It stores only the schema, not the data"
+      },
+      "correct_option": "B",
+      "explanation": "A differential backup holds all changes since the last full backup, so a restore needs just two backups. An incremental chain needs every backup since the full one.",
+      "question_id": 2792
+    },
+    {
+      "number": 33,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Which command fills the blank so that the stored result of the view is recomputed and readers see the latest data?\n\n```sql\nCREATE MATERIALIZED VIEW sales_daily AS\nSELECT order_date, SUM(amount) AS total\nFROM sales\nGROUP BY order_date;\n\n____ MATERIALIZED VIEW sales_daily;\n```",
+      "options": {
+        "A": "REFRESH",
+        "B": "VACUUM",
+        "C": "ANALYZE",
+        "D": "CALL"
+      },
+      "correct_option": "A",
+      "explanation": "REFRESH MATERIALIZED VIEW recomputes the stored result. Without it, the stored result keeps the values from the last refresh.",
+      "question_id": 2793
+    },
+    {
+      "number": 34,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Which distribution style fills the blank so that rows with the same customer_id are stored on the same node?\n\n```sql\nCREATE TABLE fact_sales (\n    sale_id BIGINT,\n    customer_id INT,\n    amount DECIMAL(10,2)\n)\nDISTSTYLE ____ DISTKEY (customer_id);\n```",
+      "options": {
+        "A": "KEY",
+        "B": "SORT",
+        "C": "HASH",
+        "D": "RANGE"
+      },
+      "correct_option": "A",
+      "explanation": "DISTSTYLE KEY places rows with the same distribution key value on the same node, which reduces data movement when joining on that column.",
+      "question_id": 2794
+    },
+    {
+      "number": 35,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Which column fills the blank so that only the current version of customer 101 is closed?\n\n```sql\nUPDATE dim_customer\nSET valid_to = CURRENT_DATE, is_current = FALSE\nWHERE customer_id = 101 AND ____ = TRUE;\n```",
+      "options": {
+        "A": "is_current",
+        "B": "valid_from",
+        "C": "surrogate_key",
+        "D": "email"
+      },
+      "correct_option": "A",
+      "explanation": "Closing a version means finding the row flagged as current and expiring it, so exactly one row per customer stays current.",
+      "question_id": 2795
+    },
+    {
+      "number": 36,
+      "kind": "code",
+      "difficulty": "medium",
+      "question_text": "Which name fills the blank so the audit function records the price before the change?\n\n```sql\nCREATE TRIGGER trg_price_audit\nBEFORE UPDATE ON products\nFOR EACH ROW\nEXECUTE FUNCTION log_price_change();\n\n-- Inside log_price_change(), the previous price is read from ____.price\n```",
+      "options": {
+        "A": "OLD",
+        "B": "NEW",
+        "C": "CURSOR",
+        "D": "RETURN"
+      },
+      "correct_option": "A",
+      "explanation": "In a row-level trigger, OLD holds the row before the change and NEW holds the row after it. An audit needs OLD to record the previous price.",
+      "question_id": 2796
+    },
+    {
+      "number": 37,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A warehouse holds $D = 200$ GB of data. Its indexes add $25\\%$ overhead, so the total size is $S = D(1+\\alpha)$ with $\\alpha = 0.25$. What is $S$?",
+      "options": {
+        "A": "$250$ GB",
+        "B": "$225$ GB",
+        "C": "$200$ GB",
+        "D": "$50$ GB"
+      },
+      "correct_option": "A",
+      "explanation": "Index overhead is added on top of the data: $200 \\cdot 1.25 = 250$ GB.",
+      "question_id": 2797
+    },
+    {
+      "number": 38,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A $500$ GB table compresses at a ratio of $r = 4$, so its compressed size is $S = \\frac{500}{r}$. What is $S$?",
+      "options": {
+        "A": "$125$ GB",
+        "B": "$2000$ GB",
+        "C": "$250$ GB",
+        "D": "$100$ GB"
+      },
+      "correct_option": "A",
+      "explanation": "A compression ratio of $4$ means the stored size is one quarter of the original: $\\frac{500}{4} = 125$ GB.",
+      "question_id": 2798
+    },
+    {
+      "number": 39,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A full backup is $300$ GB. Each daily incremental backup stores $5\\%$ of the data. After $n$ incremental backups, the total stored is $S = 300 + n \\cdot 0.05 \\cdot 300$. What is $S$ when $n = 4$?",
+      "options": {
+        "A": "$360$ GB",
+        "B": "$315$ GB",
+        "C": "$600$ GB",
+        "D": "$120$ GB"
+      },
+      "correct_option": "A",
+      "explanation": "Each incremental stores $0.05 \\cdot 300 = 15$ GB, so four of them add $60$ GB: $S = 300 + 60 = 360$ GB.",
+      "question_id": 2799
+    },
+    {
+      "number": 40,
+      "kind": "equation",
+      "difficulty": "medium",
+      "question_text": "A table has $N = 10^9$ rows split evenly by range into $p = 50$ partitions. How many rows does each partition hold?",
+      "options": {
+        "A": "$2 \\times 10^7$",
+        "B": "$5 \\times 10^7$",
+        "C": "$2 \\times 10^8$",
+        "D": "$5 \\times 10^9$"
+      },
+      "correct_option": "A",
+      "explanation": "$N/p = 10^9 / 50 = 2 \\times 10^7$ rows per partition.",
+      "question_id": 2800
+    },
+    {
+      "number": 41,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A nightly load into a large fact table keeps getting slower as volume grows. Which practice is the most likely cause?",
+      "options": {
+        "A": "Disabling the indexes before the load",
+        "B": "Keeping many B-tree indexes on the fact table during bulk inserts",
+        "C": "Partitioning the fact table by date",
+        "D": "Compressing older partitions"
+      },
+      "correct_option": "B",
+      "explanation": "Every inserted row must update every index. Dropping the indexes, loading, and recreating them is usually faster for large loads.",
+      "question_id": 2801
+    },
+    {
+      "number": 42,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "Reports must show each customer's region as it was at the time of each sale. Which SCD approach fits this requirement?",
+      "options": {
+        "A": "Type 1, overwriting the region with the current value",
+        "B": "Type 2, keeping a versioned row for each region change",
+        "C": "Dropping the dimension and keeping the region in the fact table only",
+        "D": "Storing the region only in the reporting tool"
+      },
+      "correct_option": "B",
+      "explanation": "Type 2 keeps a versioned row for each change, so each sale can be joined to the region that was valid at that time. Type 1 would show only today's region.",
+      "question_id": 2802
+    },
+    {
+      "number": 43,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A Type 3 design keeps current_city and previous_city. A customer moves twice. What is the result?",
+      "options": {
+        "A": "All three cities are kept",
+        "B": "Only the current and the immediately previous city are kept, so the city from the first move is lost",
+        "C": "A new surrogate key is created for each move",
+        "D": "The full history can be rebuilt from the fact table"
+      },
+      "correct_option": "B",
+      "explanation": "Type 3 holds one previous value per attribute. Each new move overwrites the previous value, so older history is lost.",
+      "question_id": 2803
+    },
+    {
+      "number": 44,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A team wants the quickest possible move of a legacy warehouse to the cloud, accepting that its business logic inside stored procedures comes along unchanged. Which strategy is this?",
+      "options": {
+        "A": "Rebuild",
+        "B": "Lift-and-shift",
+        "C": "Real-time migration",
+        "D": "Hybrid"
+      },
+      "correct_option": "B",
+      "explanation": "Lift-and-shift minimizes change and time, but it carries the old design and coupling into the new platform, which defers the maintenance cost.",
+      "question_id": 2804
+    },
+    {
+      "number": 45,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A dashboard queries a view that joins six tables and takes 40 minutes. The data changes once a night, and the dashboard must return in under a second. Which object is most appropriate?",
+      "options": {
+        "A": "A regular view with an extra index",
+        "B": "A materialized view refreshed after the nightly load",
+        "C": "A trigger that recalculates the result on each read",
+        "D": "A larger cluster running the same view"
+      },
+      "correct_option": "B",
+      "explanation": "A materialized view stores the precomputed result, so reads are fast. Refreshing it after the nightly load matches the rate at which the data changes.",
+      "question_id": 2805
+    },
+    {
+      "number": 46,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "After a bulk load into a fact table, a job hangs. The fact table has a trigger that writes to an audit table, and the audit table has its own trigger that writes back to the fact table. What is the most likely cause?",
+      "options": {
+        "A": "Surrogate key exhaustion",
+        "B": "A chain of triggers firing each other, causing cascades or loops and heavy overhead",
+        "C": "The table is partitioned",
+        "D": "A missing view"
+      },
+      "correct_option": "B",
+      "explanation": "Triggers that fire other triggers create cascades that can loop or multiply the work per row, which is especially costly during bulk loads.",
+      "question_id": 2806
+    },
+    {
+      "number": 47,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "Full backups run every Sunday and differential backups run every other day. To restore the warehouse to Wednesday morning, which backups are needed?",
+      "options": {
+        "A": "Sunday's full backup only",
+        "B": "Sunday's full backup and Tuesday's differential backup",
+        "C": "Every backup from Sunday to Tuesday",
+        "D": "Monday's and Tuesday's incremental backups only"
+      },
+      "correct_option": "B",
+      "explanation": "A differential backup holds all changes since the last full backup, so the restore needs the last full backup and the most recent differential.",
+      "question_id": 2807
+    },
+    {
+      "number": 48,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A large fact table has its sort key on order_date, but most queries filter on customer_id. What is the most likely effect?",
+      "options": {
+        "A": "Queries on customer_id skip most of the data automatically",
+        "B": "Little pruning benefit, so the sort key should be aligned with the dominant filter",
+        "C": "Queries fail with an error",
+        "D": "Compression stops working"
+      },
+      "correct_option": "B",
+      "explanation": "A sort key lets the engine skip blocks when a query filters on that column. A mismatch with the dominant filter gives little benefit.",
+      "question_id": 2808
+    },
+    {
+      "number": 49,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A new source starts delivering orders with missing customer_id values, which breaks the rule that every order has a customer. Which data quality dimension is most directly violated?",
+      "options": {
+        "A": "Accuracy",
+        "B": "Completeness",
+        "C": "Relevance",
+        "D": "Timeliness"
+      },
+      "correct_option": "B",
+      "explanation": "Completeness means every expected value is present. A missing foreign key is a completeness failure, even if the other values are correct.",
+      "question_id": 2809
+    },
+    {
+      "number": 50,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A monthly report shows correct values, but it reflects last month because the staging load was delayed. Which data quality dimension is violated?",
+      "options": {
+        "A": "Accuracy",
+        "B": "Consistency",
+        "C": "Timeliness",
+        "D": "Precision"
+      },
+      "correct_option": "C",
+      "explanation": "Timeliness asks whether the data is up to date for its purpose. Correct but stale values fail this dimension.",
+      "question_id": 2810
+    },
+    {
+      "number": 51,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "A product dimension is used heavily by reports that filter on category and brand. Compared with a snowflake design, what does a star design predict for these reports?",
+      "options": {
+        "A": "Slower reads because of more joins",
+        "B": "Fewer joins and simpler queries, at the cost of some redundancy",
+        "C": "No difference, since both designs are identical",
+        "D": "Larger fact tables"
+      },
+      "correct_option": "B",
+      "explanation": "A star design keeps the dimension in one table, so queries need fewer joins. A snowflake design normalizes the dimension, which saves space but adds joins.",
+      "question_id": 2811
+    },
+    {
+      "number": 52,
+      "kind": "concept",
+      "difficulty": "hard",
+      "question_text": "Finance and marketing each build a data mart in which a customer means something different, and executives see conflicting totals. What is the root issue?",
+      "options": {
+        "A": "The fact tables are too large",
+        "B": "Missing shared governance, with no common definitions or conformed dimensions across the marts",
+        "C": "Too few indexes on the fact tables",
+        "D": "The warehouse uses surrogate keys"
+      },
+      "correct_option": "B",
+      "explanation": "Governance sets shared definitions and conformed dimensions. Without them, each mart answers the same question differently.",
+      "question_id": 2812
+    },
+    {
+      "number": 53,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Which value fills the blank so that a new version of customer 101 gets its own key?\n\n```sql\nINSERT INTO dim_customer (customer_sk, customer_id, city, valid_from, valid_to, is_current)\nVALUES (____, 101, 'Lisbon', CURRENT_DATE, NULL, TRUE);\n```",
+      "options": {
+        "A": "nextval('dim_customer_seq')",
+        "B": "101",
+        "C": "CURRENT_DATE",
+        "D": "TRUE"
+      },
+      "correct_option": "A",
+      "explanation": "Each version needs its own warehouse-generated surrogate key. The natural key 101 repeats across versions, so it cannot identify a single row.",
+      "question_id": 2813
+    },
+    {
+      "number": 54,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Which expression fills the blank so that the query returns only orders with no matching customer?\n\n```sql\nSELECT o.order_id, c.name\nFROM orders AS o\nLEFT JOIN customers AS c\n    ON ____ = c.customer_id\nWHERE c.customer_id IS NULL;\n```",
+      "options": {
+        "A": "o.customer_id",
+        "B": "o.order_id",
+        "C": "c.name",
+        "D": "o.order_date"
+      },
+      "correct_option": "A",
+      "explanation": "The join key must be the order's customer reference. A LEFT JOIN keeps every order, and unmatched orders show NULL on the customer side.",
+      "question_id": 2814
+    },
+    {
+      "number": 55,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "The query below is invalid because one selected column is missing from GROUP BY. Which column fills the blank?\n\n```sql\nSELECT region, product, SUM(amount) AS total\nFROM sales\nGROUP BY region, ____;\n```",
+      "options": {
+        "A": "product",
+        "B": "SUM(amount)",
+        "C": "amount",
+        "D": "COUNT(*)"
+      },
+      "correct_option": "A",
+      "explanation": "Every selected column that is not inside an aggregate must appear in GROUP BY. SUM(amount) is an aggregate and cannot be grouped.",
+      "question_id": 2815
+    },
+    {
+      "number": 56,
+      "kind": "code",
+      "difficulty": "hard",
+      "question_text": "Which command fills the blank to refresh the planner's statistics after the cleanup?\n\n```sql\n-- After a large update, reclaim space and refresh planner statistics\nVACUUM sales;\n____ sales;\n```",
+      "options": {
+        "A": "ANALYZE",
+        "B": "COPY",
+        "C": "UNLOAD",
+        "D": "ALTER"
+      },
+      "correct_option": "A",
+      "explanation": "VACUUM reorders rows and reclaims space. ANALYZE updates the statistics the planner uses to choose efficient plans.",
+      "question_id": 2816
+    },
+    {
+      "number": 57,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "A full backup takes $T_f = 6$ hours and each incremental backup takes $T_i = 0.5$ hours. Recovery at day $k$ restores the full backup and all $k$ incrementals, so $T_{rec} = T_f + k\\,T_i$. What is $T_{rec}$ for $k = 10$?",
+      "options": {
+        "A": "$11$ hours",
+        "B": "$10.5$ hours",
+        "C": "$6.5$ hours",
+        "D": "$60$ hours"
+      },
+      "correct_option": "A",
+      "explanation": "$T_{rec} = 6 + 10 \\cdot 0.5 = 11$ hours.",
+      "question_id": 2817
+    },
+    {
+      "number": 58,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "A fact table starts with $R_0 = 2 \\times 10^6$ rows and grows by $10\\%$ per month, so $R(t) = R_0\\,(1.1)^t$. What is $R(12)$?",
+      "options": {
+        "A": "$2.2 \\times 10^6$ rows",
+        "B": "$3.1 \\times 10^6$ rows",
+        "C": "$6.3 \\times 10^6$ rows",
+        "D": "$12.0 \\times 10^6$ rows"
+      },
+      "correct_option": "C",
+      "explanation": "$1.1^{12} \\approx 3.14$, so $R(12) \\approx 2 \\times 10^6 \\cdot 3.14 \\approx 6.3 \\times 10^6$ rows.",
+      "question_id": 2818
+    },
+    {
+      "number": 59,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "For one product, a daily-grain fact table holds $365$ rows per year and a monthly-grain table holds $12$ rows per year. What is the ratio of daily rows to monthly rows, $\\frac{365}{12}$, rounded to one decimal?",
+      "options": {
+        "A": "$\\approx 30.4$",
+        "B": "$\\approx 365$",
+        "C": "$\\approx 1.8$",
+        "D": "$\\approx 12$"
+      },
+      "correct_option": "A",
+      "explanation": "$\\frac{365}{12} \\approx 30.4$. A finer grain multiplies the row count, which drives storage, load time and query cost.",
+      "question_id": 2819
+    },
+    {
+      "number": 60,
+      "kind": "equation",
+      "difficulty": "hard",
+      "question_text": "A $2$ TB dataset compresses by a factor of $4$. Compression is applied first, and then an index overhead of $50\\%$ is added to the compressed size. What is the total storage?",
+      "options": {
+        "A": "$0.5$ TB",
+        "B": "$0.75$ TB",
+        "C": "$1.5$ TB",
+        "D": "$2$ TB"
+      },
+      "correct_option": "B",
+      "explanation": "$\\frac{2}{4} \\cdot 1.5 = 0.75$ TB. The overhead applies to the compressed size, not to the original.",
+      "question_id": 2820
+    },
+    {
+      "number": 61,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A new analytics platform serves many BI tools with unpredictable queries. What is the strongest design strategy?",
+      "options": {
+        "A": "Normalize everything to third normal form and let each tool join as needed",
+        "B": "Design the dimensional model from the business questions and expected reports, then denormalize selectively where measured query patterns require it",
+        "C": "Copy the transactional schema unchanged",
+        "D": "Store everything in one wide table with no dimensions"
+      },
+      "correct_option": "B",
+      "explanation": "Starting from business questions keeps the model aligned with its use. Selective denormalization is then justified by evidence rather than habit.",
+      "question_id": 2821
+    },
+    {
+      "number": 62,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "An on-premises warehouse must move to the cloud with at most one hour of downtime at cutover. Which plan best fits?",
+      "options": {
+        "A": "Stop all loads for a weekend and copy the files",
+        "B": "Replicate changes continuously in a phased migration, reconcile counts and checksums, then cut over in a short window with a rollback path",
+        "C": "Run both systems in production with no reconciliation",
+        "D": "Migrate only the most recent month and archive the rest without validation"
+      },
+      "correct_option": "B",
+      "explanation": "Continuous replication keeps the target close to the source, so cutover is short. Reconciliation proves the data matches, and a rollback path limits the risk.",
+      "question_id": 2822
+    },
+    {
+      "number": 63,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A team believes its disaster recovery plan works because backups run every night. What is the most important gap to close?",
+      "options": {
+        "A": "The backup compression ratio",
+        "B": "Regular restore tests that prove recovery within the required time and with data integrity",
+        "C": "The number of indexes on the fact tables",
+        "D": "The names of the backup files"
+      },
+      "correct_option": "B",
+      "explanation": "A backup that has never been restored is an assumption. Restore tests verify the recovery time and integrity that the plan promises.",
+      "question_id": 2823
+    },
+    {
+      "number": 64,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "For a new data domain, what is the most sound governance sequence?",
+      "options": {
+        "A": "Build dashboards, then assign owners, then write quality rules",
+        "B": "Define ownership, policies and quality rules first, then automate validation and monitor against them",
+        "C": "Buy a governance tool, then decide what data it should govern",
+        "D": "Start monitoring only after users complain"
+      },
+      "correct_option": "B",
+      "explanation": "Automation and monitoring need clear owners and rules to check against. Tools come after the decisions they are meant to enforce.",
+      "question_id": 2824
+    },
+    {
+      "number": 65,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Two departments must report the same revenue figure, and executives need the totals to reconcile. What is the most defensible architecture?",
+      "options": {
+        "A": "Two independent marts with separate ETL pipelines",
+        "B": "Shared conformed dimensions and definitions in an enterprise layer, with department marts built on top",
+        "C": "One report that hides the difference between the two figures",
+        "D": "Moving revenue into the reporting tool only"
+      },
+      "correct_option": "B",
+      "explanation": "Conformed dimensions give both departments the same definitions and keys. Marts built on top then reconcile by design.",
+      "question_id": 2825
+    },
+    {
+      "number": 66,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A colleague claims ELT is always better than ETL because storage is cheap. What is the strongest critical response?",
+      "options": {
+        "A": "Agree, since ETL is obsolete",
+        "B": "ELT suits scalable transformation inside the warehouse, but ETL remains preferable when data must be cleaned or masked before it lands, for compliance or cost reasons",
+        "C": "ETL is always faster than ELT",
+        "D": "Governance does not depend on the choice"
+      },
+      "correct_option": "B",
+      "explanation": "The choice depends on where transformations can run safely and cheaply. Compliance rules can require cleaning or masking before data is stored.",
+      "question_id": 2826
+    },
+    {
+      "number": 67,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Pushing warehouse data back into operational tools such as a CRM or a marketing platform creates which strategic risk?",
+      "options": {
+        "A": "Operational tools cannot store text",
+        "B": "Daily processes now depend on warehouse freshness and definitions, so sync failures and metric drift directly affect the business",
+        "C": "Warehouse storage becomes free",
+        "D": "Surrogate keys stop working"
+      },
+      "correct_option": "B",
+      "explanation": "Once operations depend on the warehouse, the sync needs owners, service levels and monitoring, and metric definitions must be stable.",
+      "question_id": 2827
+    },
+    {
+      "number": 68,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A 50 TB fact table is mostly queried by date ranges and loaded every day. Which strategy best balances performance and maintenance?",
+      "options": {
+        "A": "A single global index on every column",
+        "B": "Range partitioning by date, a sort key aligned with date filters, and loads that rebuild only the affected partitions",
+        "C": "Hash partitioning on a random key with no date structure",
+        "D": "Vertical partitions that split every row across several tables"
+      },
+      "correct_option": "B",
+      "explanation": "Date partitions let queries skip irrelevant data and let loads and maintenance touch only the partitions that changed.",
+      "question_id": 2828
+    },
+    {
+      "number": 69,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A business cannot accept losing more than 15 minutes of data after a failure. Which approach satisfies this requirement?",
+      "options": {
+        "A": "Nightly full backups",
+        "B": "Continuous or frequent replication or log shipping, so the last recoverable point is within 15 minutes",
+        "C": "Weekly snapshots",
+        "D": "Backups stored only in the cloud"
+      },
+      "correct_option": "B",
+      "explanation": "The tolerable data loss is the recovery point objective (RPO). A nightly backup can lose up to a day, so capture frequency must match the RPO.",
+      "question_id": 2829
+    },
+    {
+      "number": 70,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "Legacy stored procedures hold business logic that must move to a new platform. What is the best long-term migration approach?",
+      "options": {
+        "A": "Port each procedure line by line to the new engine",
+        "B": "Extract the logic into version-controlled, tested transformation code on the new platform, and retire the procedures it replaces",
+        "C": "Leave all the logic in procedures indefinitely",
+        "D": "Delete the logic and rely on the BI tool"
+      },
+      "correct_option": "B",
+      "explanation": "Moving logic into tested, versioned code reduces coupling to one database engine and makes the logic easier to change and verify.",
+      "question_id": 2830
+    },
+    {
+      "number": 71,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "A report became slow after a source change. What is the best first diagnostic step?",
+      "options": {
+        "A": "Add more hardware",
+        "B": "Inspect the execution plan and its cost, and check statistics and index use, before changing indexes or hardware",
+        "C": "Drop the dimension tables",
+        "D": "Disable logging"
+      },
+      "correct_option": "B",
+      "explanation": "The execution plan shows where time is spent. Changes made without it often treat symptoms or add cost without fixing the cause.",
+      "question_id": 2831
+    },
+    {
+      "number": 72,
+      "kind": "concept",
+      "difficulty": "expert",
+      "question_text": "When are pre-computed aggregates most justified?",
+      "options": {
+        "A": "For every table, regardless of query frequency",
+        "B": "When a small set of frequent, expensive reports dominates the load and the staleness trade-off is acceptable",
+        "C": "When the data never changes",
+        "D": "When there is no staging area"
+      },
+      "correct_option": "B",
+      "explanation": "Aggregates trade storage and maintenance for speed. They pay off when the same expensive queries run often and slightly stale results are acceptable.",
+      "question_id": 2832
+    },
+    {
+      "number": 73,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Which statement fills the blank so that closing the old version and inserting the new one succeed or fail together?\n\n```sql\nBEGIN;\n\nUPDATE dim_customer\nSET valid_to = CURRENT_DATE, is_current = FALSE\nWHERE customer_id = 101 AND is_current = TRUE;\n\nINSERT INTO dim_customer (customer_sk, customer_id, city, valid_from, valid_to, is_current)\nVALUES (nextval('dim_customer_seq'), 101, 'Porto', CURRENT_DATE, NULL, TRUE);\n\n____;\n```",
+      "options": {
+        "A": "COMMIT",
+        "B": "ROLLBACK",
+        "C": "ANALYZE",
+        "D": "VACUUM"
+      },
+      "correct_option": "A",
+      "explanation": "The two statements form one atomic change. COMMIT makes both visible together, so no customer ends up with zero or two current rows.",
+      "question_id": 2833
+    },
+    {
+      "number": 74,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Which strategy fills the blank so that date-range queries and daily loads touch only the relevant data?\n\n```sql\nCREATE TABLE sales (\n    sale_id BIGINT,\n    order_date DATE,\n    amount DECIMAL(12,2)\n)\nPARTITION BY ____ (order_date);\n```",
+      "options": {
+        "A": "RANGE",
+        "B": "HASH",
+        "C": "LIST",
+        "D": "VERTICAL"
+      },
+      "correct_option": "A",
+      "explanation": "Range partitioning on a date keeps each period in its own partition, so filtered queries and daily loads only read or write the partitions they need.",
+      "question_id": 2834
+    },
+    {
+      "number": 75,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Which option fills the blank so that readers keep querying the old result while the new one is built?\n\n```sql\nCREATE MATERIALIZED VIEW mv_monthly_revenue AS\nSELECT DATE_TRUNC('month', order_date) AS month, SUM(amount) AS revenue\nFROM sales\nGROUP BY 1;\n\nREFRESH MATERIALIZED VIEW ____ mv_monthly_revenue;\n```",
+      "options": {
+        "A": "CONCURRENTLY",
+        "B": "FORCE",
+        "C": "INCREMENTAL",
+        "D": "ONLINE"
+      },
+      "correct_option": "A",
+      "explanation": "CONCURRENTLY lets readers keep using the existing result during the refresh. In PostgreSQL it requires a unique index on the materialized view.",
+      "question_id": 2835
+    },
+    {
+      "number": 76,
+      "kind": "code",
+      "difficulty": "expert",
+      "question_text": "Which action fills the blank so that a Type 1 dimension overwrites matched rows without keeping history?\n\n```sql\nMERGE INTO dim_product AS d\nUSING staging_product AS s\n    ON d.product_id = s.product_id\nWHEN MATCHED THEN ____ SET d.product_name = s.product_name;\n```",
+      "options": {
+        "A": "UPDATE",
+        "B": "INSERT",
+        "C": "DELETE",
+        "D": "SELECT"
+      },
+      "correct_option": "A",
+      "explanation": "A Type 1 change overwrites the matched row in place, so the matched branch is an update. Inserting a new row would be a Type 2 pattern.",
+      "question_id": 2836
+    },
+    {
+      "number": 77,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "A warehouse holds $D_0 = 40$ TB and grows by $\\Delta = 3$ TB per month, so its size after $m$ months is $S(m) = D_0 + m\\Delta$. With a budget of $100$ TB, what is the largest whole number of months $m$ that fits?",
+      "options": {
+        "A": "$20$",
+        "B": "$18$",
+        "C": "$33$",
+        "D": "$60$"
+      },
+      "correct_option": "A",
+      "explanation": "$40 + 3m \\le 100$ gives $m \\le 20$. At $m = 20$ the warehouse reaches exactly $100$ TB.",
+      "question_id": 2837
+    },
+    {
+      "number": 78,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "A restore must process $S = 6$ TB at a throughput of $v = 0.5$ TB per hour, so the restore time is $t = \\frac{S}{v}$. How long does the restore take?",
+      "options": {
+        "A": "$3$ hours",
+        "B": "$6$ hours",
+        "C": "$12$ hours",
+        "D": "$0.08$ hours"
+      },
+      "correct_option": "C",
+      "explanation": "$t = \\frac{6}{0.5} = 12$ hours. Restore planning must use real throughput, because a recovery time objective is only met if the restore fits inside it.",
+      "question_id": 2838
+    },
+    {
+      "number": 79,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "A pre-computed aggregate costs $600$ seconds of compute each night and saves $2$ seconds on each of $1000$ queries per day. The net daily saving is $n \\cdot q - C$, with $n = 1000$, $q = 2$ and $C = 600$. What is the net saving in seconds?",
+      "options": {
+        "A": "$1400$ seconds",
+        "B": "$2600$ seconds",
+        "C": "$600$ seconds",
+        "D": "$-1400$ seconds"
+      },
+      "correct_option": "A",
+      "explanation": "The queries save $1000 \\cdot 2 = 2000$ seconds, minus the $600$ seconds of nightly rebuild, which leaves $1400$ seconds.",
+      "question_id": 2839
+    },
+    {
+      "number": 80,
+      "kind": "equation",
+      "difficulty": "expert",
+      "question_text": "A replication backlog holds $B = 7.2 \\times 10^6$ rows at cutover. Replication moves $r = 2000$ rows per second while new inflow adds $\\lambda = 500$ rows per second. The drain time is $t = \\frac{B}{r - \\lambda}$. How many minutes does the drain take?",
+      "options": {
+        "A": "$80$ minutes",
+        "B": "$60$ minutes",
+        "C": "$4800$ minutes",
+        "D": "$20$ minutes"
+      },
+      "correct_option": "A",
+      "explanation": "$t = \\frac{7.2 \\times 10^6}{1500} = 4800$ seconds, which is $80$ minutes. A backlog that drains slowly can push cutover past its downtime budget.",
+      "question_id": 2840
+    }
+  ],
+  "category_confirmed_on": "2026-12-14",
+  "registered_question_ids": [
+    2761,
+    2762,
+    2763,
+    2764,
+    2765,
+    2766,
+    2767,
+    2768,
+    2769,
+    2770,
+    2771,
+    2772,
+    2773,
+    2774,
+    2775,
+    2776,
+    2777,
+    2778,
+    2779,
+    2780,
+    2781,
+    2782,
+    2783,
+    2784,
+    2785,
+    2786,
+    2787,
+    2788,
+    2789,
+    2790,
+    2791,
+    2792,
+    2793,
+    2794,
+    2795,
+    2796,
+    2797,
+    2798,
+    2799,
+    2800,
+    2801,
+    2802,
+    2803,
+    2804,
+    2805,
+    2806,
+    2807,
+    2808,
+    2809,
+    2810,
+    2811,
+    2812,
+    2813,
+    2814,
+    2815,
+    2816,
+    2817,
+    2818,
+    2819,
+    2820,
+    2821,
+    2822,
+    2823,
+    2824,
+    2825,
+    2826,
+    2827,
+    2828,
+    2829,
+    2830,
+    2831,
+    2832,
+    2833,
+    2834,
+    2835,
+    2836,
+    2837,
+    2838,
+    2839,
+    2840
+  ]
+}
