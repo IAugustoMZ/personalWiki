@@ -50,44 +50,44 @@
 
 Notas com a seção **Databricks notebook examples** trazem trechos de código pensados para rodar em notebooks Databricks, com `spark`, `display()` e `dbutils` disponíveis no runtime.
 
-- `00_dtb_mlpa_12082026.md`
-- `01_dtb_mlpa_14082026.md`
-- `02_dtb_mlpa_17082026.md`
-- `03_dtb_mlpa_18082026.md`
-- `04_dtb_mlpa_19082026.md`
-- `05_dtb_mlpa_20082026.md`
-- `06_dtb_mlpa_21082026.md`
-- `07_dtb_mlpa_24082026.md`
-- `08_dtb_mlpa_28082026.md`
-- `09_dtb_mlpa_01092026.md`
-- `10_dtb_mlpa_03092026.md`
-- `11_dtb_mlpa_09092026.md`
-- `12_dtb_mlpa_14092026.md`
-- `13_dtb_mlpa_15092026.md`
-- `14_dtb_mlpa_16092026.md`
-- `15_dtb_mlpa_21092026.md`
-- `16_dtb_mlpa_22092026.md`
-- `17_dtb_mlpa_23092026.md`
-- `18_dtb_mlpa_24092026.md`
-- `19_dtb_mlpa_25092026.md`
-- `20_dtb_mlpa_28092026.md`
-- `21_dtb_mlpa_29092026.md`
-- `22_dtb_mlpa_30092026.md`
-- `23_dtb_mlpa_01102026.md`
-- `24_dtb_mlpa_07102026.md`
-- `25_dtb_mlpa_29102026.md`
-- `26_dtb_mlpa_04112026.md`
-- `27_dtb_mlpa_05112026.md`
-- `28_dtb_mlpa_09112026.md`
-- `29_dtb_mlpa_11112026.md`
-- `30_dtb_mlpa_13112026.md`
-- `31_dtb_mlpa_17112026.md`
-- `32_dtb_mlpa_18112026.md`
-- `33_dtb_mlpa_19112026.md`
-- `34_dtb_mlpa_23112026.md`
-- `35_dtb_mlpa_24112026.md`
-- `36_dtb_mlpa_25112026.md`
-- `37_dtb_mlpa_26112026.md`
+- [00_dtb_mlpa_12082026.md](00_dtb_mlpa_12082026.md)
+- [01_dtb_mlpa_14082026.md](01_dtb_mlpa_14082026.md)
+- [02_dtb_mlpa_17082026.md](02_dtb_mlpa_17082026.md)
+- [03_dtb_mlpa_18082026.md](03_dtb_mlpa_18082026.md)
+- [04_dtb_mlpa_19082026.md](04_dtb_mlpa_19082026.md)
+- [05_dtb_mlpa_20082026.md](05_dtb_mlpa_20082026.md)
+- [06_dtb_mlpa_21082026.md](06_dtb_mlpa_21082026.md)
+- [07_dtb_mlpa_24082026.md](07_dtb_mlpa_24082026.md)
+- [08_dtb_mlpa_28082026.md](08_dtb_mlpa_28082026.md)
+- [09_dtb_mlpa_01092026.md](09_dtb_mlpa_01092026.md)
+- [10_dtb_mlpa_03092026.md](10_dtb_mlpa_03092026.md)
+- [11_dtb_mlpa_09092026.md](11_dtb_mlpa_09092026.md)
+- [12_dtb_mlpa_14092026.md](12_dtb_mlpa_14092026.md)
+- [13_dtb_mlpa_15092026.md](13_dtb_mlpa_15092026.md)
+- [14_dtb_mlpa_16092026.md](14_dtb_mlpa_16092026.md)
+- [15_dtb_mlpa_21092026.md](15_dtb_mlpa_21092026.md)
+- [16_dtb_mlpa_22092026.md](16_dtb_mlpa_22092026.md)
+- [17_dtb_mlpa_23092026.md](17_dtb_mlpa_23092026.md)
+- [18_dtb_mlpa_24092026.md](18_dtb_mlpa_24092026.md)
+- [19_dtb_mlpa_25092026.md](19_dtb_mlpa_25092026.md)
+- [20_dtb_mlpa_28092026.md](20_dtb_mlpa_28092026.md)
+- [21_dtb_mlpa_29092026.md](21_dtb_mlpa_29092026.md)
+- [22_dtb_mlpa_30092026.md](22_dtb_mlpa_30092026.md)
+- [23_dtb_mlpa_01102026.md](23_dtb_mlpa_01102026.md)
+- [24_dtb_mlpa_07102026.md](24_dtb_mlpa_07102026.md)
+- [25_dtb_mlpa_29102026.md](25_dtb_mlpa_29102026.md)
+- [26_dtb_mlpa_04112026.md](26_dtb_mlpa_04112026.md)
+- [27_dtb_mlpa_05112026.md](27_dtb_mlpa_05112026.md)
+- [28_dtb_mlpa_09112026.md](28_dtb_mlpa_09112026.md)
+- [29_dtb_mlpa_11112026.md](29_dtb_mlpa_11112026.md)
+- [30_dtb_mlpa_13112026.md](30_dtb_mlpa_13112026.md)
+- [31_dtb_mlpa_17112026.md](31_dtb_mlpa_17112026.md)
+- [32_dtb_mlpa_18112026.md](32_dtb_mlpa_18112026.md)
+- [33_dtb_mlpa_19112026.md](33_dtb_mlpa_19112026.md)
+- [34_dtb_mlpa_23112026.md](34_dtb_mlpa_23112026.md)
+- [35_dtb_mlpa_24112026.md](35_dtb_mlpa_24112026.md)
+- [36_dtb_mlpa_25112026.md](36_dtb_mlpa_25112026.md)
+- [37_dtb_mlpa_26112026.md](37_dtb_mlpa_26112026.md)
 
 ## Questões de revisão
 
@@ -99,4 +99,4 @@ Rodada 3: mais 120 perguntas aprovadas (30 por nível) em [`questions/databricks
 
 Rodada 4: mais 40 perguntas aprovadas (10 por nível) em [`questions/databricks_mlpa_round4.json`](../../../questions/databricks_mlpa_round4.json), registradas no tópico 50 do timesheet (IDs 2721–2760). Cada nível inclui 6 perguntas conceituais, 2 de código e 2 de equações. Total: 320 perguntas, 80 por nível.
 
-Voltar para [Databricks Certifications](../README.md).
+Navegação: [Personal Knowledge Wiki](../../../README.md) → [Certificações Profissionais](../../README.md) → [Databricks Certifications](../README.md).

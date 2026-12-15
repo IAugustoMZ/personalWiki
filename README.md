@@ -51,7 +51,8 @@ pesquisável. A organização favorece três movimentos:
 | Construir fundamentos de dados | [Cursos](courses/README.md) | [Fundamentos de Engenharia de Dados](courses/data_engineering_fundamentals/README.md) |
 | Seguir uma formação completa | [Formação de Engenheiro de Dados](courses/data_engineer_formation/README.md) | módulos de cloud, lakehouse, SQL, dbt, Spark e governança |
 | Estudar analytics e BI | [Power BI](courses/microsoft_power_bi_for_business_intelligence_and_data_science/README.md) | [Questões de revisão](questions/README.md) |
-| Preparar uma certificação | [Certificações](certifications/README.md) | [Databricks ML Practitioner](certifications/databricks/machine_learning_practitioner_associate/README.md) |
+| Preparar uma certificação | [Certificações](certifications/README.md) | [Databricks ML Practitioner](certifications/databricks/machine_learning_practitioner_associate/README.md) e [Azure AI-300](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md) |
+| Experimentar com ML no Azure | [AI-300: AutoML e MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/02_ai300_mlops_02122026.md) | configuração de jobs, limites de treinamento, comparação de modelos e tracking em notebooks |
 | Consultar arquiteturas visuais | [Artefatos](artifacts/README.md) | diagramas de lakehouse, governança, ML e carreira |
 | Praticar idiomas | [Idiomas](languages/README.md) | notas do Duolingo e questões de revisão |
 | Revisitar leituras | [Livros](books/README.md) | [The Trusted Advisor](books/the_trusted_advisor/README.md) |
@@ -101,7 +102,7 @@ flowchart LR
 
     ---
 
-    Preparação de dados, feature engineering, modelagem, avaliação e MLOps.
+    Preparação de dados, feature engineering, modelagem, avaliação e MLOps em Databricks e Azure.
 
     [→ Abrir certificações](certifications/README.md)
 
@@ -115,10 +116,22 @@ flowchart LR
 
 </div>
 
+### Azure AI-300: sequência de estudo
+
+A trilha de [Machine Learning Operations Engineer Associate](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md)
+reúne três notas, do ciclo de vida de ML à experimentação com AutoML e MLflow:
+
+| Data | Conteúdo |
+|---|---|
+| 30/11/2026 | [Ciclo de vida, ingestão de dados, serviços de treinamento e compute](certifications/microsoft_azure/ai300_mlops_engineer_associate/00_ai300_mlops_30112026.md) |
+| 01/12/2026 | [Endpoints batch e tempo real, experimentação e preparação de dados para AutoML](certifications/microsoft_azure/ai300_mlops_engineer_associate/01_ai300_mlops_01122026.md) |
+| 02/12/2026 | [Jobs AutoML com Python SDK, métricas, limites, guardrails e tracking com MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/02_ai300_mlops_02122026.md) |
+
 ## Site de documentação
 
 O site usa [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) e é publicado no
-GitHub Pages a cada alteração na branch `main`.
+GitHub Pages a cada alteração na branch `main`. Pull requests para `main` passam pelo build
+estrito antes do merge. O ambiente de documentação requer Python `>=3.11,<3.14` e Poetry.
 
 ```bash
 # instalar as ferramentas do site
@@ -132,7 +145,9 @@ poetry run mkdocs build --strict
 ```
 
 O site publicado está em [`IAugustoMZ.github.io/personalWiki`](https://IAugustoMZ.github.io/personalWiki/).
-Se preferir Docker, use `docker compose up --build` para iniciar o ambiente do repositório.
+Se preferir Docker, ajuste o volume de `docker-compose.yml` para o caminho do seu checkout e
+use `docker compose up --build` para iniciar o container de ferramentas. O comando padrão
+mantém o container ativo. Para visualizar a documentação localmente, use `poetry run mkdocs serve`.
 
 ### Como a publicação funciona
 
@@ -176,17 +191,24 @@ a hierarquia de categoria, subcategoria e tópico do timesheet antes de gerar a 
 O fluxo padrão pede aprovação das questões por número antes da importação. Os registros
 ficam em `questions/`, com validação, metadados e referência ao tópico utilizado.
 
+O [catálogo de questões](questions/README.md) documenta a validação das rodadas e o registro
+no timesheet. O utilitário `questions/register_questions.py` simula a importação por padrão;
+`--apply` grava os itens aprovados no SQLite, com backup e uma única transação. A
+[rodada de modelagem e governança de data warehouses](questions/modeling_dw_round1.json)
+acrescenta 80 perguntas, 20 por dificuldade, à revisão da formação de engenharia de dados.
+
 ## Mapa do repositório
 
 | Caminho | Conteúdo |
 |---|---|
 | [`courses/`](courses/README.md) | formações, cursos e módulos de estudo |
 | [`certifications/`](certifications/README.md) | preparação para certificações técnicas |
-| [`languages/`](languages/README.md) | sessões de espanhol, chinês e japonês |
+| [`languages/`](languages/README.md) | espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno |
 | [`books/`](books/README.md) | notas de leitura organizadas por livro |
 | [`questions/`](questions/README.md) | bancos de questões para revisão |
 | [`artifacts/`](artifacts/README.md) | diagramas, imagens e fontes visuais |
 | [`stylesheets/`](stylesheets/tech.css) | identidade visual do site |
+| `scripts/` | criação interativa de notas com Bash; instruções no README da pasta no repositório |
 | `wiki_nav.py` | gerador da navegação do MkDocs |
 | `Makefile` | comandos curtos para criação e documentação |
 

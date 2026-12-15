@@ -85,4 +85,4 @@ Itens cujo enunciado já existe no tópico são pulados e informados na saída.
 3. Registre a dúvida e volte ao conceito correspondente.
 4. Repita em intervalos diferentes para consolidar a memória.
 
-Voltar para a [Personal Knowledge Wiki](../README.md).
+Navegação: [Personal Knowledge Wiki](../README.md).

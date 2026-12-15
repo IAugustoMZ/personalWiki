@@ -10,6 +10,6 @@
 - Modelos, materializações incrementais, refatoração, testes, integridade referencial e segurança no dbt.
 - Migração para Data Warehouse, Snowflake, backup, recuperação e orquestração.
 
-As notas vão de `00_def_absql_01112024.md` a `25_def_absql_17022025.md`.
+As notas vão de [00_def_absql_01112024.md](00_def_absql_01112024.md) a [25_def_absql_17022025.md](25_def_absql_17022025.md).
 
-Voltar para [Formação Engenheiro de Dados](../README.md).
+Navegação: [Personal Knowledge Wiki](../../../README.md) → [Trilhas de Cursos](../../README.md) → [Formação de Engenheiro de Dados](../README.md).

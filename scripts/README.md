@@ -9,8 +9,11 @@ Script interativo para criar novas entradas de notas Markdown.
 ### Uso
 
 ```bash
-./new_entry.sh
+./scripts/new_entry.sh
 ```
+
+Execute os comandos a partir da raiz do repositório, com Bash instalado (por exemplo, Git
+Bash ou WSL no Windows). O script usa `mapfile`, disponível no Bash 4 ou superior.
 
 Ou via Makefile:
 
@@ -31,11 +34,12 @@ make new-entry
 
 ```
 == Select folder inside: (root) ==
-  1) certifications
-  2) courses
-  3) languages
-  4) questions
-Select an option: 2
+  1) books
+  2) certifications
+  3) courses
+  4) languages
+  5) scripts
+Select an option: 3
 
 == Select folder inside: courses ==
   0) .. (go up)
@@ -53,3 +57,5 @@ Next number: 13
 Enter the entry date (DDMMYYYY): 26102025
 Created: courses/data_engineer_formation/pyspark_kafka_processamento_batch_streaming/13_def_spkbst_26102025.md
 ```
+
+Navegação: [Personal Knowledge Wiki](../README.md).

@@ -10,6 +10,6 @@
 - Armazenamento distribuído, SQL, NoSQL, Data Warehouse, Data Lake e Lakehouse.
 - Formatos de arquivo, sistemas distribuídos, modelagem, granularidade e linhagem de dados.
 
-As notas vão de `00_def_27052023.md` a `23_def_07012024.md`.
+As notas vão de [00_def_27052023.md](00_def_27052023.md) a [23_def_07012024.md](23_def_07012024.md).
 
-Voltar para [Cursos](../README.md).
+Navegação: [Personal Knowledge Wiki](../../README.md) → [Trilhas de Cursos](../README.md).

@@ -40,4 +40,4 @@ As notas seguem o padrão `NN_lan_<sigla>_DDMMYYYY.md`. As páginas de nível do
 
 O [catálogo de revisão](../questions/README.md) reúne perguntas de múltipla escolha nas dificuldades `easy`, `medium`, `hard` e `expert`. O nível 22 de italiano e as primeiras cinco unidades de latim e grego têm 80 perguntas novas por idioma.
 
-Voltar para a [Personal Knowledge Wiki](../README.md).
+Navegação: [Personal Knowledge Wiki](../README.md).

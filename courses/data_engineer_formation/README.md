@@ -50,4 +50,4 @@ flowchart LR
 3. Abra os [artefatos visuais](../../artifacts/README.md) quando uma arquitetura precisar de contexto.
 4. Relacione os conceitos às [questões de revisão](../../questions/README.md) e a exemplos executáveis.
 
-Voltar para [Cursos](../README.md) ou para a [Personal Knowledge Wiki](../../README.md).
+Navegação: [Personal Knowledge Wiki](../../README.md) → [Trilhas de Cursos](../README.md).
