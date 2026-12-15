@@ -14,4 +14,6 @@ Primeiras cinco unidades do curso de latim para falantes de inglês. A numeraç�
 
 ## Questões de revisão
 
-[80 perguntas das unidades 1–5](../../questions/latin_duolingo_levels_01_05_round1.json), com 20 perguntas por dificuldade. [Voltar ao laboratório de idiomas](../README.md).
+[80 perguntas das unidades 1–5](../../questions/latin_duolingo_levels_01_05_round1.json), com 20 perguntas por dificuldade.
+
+Navegação: [Personal Knowledge Wiki](../../README.md) → [Laboratório de Idiomas](../README.md).

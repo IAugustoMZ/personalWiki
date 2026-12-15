@@ -30,4 +30,4 @@
 Os artefatos são recursos visuais; a explicação conceitual correspondente está nas notas dos
 [cursos](../courses/README.md).
 
-Voltar para a [Personal Knowledge Wiki](../README.md).
+Navegação: [Personal Knowledge Wiki](../README.md).

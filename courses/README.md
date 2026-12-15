@@ -44,4 +44,4 @@ flowchart LR
 
 Os diagramas referenciados pelas notas ficam em [Artefatos](../artifacts/README.md).
 
-Voltar para a [Personal Knowledge Wiki](../README.md).
+Navegação: [Personal Knowledge Wiki](../README.md).

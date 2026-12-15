@@ -10,6 +10,6 @@
 - Estatística, machine learning, segmentação de clientes, detecção de anomalias e séries temporais.
 - Um caso de uso completo por nota (*Example Use Case*): KPIs, modelo de dados, medidas DAX, equações em LaTeX, diagramas Mermaid e dados de exemplo com resultados calculados.
 
-As notas vão de `00_pbi_10042023.md` a `10_pbi_20052023.md`. Para exercícios de revisão, veja [Questões](../../questions/README.md).
+As notas vão de [00_pbi_10042023.md](00_pbi_10042023.md) a [10_pbi_20052023.md](10_pbi_20052023.md). Para exercícios de revisão, veja [Questões](../../questions/README.md).
 
-Voltar para [Cursos](../README.md).
+Navegação: [Personal Knowledge Wiki](../../README.md) → [Trilhas de Cursos](../README.md).

@@ -1,6 +1,6 @@
 # Cursos de Aperfeiçoamento Profissional
 
-76 notas complementares da formação, com foco em carreira, habilidades profissionais e ferramentas práticas.
+78 notas complementares da formação, com foco em carreira, habilidades profissionais e ferramentas práticas.
 
 ## Tópicos cobertos
 
@@ -15,9 +15,9 @@
 - MLOps com Git e DVC para portfólios de projetos, gestão de código e dados.
 - Engenharia de software com IA generativa e vibe coding, e a transição da formação para a contratação.
 - Computação quântica aplicada a profissionais de dados.
-- Inteligência artificial aplicada ao serviço público: arquitetura de dados no setor público, governo digital, governança de IA e conformidade com a LGPD.
+- Inteligência artificial aplicada ao serviço público: arquitetura de dados no setor público, governo digital, governança de IA, prompts para documentos oficiais, valor público e conformidade com a LGPD.
 - Consultoria, ferramentas de IA e temas de desenvolvimento profissional.
 
-As notas vão de `00_def_pib_08012024.md` a `76_def_pib_12062026.md`. Diagramas relacionados, inclusive a matriz de Eisenhower, o círculo de controle, o framework SMART de metas, o diagrama radial de marca pessoal e o fluxo da metodologia STAR, estão em [Artefatos](../../../artifacts/README.md).
+As notas vão de [00_def_pib_08012024.md](00_def_pib_08012024.md) a [77_def_pib_15062026.md](77_def_pib_15062026.md). Diagramas relacionados, inclusive a matriz de Eisenhower, o círculo de controle, o framework SMART de metas, o diagrama radial de marca pessoal e o fluxo da metodologia STAR, estão em [Artefatos](../../../artifacts/README.md).
 
-Voltar para [Formação Engenheiro de Dados](../README.md).
+Navegação: [Personal Knowledge Wiki](../../../README.md) → [Trilhas de Cursos](../../README.md) → [Formação de Engenheiro de Dados](../README.md).

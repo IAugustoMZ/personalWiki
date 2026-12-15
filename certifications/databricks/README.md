@@ -6,4 +6,4 @@ Certificações oficiais da Databricks com foco em arquitetura, engenharia de da
 
 Preparação para a certificação Databricks ML Practitioner Associate. Abrange preparação de dados, feature engineering, seleção de modelos, treinamento, avaliação e deployment de modelos de ML no ambiente Databricks.
 
-Voltar para [Certificações](../README.md).
+Navegação: [Personal Knowledge Wiki](../../README.md) → [Certificações Profissionais](../README.md).

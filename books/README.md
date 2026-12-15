@@ -6,4 +6,4 @@ Notas de leitura organizadas por livro.
 |---|---|
 | [The Trusted Advisor](the_trusted_advisor/README.md) | Confiança, influência e relações profissionais |
 
-Voltar para a [Personal Knowledge Wiki](../README.md).
+Navegação: [Personal Knowledge Wiki](../README.md).

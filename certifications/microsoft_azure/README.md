@@ -6,4 +6,8 @@ Certificações oficiais da Microsoft voltadas ao Azure, com foco em machine lea
 
 Preparação para a certificação AI-300 (Microsoft Certified: Machine Learning Operations Engineer Associate). Abrange o ciclo de vida de soluções de machine learning no Azure Machine Learning, desde a definição do problema e a preparação de dados até o treinamento, o deployment e o monitoramento de modelos.
 
-Voltar para [Certificações](../README.md).
+As [três notas da trilha AI-300](ai300_mlops_engineer_associate/README.md) cobrem serviços e compute,
+endpoints batch e tempo real, preparação de dados com MLTable, featurização, configuração de
+experimentos AutoML com o Python SDK e tracking com MLflow em notebooks locais e no Azure.
+
+Navegação: [Personal Knowledge Wiki](../../README.md) → [Certificações Profissionais](../README.md).
