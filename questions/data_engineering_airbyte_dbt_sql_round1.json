@@ -1,410 +1,1132 @@
 {
+  "approved_by": "user (all 80 approved in chat)",
+  "approved_on": "2026-12-16",
   "topic": {
-    "subsubcategory_id": 0,
+    "subsubcategory_id": 54,
     "name": "Engenharia de Dados com Airbyte, DBT e SQL",
     "subcategory_id": 14,
-    "new_topic": true
+    "parent_category": "Data Engineering > Fundamentals"
   },
   "questions": [
-    {"number": 1, "difficulty": "easy", "kind": "concept",
-     "question_text": "In an incremental sync, which field is used to track which source records have already been replicated?",
-     "options": {"A": "The primary key", "B": "The cursor field, such as a timestamp or an increasing id", "C": "The foreign key", "D": "The partition key"},
-     "correct_option": "B",
-     "explanation": "The cursor field tracks progress. The most recent cursor value is stored as connection state, and only records with a greater value are read on the next sync. The primary key identifies records for deduplication, not for tracking progress."},
-    {"number": 2, "difficulty": "easy", "kind": "concept",
-     "question_text": "Which tool reads the database transaction log to detect inserts, updates and deletes for change data capture?",
-     "options": {"A": "dbt", "B": "Debezium", "C": "Snowflake Tasks", "D": "Airflow"},
-     "correct_option": "B",
-     "explanation": "Debezium reads the database log (for example the PostgreSQL logical decoding stream) and emits every change event. dbt transforms data already in the warehouse, Snowflake Tasks run scheduled SQL, and Airflow orchestrates jobs."},
-    {"number": 3, "difficulty": "easy", "kind": "concept",
-     "question_text": "What does the command `dbt run` do?",
-     "options": {"A": "It generates the documentation website", "B": "It executes the project's models and builds them as tables or views in the warehouse", "C": "It runs only the data tests", "D": "It pulls data from source APIs into the warehouse"},
-     "correct_option": "B",
-     "explanation": "dbt run compiles and executes every model, materializing each one as a table, view or incremental table in the data warehouse. Tests use dbt test, documentation uses dbt docs, and extraction is the job of an ingestion tool such as Airbyte."},
-    {"number": 4, "difficulty": "easy", "kind": "concept",
-     "question_text": "Which dbt command generates the documentation artifacts for a project?",
-     "options": {"A": "dbt docs generate", "B": "dbt docs serve", "C": "dbt debug", "D": "dbt compile"},
-     "correct_option": "A",
-     "explanation": "dbt docs generate creates the documentation artifacts. dbt docs serve only starts a local web server to browse them, dbt debug validates the project and the connection, and dbt compile renders the SQL without running it."},
-    {"number": 5, "difficulty": "easy", "kind": "code",
-     "question_text": "Complete the dbt command that runs only one model, named `orders`.\n\n```bash\ndbt run ____ orders\n```",
-     "options": {"A": "--select", "B": "--full-refresh", "C": "--debug", "D": "--docs"},
-     "correct_option": "A",
-     "explanation": "The --select flag (or -s) limits the run to the named model and its selection. --full-refresh rebuilds incremental models, --debug prints diagnostic information, and --docs is not a flag of dbt run."},
-    {"number": 6, "difficulty": "easy", "kind": "code",
-     "question_text": "Complete the command that rebuilds every incremental model from scratch.\n\n```bash\ndbt run ____\n```",
-     "options": {"A": "--select", "B": "--full-refresh", "C": "--threads", "D": "--target"},
-     "correct_option": "B",
-     "explanation": "--full-refresh drops and recreates incremental models from the full query. Without it, an incremental model only processes new or changed rows. The other flags select models, set parallelism or choose a target environment."},
-    {"number": 7, "difficulty": "easy", "kind": "code",
-     "question_text": "Complete the window function that numbers the rows within each department.\n\n```sql\nSELECT name, department,\n       ____() OVER (PARTITION BY department ORDER BY salary)\nFROM employees;\n```",
-     "options": {"A": "SUM", "B": "NTILE", "C": "LEAD", "D": "ROW_NUMBER"},
-     "correct_option": "D",
-     "explanation": "ROW_NUMBER() assigns a unique sequential number starting at 1 inside each partition, without reducing the number of rows. SUM aggregates, NTILE splits rows into buckets and requires an argument, and LEAD reads the following row's value."},
-    {"number": 8, "difficulty": "easy", "kind": "code",
-     "question_text": "Complete the common table expression definition.\n\n```sql\n____ recent_orders AS (\n    SELECT * FROM orders WHERE order_date >= '2025-01-01'\n)\nSELECT * FROM recent_orders;\n```",
-     "options": {"A": "DEFINE", "B": "TEMP", "C": "WINDOW", "D": "WITH"},
-     "correct_option": "D",
-     "explanation": "WITH names a common table expression, a temporary result that can be referenced later in the same query. The other keywords do not start a CTE in standard SQL."},
-    {"number": 9, "difficulty": "easy", "kind": "code",
-     "question_text": "Complete the join that keeps every customer, even those without orders.\n\n```sql\nSELECT c.name, o.id\nFROM customers c\n____ JOIN orders o ON o.customer_id = c.id;\n```",
-     "options": {"A": "LEFT", "B": "INNER", "C": "CROSS", "D": "RIGHT"},
-     "correct_option": "A",
-     "explanation": "A LEFT JOIN returns all rows from the left table and matches from the right, filling NULLs where there is no match. INNER keeps only matches, CROSS produces every combination, and RIGHT keeps every row of the right table instead."},
-    {"number": 10, "difficulty": "easy", "kind": "equation",
-     "question_text": "A CROSS JOIN combines table $A$, which has $|A| = 40$ rows, with table $B$, which has $|B| = 25$ rows. How many rows does the result contain, $|A \\times B|$?",
-     "options": {"A": "65", "B": "15", "C": "1000", "D": "40"},
-     "correct_option": "C",
-     "explanation": "A CROSS JOIN pairs every row of one table with every row of the other, so the result has $|A| \\cdot |B| = 40 \\cdot 25 = 1000$ rows. This is why CROSS joins are avoided on large tables."},
-    {"number": 11, "difficulty": "easy", "kind": "equation",
-     "question_text": "Mean imputation replaces a missing value with $\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i$. For the four observed values 10, 20, 30 and 40, what is $\\bar{x}$?",
-     "options": {"A": "25", "B": "20", "C": "30", "D": "24"},
-     "correct_option": "A",
-     "explanation": "The sum is 10 + 20 + 30 + 40 = 100, and dividing by n = 4 gives $\\bar{x} = 25$."},
-    {"number": 12, "difficulty": "easy", "kind": "equation",
-     "question_text": "A hash table stores $n = 75$ keys in $m = 100$ slots. What is its load factor $\\alpha = \\frac{n}{m}$?",
-     "options": {"A": "0.75", "B": "1.33", "C": "0.25", "D": "7.5"},
-     "correct_option": "A",
-     "explanation": "The load factor is $\\alpha = n / m = 75 / 100 = 0.75$. Lookups stay close to O(1) while the table is not too full, which is why the load factor matters."},
-    {"number": 13, "difficulty": "easy", "kind": "equation",
-     "question_text": "Backups run every $T = 6$ hours. If a failure happens just before the next backup, the worst-case data loss in hours is $L = T$. What is $L$?",
-     "options": {"A": "3", "B": "6", "C": "12", "D": "0"},
-     "correct_option": "B",
-     "explanation": "The recovery point objective is bounded by the backup interval. A failure just before the next backup loses everything written since the previous one, which is the full interval of 6 hours."},
-    {"number": 14, "difficulty": "easy", "kind": "equation",
-     "question_text": "Using `NTILE(4)` over $N = 100$ employees ordered by salary, how many rows does each group contain, $\\frac{N}{4}$?",
-     "options": {"A": "25", "B": "20", "C": "33", "D": "50"},
-     "correct_option": "A",
-     "explanation": "NTILE(k) splits the ordered rows into k groups of approximately equal size, so each of the four quartiles contains $100 / 4 = 25$ rows."},
-    {"number": 15, "difficulty": "easy", "kind": "concept",
-     "question_text": "Which kind of join returns only the rows that match in both tables?",
-     "options": {"A": "INNER JOIN", "B": "LEFT JOIN", "C": "FULL OUTER JOIN", "D": "CROSS JOIN"},
-     "correct_option": "A",
-     "explanation": "INNER JOIN keeps only pairs with matching keys in both tables. LEFT and FULL keep unmatched rows, and CROSS JOIN produces every combination regardless of keys."},
-    {"number": 16, "difficulty": "easy", "kind": "concept",
-     "question_text": "Which data quality dimension checks that no duplicate records exist?",
-     "options": {"A": "Accuracy", "B": "Uniqueness", "C": "Timeliness", "D": "Relevance"},
-     "correct_option": "B",
-     "explanation": "Uniqueness means there are no duplicates. Accuracy checks that values are correct, timeliness checks how up to date they are, and relevance checks whether they fit the purpose."},
-    {"number": 17, "difficulty": "easy", "kind": "concept",
-     "question_text": "In an ELT pipeline, where does the transformation step run?",
-     "options": {"A": "In a staging area, before loading", "B": "In the target system, after loading", "C": "Inside the source database only", "D": "Inside the connector that extracts the data"},
-     "correct_option": "B",
-     "explanation": "ELT loads the raw data first and transforms it inside the target system, typically the data warehouse or lakehouse. ETL is the variant that transforms in a staging area before loading."},
-    {"number": 18, "difficulty": "easy", "kind": "concept",
-     "question_text": "In dbt, which feature stores reusable Jinja-based SQL logic that can be called from models?",
-     "options": {"A": "Seeds", "B": "Macros", "C": "Snapshots", "D": "Sources"},
-     "correct_option": "B",
-     "explanation": "Macros are reusable functions written in Jinja and stored in the macros folder. Seeds hold CSV reference data, snapshots track history, and sources declare raw tables."},
-    {"number": 19, "difficulty": "easy", "kind": "concept",
-     "question_text": "What is a dbt seed?",
-     "options": {"A": "A snapshot of data that changes over time", "B": "A small CSV file loaded into the warehouse as reference data", "C": "A stored procedure in the warehouse", "D": "An API connector"},
-     "correct_option": "B",
-     "explanation": "Seeds load small, mostly static CSV files into the warehouse, which suits configuration tables and mapping tables. Snapshots capture changes over time, and stored procedures and connectors are not dbt seeds."},
-    {"number": 20, "difficulty": "easy", "kind": "concept",
-     "question_text": "If no materialization is configured, which one does dbt use by default for a model?",
-     "options": {"A": "table", "B": "incremental", "C": "view", "D": "ephemeral"},
-     "correct_option": "C",
-     "explanation": "The default materialization is view, so the model is stored as a query that runs whenever it is read. Tables and incremental models must be set explicitly in configuration."},
-    {"number": 21, "difficulty": "medium", "kind": "concept",
-     "question_text": "An incremental sync uses an `updated_at` cursor. A row is hard-deleted in the source. What happens to that row in the destination?",
-     "options": {"A": "It is removed automatically on the next sync", "B": "It stays in the destination, because the cursor query only returns rows whose cursor value is above the saved value", "C": "It is removed only if the job runs a full refresh", "D": "The sync fails with an integrity error"},
-     "correct_option": "B",
-     "explanation": "A deleted row no longer appears in the source query, so nothing tells the destination to remove it. Incremental syncs do not propagate deletes. Change data capture is the better fit when deletes must be reflected."},
-    {"number": 22, "difficulty": "medium", "kind": "concept",
-     "question_text": "A team needs a full history of how customer addresses changed, plus a current, deduplicated view. Which sync strategy fits best?",
-     "options": {"A": "Full overwrite each night", "B": "Incremental append only", "C": "Incremental with deduped history", "D": "CDC without a primary key"},
-     "correct_option": "C",
-     "explanation": "Deduped history keeps a history table with validity dates and a deduplicated table with one current copy per record. It needs a primary key to identify each record. Append keeps duplicates of every change and overwrite loses history."},
-    {"number": 23, "difficulty": "medium", "kind": "concept",
-     "question_text": "In incremental deduped history, what is the role of the primary key?",
-     "options": {"A": "It identifies which version of each record is the most recent one", "B": "It stores the cursor value between syncs", "C": "It encrypts the records in transit", "D": "It sets the partition layout of the destination"},
-     "correct_option": "A",
-     "explanation": "Several versions of the same record can arrive over time. The primary key groups them so the latest version can be selected for the deduplicated table."},
-    {"number": 24, "difficulty": "medium", "kind": "concept",
-     "question_text": "Why does dbt's `ref()` function matter for a project with many models?",
-     "options": {"A": "It builds a dependency graph so models run in order, and downstream models rebuild when upstream models change", "B": "It encrypts the referenced table", "C": "It copies the table into a seed file", "D": "It replaces the need for tests"},
-     "correct_option": "A",
-     "explanation": "ref() records the dependency between models. dbt uses those dependencies to form a directed acyclic graph, which sets the build order and shows which models are affected by a change."},
-    {"number": 25, "difficulty": "medium", "kind": "concept",
-     "question_text": "Which dbt materialization stores no data and reruns its query every time it is read?",
-     "options": {"A": "table", "B": "view", "C": "incremental", "D": "seed"},
-     "correct_option": "B",
-     "explanation": "A view saves only the query definition. Each read executes the query again, so it stays fresh but can be slow on large transformations. A table stores the results physically, and incremental models update only changed rows."},
-    {"number": 26, "difficulty": "medium", "kind": "concept",
-     "question_text": "Which built-in dbt test checks that every foreign key value has a matching row in the parent table?",
-     "options": {"A": "unique", "B": "not_null", "C": "relationships", "D": "accepted_values"},
-     "correct_option": "C",
-     "explanation": "The relationships test verifies referential integrity between two models. unique checks for duplicates, not_null checks for missing values, and accepted_values checks against a fixed list."},
-    {"number": 27, "difficulty": "medium", "kind": "concept",
-     "question_text": "When are dbt snapshots most useful?",
-     "options": {"A": "For auditing how a mutable source record changed over time, with validity dates", "B": "For making queries faster on large tables", "C": "For loading CSV reference files", "D": "For scheduling jobs in an orchestrator"},
-     "correct_option": "A",
-     "explanation": "Snapshots compare current source rows with previous captures and keep a versioned history, which suits slowly changing dimensions and audits. Speed, seeds and scheduling are handled by other features."},
-    {"number": 28, "difficulty": "medium", "kind": "concept",
-     "question_text": "Why does wrapping an indexed column in a function inside a WHERE clause often hurt performance?",
-     "options": {"A": "The index on the raw column cannot be used directly, which can force a full scan", "B": "The function locks the table for the whole query", "C": "The function disables all joins", "D": "The database then ignores the WHERE clause"},
-     "correct_option": "A",
-     "explanation": "An index is ordered on the stored column values. A predicate such as WHERE LOWER(name) = 'x' does not match that order, so the optimizer usually has to read many more rows. Rewriting the predicate or indexing the expression fixes this."},
-    {"number": 29, "difficulty": "medium", "kind": "concept",
-     "question_text": "When is a hash join most efficient?",
-     "options": {"A": "When one of the inputs is small enough to fit in memory as a hash table", "B": "When both tables are sorted on a non-key column", "C": "When the join condition is an inequality", "D": "When the query has no WHERE clause"},
-     "correct_option": "A",
-     "explanation": "A hash join builds an in-memory hash table from the smaller input and probes it with the larger one. This works well when the build side fits in memory. Inequality joins usually need other strategies."},
-    {"number": 30, "difficulty": "medium", "kind": "concept",
-     "question_text": "Which practice follows the principle of least privilege for an ingestion tool such as Airbyte?",
-     "options": {"A": "Grant it only read access to the tables it needs, not superuser or all-database privileges", "B": "Grant it admin rights so that schema changes never fail", "C": "Share the production password with every developer", "D": "Disable authentication for the connection"},
-     "correct_option": "A",
-     "explanation": "Least privilege limits the damage from a compromised or misconfigured tool. An ingestion connector usually needs only read access to the source tables, plus the replication setup for CDC."},
-    {"number": 31, "difficulty": "medium", "kind": "code",
-     "question_text": "Complete the query so that customers without orders are kept and counted with zero orders.\n\n```sql\nSELECT c.customer_id, COUNT(o.order_id) AS orders\nFROM customers c\n____ JOIN orders o ON o.customer_id = c.customer_id\nGROUP BY c.customer_id;\n```",
-     "options": {"A": "INNER", "B": "CROSS", "C": "LEFT", "D": "FULL"},
-     "correct_option": "C",
-     "explanation": "A LEFT JOIN keeps every customer. COUNT(o.order_id) ignores the NULLs from unmatched customers, so those customers get a count of 0. An INNER JOIN would drop them."},
-    {"number": 32, "difficulty": "medium", "kind": "code",
-     "question_text": "Complete the window function that returns the previous amount for each row, in order of date.\n\n```sql\nSELECT order_date, amount,\n       ____(amount, 1) OVER (ORDER BY order_date) AS previous_amount\nFROM orders;\n```",
-     "options": {"A": "LAG", "B": "LEAD", "C": "RANK", "D": "NTILE"},
-     "correct_option": "A",
-     "explanation": "LAG(column, n) reads the value n rows before the current one. LEAD reads rows after it, RANK assigns a rank, and NTILE assigns buckets."},
-    {"number": 33, "difficulty": "medium", "kind": "code",
-     "question_text": "Complete the dbt reference to a staging model.\n\n```sql\nSELECT customer_id, SUM(amount) AS total\nFROM ____('stg_orders')\nGROUP BY customer_id\n```",
-     "options": {"A": "ref", "B": "config", "C": "var", "D": "this"},
-     "correct_option": "A",
-     "explanation": "ref() points to another dbt model and registers the dependency, so the build order is correct. config sets model options, var reads project variables, and this refers to the current model."},
-    {"number": 34, "difficulty": "medium", "kind": "code",
-     "question_text": "Complete the built-in test that rejects NULL values in a column.\n\n```yaml\ncolumns:\n  - name: order_id\n    tests:\n      - ____\n```",
-     "options": {"A": "not_null", "B": "nullable", "C": "required", "D": "non_null"},
-     "correct_option": "A",
-     "explanation": "not_null is the native dbt generic test that fails when the column contains NULL. The other names are not built-in dbt tests."},
-    {"number": 35, "difficulty": "medium", "kind": "code",
-     "question_text": "Complete the incremental filter so that only rows newer than what is already in the target are processed.\n\n```sql\n{% if is_incremental() %}\nWHERE updated_at > (SELECT MAX(updated_at) FROM ____)\n{% endif %}\n```",
-     "options": {"A": "{{ this }}", "B": "{{ ref('orders') }}", "C": "{{ source('raw', 'orders') }}", "D": "{{ var('start_date') }}"},
-     "correct_option": "A",
-     "explanation": "{{ this }} refers to the model's own existing table, so the maximum timestamp comes from what has already been loaded. The other options point to upstream data or a variable, which is not the target table."},
-    {"number": 36, "difficulty": "medium", "kind": "equation",
-     "question_text": "In a hash table with open addressing and load factor $\\alpha = 0.5$, the expected number of probes for an unsuccessful search is $\\frac{1}{1 - \\alpha}$. What is that expected number?",
-     "options": {"A": "2", "B": "1", "C": "0.5", "D": "4"},
-     "correct_option": "A",
-     "explanation": "Substituting $\\alpha = 0.5$ gives $\\frac{1}{1 - 0.5} = 2$ probes. The cost rises quickly as the table fills, which is why resizing matters."},
-    {"number": 37, "difficulty": "medium", "kind": "equation",
-     "question_text": "A LEFT JOIN from a table with $n = 1000$ rows to a table in which each key matches exactly $k = 3$ rows returns $n \\cdot k$ rows. How many rows does the result contain?",
-     "options": {"A": "3000", "B": "1000", "C": "1003", "D": "333"},
-     "correct_option": "A",
-     "explanation": "Each of the 1000 left rows is repeated once for each of its 3 matches, so the result has $1000 \\cdot 3 = 3000$ rows. A join can multiply rows when the join key is not unique."},
-    {"number": 38, "difficulty": "medium", "kind": "equation",
-     "question_text": "The observed values $\\{2, 3, 4, 100\\}$ are used for imputation. Which statistic is least affected by the outlier 100?",
-     "options": {"A": "The mean", "B": "The median", "C": "The maximum", "D": "The sum"},
-     "correct_option": "B",
-     "explanation": "The median of $\\{2, 3, 4, 100\\}$ is $3.5$, which is barely moved by the outlier. The mean is pulled up to 27.25, and the maximum and sum are dominated by the outlier."},
-    {"number": 39, "difficulty": "medium", "kind": "equation",
-     "question_text": "What is the mean $\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i$ of the values $\\{2, 3, 4, 100\\}$?",
-     "options": {"A": "27.25", "B": "27.5", "C": "26", "D": "31.5"},
-     "correct_option": "A",
-     "explanation": "The sum is 2 + 3 + 4 + 100 = 109, and $\\bar{x} = 109 / 4 = 27.25$."},
-    {"number": 40, "difficulty": "medium", "kind": "equation",
-     "question_text": "A recovery point objective requires at most $RPO = 15$ minutes of data loss. What is the longest interval, in minutes, allowed between backups to meet it?",
-     "options": {"A": "15 minutes", "B": "30 minutes", "C": "60 minutes", "D": "7.5 minutes"},
-     "correct_option": "A",
-     "explanation": "Worst-case data loss equals the time since the last backup, so the interval between backups cannot exceed the RPO. An interval of 15 minutes gives exactly the allowed loss."},
-    {"number": 41, "difficulty": "hard", "kind": "concept",
-     "question_text": "An incremental dbt model filters with `updated_at > max(updated_at)` in the target. Late-arriving source rows whose timestamps are older than that maximum are missing in the target. Which change fixes the gap most directly?",
-     "options": {"A": "Add a lookback window to the incremental filter so that recent history is reprocessed, and let the unique key deduplicate it", "B": "Change the model to a view", "C": "Add a unique test only", "D": "Increase the number of threads"},
-     "correct_option": "A",
-     "explanation": "The filter misses rows that arrive late with older timestamps. A lookback window reprocesses a recent range, and a unique_key lets the merge replace rows instead of duplicating them. A view would not solve the filter logic, a test would only detect the gap, and threads change speed, not correctness."},
-    {"number": 42, "difficulty": "hard", "kind": "concept",
-     "question_text": "After adding a dozen indexes to a busy fact table, query times improved for reads but inserts became much slower and the indexes keep growing. What is the most likely explanation, and the best next step?",
-     "options": {"A": "Each write now maintains many indexes, and frequent inserts fragment them; remove the indexes that the workload does not use and review the query plans", "B": "Indexes can only slow reads, so the reads must be wrong", "C": "The database needs more table partitions and no index changes", "D": "The inserts must be replaced by full overwrites"},
-     "correct_option": "A",
-     "explanation": "Indexes must be updated on every write, and heavy insert activity fragments them. The standard response is to keep only indexes that match real filter and join patterns, then confirm with execution plans. Overwriting the table would not fix the cause."},
-    {"number": 43, "difficulty": "hard", "kind": "concept",
-     "question_text": "A correlated subquery runs once for each of 10 million outer rows, and the execution plan shows a sub-plan per row. Which rewrite most likely helps?",
-     "options": {"A": "Compute the aggregate once in a CTE with GROUP BY, then join it back to the outer rows", "B": "Add a LIMIT to the outer query only", "C": "Replace the join with a CROSS JOIN", "D": "Turn the query into a view so it runs faster"},
-     "correct_option": "A",
-     "explanation": "A correlated subquery is evaluated per outer row. Computing the aggregate once and joining it lets the engine use a hash or merge join over the whole set. A LIMIT or a view does not remove the per-row work."},
-    {"number": 44, "difficulty": "hard", "kind": "concept",
-     "question_text": "Source rows are hard-deleted and the deletions must appear in the warehouse. The source has a reliable `updated_at` column but no delete flag. Which approach is best?",
-     "options": {"A": "Log-based change data capture, which reads the database log and emits delete events", "B": "An incremental cursor sync on updated_at", "C": "A nightly append of the source table", "D": "A dbt snapshot on the warehouse table"},
-     "correct_option": "A",
-     "explanation": "A cursor-based sync cannot see rows that no longer exist. Log-based CDC captures deletes as events from the transaction log. Appending keeps the deleted rows, and a snapshot only sees rows that still exist when it runs."},
-    {"number": 45, "difficulty": "hard", "kind": "concept",
-     "question_text": "In an ELT setup where data lands in Snowflake, why do teams push transformations into the warehouse instead of an external Python process?",
-     "options": {"A": "The warehouse compute scales with the job and avoids moving large volumes of data out, which lowers latency and cost", "B": "Snowflake cannot store intermediate results outside its own engine", "C": "External processes are not allowed to read SQL", "D": "Warehouse transformations give a higher data quality score by default"},
-     "correct_option": "A",
-     "explanation": "Running the SQL where the data lives avoids costly transfers and uses the platform's scalable compute. The benefit is about cost and latency, not about automatic quality."},
-    {"number": 46, "difficulty": "hard", "kind": "concept",
-     "question_text": "A mart model combines four intermediate models and applies business rules. A source column is named inconsistently and needs renaming and type casting. In which layer should that be done?",
-     "options": {"A": "In the staging layer, which performs one-to-one cleaning per source", "B": "In the mart, together with the business rules", "C": "In a seed file that maps column names", "D": "In the BI tool, after the warehouse"},
-     "correct_option": "A",
-     "explanation": "Staging models are the first layer after ingestion. Renaming and casting belong there, one source at a time, so every downstream model gets consistent columns. Doing it later spreads the same fixes across many models."},
-    {"number": 47, "difficulty": "hard", "kind": "concept",
-     "question_text": "A table was dropped accidentally two hours ago in a cloud warehouse that supports time travel. What is the most direct way to recover its earlier state?",
-     "options": {"A": "Query the table's historical version within the time-travel retention window and restore it", "B": "Rebuild the table from last week's full backup", "C": "Replay the CDC events from the source", "D": "Re-run the dbt snapshot"},
-     "correct_option": "A",
-     "explanation": "Time travel and table versioning keep prior states for a retention period, so the object can be restored quickly. A weekly backup or a CDC replay is slower, and a snapshot only captures what it runs on."},
-    {"number": 48, "difficulty": "hard", "kind": "concept",
-     "question_text": "A customer's tier changes monthly. Reports need the tier that was valid on each order date. Which design fits?",
-     "options": {"A": "A Type 2 slowly changing dimension with valid_from and valid_to dates", "B": "A Type 1 dimension that overwrites the tier", "C": "A full overwrite of the customer table each day", "D": "A dimension without the tier, computed on the fly"},
-     "correct_option": "A",
-     "explanation": "Type 2 keeps one row per version with validity dates, so each order can be joined to the tier that was valid on its date. Overwriting loses history, and removing the attribute does not answer the question."},
-    {"number": 49, "difficulty": "hard", "kind": "concept",
-     "question_text": "Which setup best stops bad transformations from reaching production?",
-     "options": {"A": "Run dbt build and tests on the pull request in a separate schema, and deploy to production only after review and passing checks", "B": "Run tests only once a month", "C": "Deploy every commit directly to production and fix problems later", "D": "Disable tests during deploys to save time"},
-     "correct_option": "A",
-     "explanation": "Continuous integration tests changes in an isolated environment before merge, and a controlled deployment with review keeps production protected. Infrequent or skipped tests leave failures undetected until they reach users."},
-    {"number": 50, "difficulty": "hard", "kind": "concept",
-     "question_text": "An orchestrated task appends rows to a target table. When a retry runs, the same rows are inserted twice. What change makes the load safe to retry?",
-     "options": {"A": "Make the load idempotent, for example with a merge on a unique key or a delete and insert by partition", "B": "Remove the retry setting so the task runs only once", "C": "Add more rows to the target table", "D": "Run the task at a different time of day"},
-     "correct_option": "A",
-     "explanation": "An idempotent load produces the same result however many times it runs. A merge on a key or a partition-level replace guarantees this. Disabling retries hides the problem, and timing does not change the outcome."},
-    {"number": 51, "difficulty": "hard", "kind": "code",
-     "question_text": "Complete the query that keeps only the most recent row per customer.\n\n```sql\nSELECT * FROM (\n  SELECT *, ____() OVER (PARTITION BY customer_id ORDER BY updated_at DESC) AS rn\n  FROM customers\n) t\nWHERE rn = 1;\n```",
-     "options": {"A": "ROW_NUMBER", "B": "SUM", "C": "COUNT", "D": "LAG"},
-     "correct_option": "A",
-     "explanation": "ROW_NUMBER gives exactly one number 1 per partition, so filtering on rn = 1 keeps a single row per customer. RANK or DENSE_RANK could return several rows on a tie, and the other functions do not number rows."},
-    {"number": 52, "difficulty": "hard", "kind": "code",
-     "question_text": "Complete the model configuration so that the model is built incrementally.\n\n```sql\n{{ config(\n    materialized='____',\n    unique_key='order_id'\n) }}\n```",
-     "options": {"A": "incremental", "B": "view", "C": "ephemeral", "D": "seed"},
-     "correct_option": "A",
-     "explanation": "materialized='incremental' processes only new or changed rows, and unique_key tells dbt how to merge them. A view stores no data, ephemeral models are inlined into dependent queries, and seed is not a materialization for models."},
-    {"number": 53, "difficulty": "hard", "kind": "code",
-     "question_text": "Complete the clause that filters groups after aggregation.\n\n```sql\nSELECT department, AVG(salary) AS avg_salary\nFROM employees\nGROUP BY department\n____ AVG(salary) > 5000;\n```",
-     "options": {"A": "WHERE", "B": "HAVING", "C": "ON", "D": "ORDER BY"},
-     "correct_option": "B",
-     "explanation": "HAVING filters groups after aggregation, so it can use AVG(salary). WHERE filters rows before grouping and cannot reference the aggregate. ON belongs to joins, and ORDER BY sorts results."},
-    {"number": 54, "difficulty": "hard", "kind": "code",
-     "question_text": "Complete the statement that tracks row-level changes on a table, so that downstream jobs can read only what changed.\n\n```sql\nCREATE ____ orders_changes ON TABLE orders;\n```",
-     "options": {"A": "STREAM", "B": "TASK", "C": "VIEW", "D": "PROCEDURE"},
-     "correct_option": "A",
-     "explanation": "A stream records inserts, updates and deletes on a table since its last read, which supports incremental downstream processing. A task schedules work, a view stores a query, and a procedure holds reusable logic."},
-    {"number": 55, "difficulty": "hard", "kind": "code",
-     "question_text": "A singular dbt test is a SQL file in the tests folder. Complete the rule for when it fails.\n\n```sql\n-- tests/no_negative_amounts.sql\nSELECT *\nFROM {{ ref('orders') }}\nWHERE amount < 0\n-- The test FAILS when the query returns ____ row(s).\n```",
-     "options": {"A": "at least one", "B": "zero", "C": "exactly one", "D": "all"},
-     "correct_option": "A",
-     "explanation": "A singular test is a query that should return no rows. Any returned row is a violation, so the test fails when the result contains at least one row."},
-    {"number": 56, "difficulty": "hard", "kind": "equation",
-     "question_text": "A daily full overwrite loads $N = 5 \\times 10^{8}$ rows at a rate of $r = 2 \\times 10^{6}$ rows per minute. How many minutes does the load take, $t = \\frac{N}{r}$?",
-     "options": {"A": "250", "B": "2500", "C": "25", "D": "0.25"},
-     "correct_option": "A",
-     "explanation": "$t = \\frac{5 \\times 10^{8}}{2 \\times 10^{6}} = 250$ minutes. Each day the full overwrite repeats this cost even if only a small share of rows changed."},
-    {"number": 57, "difficulty": "hard", "kind": "equation",
-     "question_text": "A table starts with $N_0 = 20$ million rows and grows by $p = 0.5$ million rows per day. After $d = 30$ days, $N = N_0 + p \\cdot d$. How many million rows are there?",
-     "options": {"A": "35", "B": "30", "C": "50", "D": "20.5"},
-     "correct_option": "A",
-     "explanation": "$N = 20 + 0.5 \\cdot 30 = 20 + 15 = 35$ million rows. The incremental cost grows with the change volume, not with the total size."},
-    {"number": 58, "difficulty": "hard", "kind": "equation",
-     "question_text": "In a hash table with open addressing and load factor $\\alpha = 0.8$, the expected number of probes for an unsuccessful search is $\\frac{1}{1 - \\alpha}$. What is that expected number?",
-     "options": {"A": "5", "B": "1.25", "C": "0.8", "D": "4"},
-     "correct_option": "A",
-     "explanation": "$\\frac{1}{1 - 0.8} = \\frac{1}{0.2} = 5$ probes. Compared with a load factor of 0.5, which needs 2 probes, the cost more than doubles as the table fills."},
-    {"number": 59, "difficulty": "hard", "kind": "equation",
-     "question_text": "A table of $S_0 = 40$ GB grows by $g = 2\\%$ per month, compounded. Its size after $m = 6$ months is $S_0(1 + g)^m$. Which value is closest to that size?",
-     "options": {"A": "About 45.0 GB", "B": "About 52.0 GB", "C": "About 42.4 GB", "D": "About 48.0 GB"},
-     "correct_option": "A",
-     "explanation": "$40 \\cdot 1.02^{6} \\approx 40 \\cdot 1.1262 \\approx 45.0$ GB. Compounding makes the growth larger than a simple 2% per month applied to the original size, which would be about 44.8 GB."},
-    {"number": 60, "difficulty": "hard", "kind": "equation",
-     "question_text": "A window function runs over $N = 10^{8}$ rows divided into $k = 1000$ partitions of equal size. How many rows are in each partition, $\\frac{N}{k}$?",
-     "options": {"A": "100000", "B": "10000", "C": "1000000", "D": "100"},
-     "correct_option": "A",
-     "explanation": "$\\frac{10^{8}}{10^{3}} = 10^{5} = 100000$ rows per partition. Balanced partitions let the work spread evenly across parallel workers, while skew leaves some workers idle."},
-    {"number": 61, "difficulty": "expert", "kind": "concept",
-     "question_text": "You inherit a dbt project with 400 models, long runs and frequent breakage. Which first step gives the best return?",
-     "options": {"A": "Map the dependency graph, find the heaviest and most duplicated models, and refactor them into staging, intermediate and mart layers", "B": "Rewrite the whole project in a different language", "C": "Add more threads to every run without looking at the graph", "D": "Turn every model into a view so that nothing is stored"},
-     "correct_option": "A",
-     "explanation": "Mapping the graph shows where time and failures concentrate. Refactoring duplicated logic into layers reduces both runtime and breakage. Blind parallelism or a rewrite skips the diagnosis."},
-    {"number": 62, "difficulty": "expert", "kind": "concept",
-     "question_text": "A company is moving from on-premises ETL to Airbyte and dbt on Snowflake. Which rollout order reduces risk the most?",
-     "options": {"A": "Migrate one business domain end to end, run old and new pipelines in parallel with reconciliation checks, then expand domain by domain", "B": "Switch all domains on the same night and remove the old pipelines immediately", "C": "Rebuild every dashboard before any data moves", "D": "Migrate only the tables that nobody uses"},
-     "correct_option": "A",
-     "explanation": "A domain-by-domain migration with parallel runs and reconciliation exposes differences while the old system is still a fallback. Big-bang switches leave no safe path back, and migrating unused data tests nothing."},
-    {"number": 63, "difficulty": "expert", "kind": "concept",
-     "question_text": "A colleague proposes a nightly full refresh from Airbyte for a fact table with about 2 billion rows that grows every day. What is the strongest critique?",
-     "options": {"A": "A full refresh wastes compute and load windows at this size; an incremental or CDC sync with periodic reconciliation keeps cost bounded", "B": "Full refreshes are never allowed in a warehouse", "C": "Airbyte cannot read tables with more than a million rows", "D": "The fact table should be stored as a seed"},
-     "correct_option": "A",
-     "explanation": "At billions of rows, re-reading everything each night grows cost and risk with the data. Incremental or CDC loads bound the work to changes, and periodic reconciliation catches drift. Full refreshes still have a role for small tables or recovery."},
-    {"number": 64, "difficulty": "expert", "kind": "concept",
-     "question_text": "In a regulated environment, which control best supports auditability of transformations?",
-     "options": {"A": "Version-controlled dbt code with pull request reviews, automated CI tests and generated lineage documentation", "B": "Editing production SQL directly in the warehouse console", "C": "Keeping the logic only in a shared spreadsheet", "D": "Running transformations without logs to keep them fast"},
-     "correct_option": "A",
-     "explanation": "Version control records who changed what and when, reviews add a second check, and lineage shows how data flows. Direct production edits and undocumented logic cannot be audited reliably."},
-    {"number": 65, "difficulty": "expert", "kind": "concept",
-     "question_text": "Warehouse costs jumped after the team switched several models to incremental. What is the most useful next check?",
-     "options": {"A": "Confirm that the incremental filter prunes data by partition or key, and look for merges that scan the whole target on every run", "B": "Switch every model back to full tables without investigating", "C": "Raise the warehouse size permanently", "D": "Disable the query history"},
-     "correct_option": "A",
-     "explanation": "Incremental models are only cheap when their filters let the engine skip most of the data. A filter that scans the whole target, or a merge without pruning, can cost more than a full build. Measuring first avoids both overspending and an unnecessary rollback."},
-    {"number": 66, "difficulty": "expert", "kind": "concept",
-     "question_text": "When is a snapshot a better choice than an incremental mart table for keeping history?",
-     "options": {"A": "When you need an auditable record of every change to a mutable source row, with validity ranges", "B": "When you only need the latest value of each row", "C": "When the source never changes", "D": "When the data must be loaded from a CSV file"},
-     "correct_option": "A",
-     "explanation": "A snapshot stores each version of a changing row with validity ranges, which suits audit and slowly changing dimensions. A mart that only holds current values, or a source that never changes, does not need that history."},
-    {"number": 67, "difficulty": "expert", "kind": "concept",
-     "question_text": "An upstream team renames a column without warning and breaks ingestion. Which design limits the blast radius?",
-     "options": {"A": "Schema contract tests at the staging layer and source freshness checks, with alerts that fail fast before downstream models run", "B": "Removing all tests so that the pipeline keeps running", "C": "Copying the whole source schema into every mart", "D": "Waiting for analysts to report wrong numbers"},
-     "correct_option": "A",
-     "explanation": "Contract tests and freshness checks catch schema and timing changes at the first layer, so failures stop early with a clear alert. Removing tests hides the breakage, and waiting for users is the most expensive detection method."},
-    {"number": 68, "difficulty": "expert", "kind": "concept",
-     "question_text": "A small team with no platform engineers must choose between dbt Core and dbt Cloud. What is the key trade-off?",
-     "options": {"A": "dbt Cloud reduces operational work for scheduling, the IDE and monitoring for a subscription cost, while dbt Core needs the team to build its own orchestration and CI", "B": "dbt Core cannot run SQL models at all", "C": "dbt Cloud removes the need for version control", "D": "There is no difference in operational effort"},
-     "correct_option": "A",
-     "explanation": "Core is free and flexible but leaves scheduling, CI and monitoring to the team. Cloud bundles those features at a cost. For a team without platform engineers, the operational savings often outweigh the subscription."},
-    {"number": 69, "difficulty": "expert", "kind": "concept",
-     "question_text": "Beyond not-null and uniqueness tests, which approach best operationalizes data quality over time?",
-     "options": {"A": "Track metrics such as freshness and row volume, alert on anomalies against thresholds, and review trends", "B": "Run the same tests once and assume the data stays correct", "C": "Let each analyst decide the quality rules for their own report", "D": "Delete any row that fails a test without review"},
-     "correct_option": "A",
-     "explanation": "Quality degrades in ways a single rule does not catch, such as a feed that goes stale or a volume collapse. Ongoing metrics with anomaly alerts detect these changes early. Deleting rows without review destroys evidence."},
-    {"number": 70, "difficulty": "expert", "kind": "concept",
-     "question_text": "Why centralize metric definitions in a semantic layer?",
-     "options": {"A": "So that every BI tool uses one governed definition of each metric, preventing divergent calculations", "B": "So that metrics are computed twice for safety", "C": "So that analysts never need to see the underlying tables", "D": "So that metrics can be stored as CSV seeds only"},
-     "correct_option": "A",
-     "explanation": "When each dashboard defines a metric differently, the numbers disagree. A central semantic layer keeps one definition that all consumers reuse, which supports consistency and trust."},
-    {"number": 71, "difficulty": "expert", "kind": "code",
-     "question_text": "Complete the source freshness rule that warns when the data is more than 12 hours old.\n\n```yaml\nfreshness:\n  warn_after: {count: 12, period: ____}\n```",
-     "options": {"A": "hour", "B": "minute", "C": "week", "D": "millisecond"},
-     "correct_option": "A",
-     "explanation": "dbt freshness periods accept minute, hour or day style units. Here count 12 with period hour gives a 12-hour threshold. The other units would change the threshold to a different duration."},
-    {"number": 72, "difficulty": "expert", "kind": "code",
-     "question_text": "Complete the Snowflake object that runs a statement on a schedule.\n\n```sql\nCREATE ____ refresh_orders\n  WAREHOUSE = etl_wh\n  SCHEDULE = '60 MINUTE'\nAS CALL refresh_proc();\n```",
-     "options": {"A": "TASK", "B": "STREAM", "C": "VIEW", "D": "SEQUENCE"},
-     "correct_option": "A",
-     "explanation": "A TASK runs a SQL statement on a schedule or after another task. A stream tracks changes, a view stores a query, and a sequence generates numbers."},
-    {"number": 73, "difficulty": "expert", "kind": "code",
-     "question_text": "Complete the dbt model configuration so that the table is partitioned on a date column in BigQuery.\n\n```sql\n{{ config(\n  materialized='table',\n  ____={'field': 'order_date', 'data_type': 'date'}\n) }}\n```",
-     "options": {"A": "partition_by", "B": "cluster_by", "C": "sort_key", "D": "dist_key"},
-     "correct_option": "A",
-     "explanation": "partition_by sets the partition column so that queries filtering on it scan fewer bytes. cluster_by orders data within partitions, and sort_key and dist_key are options of other warehouses."},
-    {"number": 74, "difficulty": "expert", "kind": "code",
-     "question_text": "Complete the parameterized query that avoids SQL injection.\n\n```python\ncursor.execute('SELECT * FROM users WHERE id = %s', ____)\n```",
-     "options": {"A": "(user_id,)", "B": "user_id", "C": "f\"{user_id}\"", "D": "str(user_id)"},
-     "correct_option": "A",
-     "explanation": "Passing a tuple of parameters lets the driver send the value separately from the SQL text, so input cannot change the query's structure. Building the string with f-strings or str() concatenates raw input into the SQL, which allows injection."},
-    {"number": 75, "difficulty": "expert", "kind": "code",
-     "question_text": "Complete the dbt selector that rebuilds the `orders` model and everything downstream of it.\n\n```bash\ndbt run --select ____\n```",
-     "options": {"A": "orders+", "B": "+orders", "C": "orders*", "D": "@orders"},
-     "correct_option": "A",
-     "explanation": "The trailing + selects a model and all of its descendants. A leading + selects its ancestors, and the other symbols are not dbt graph operators for this purpose."},
-    {"number": 76, "difficulty": "expert", "kind": "equation",
-     "question_text": "A backup costs $c = 0.02$ USD per GB-month. Retention keeps $k = 30$ daily full backups of $S = 500$ GB each. The monthly cost is $c \\cdot k \\cdot S$. What is it, in USD?",
-     "options": {"A": "300", "B": "30", "C": "15", "D": "3000"},
-     "correct_option": "A",
-     "explanation": "$0.02 \\cdot 30 \\cdot 500 = 300$ USD per month. Keeping full copies daily multiplies storage cost, so incremental backups or shorter retention are common ways to reduce it."},
-    {"number": 77, "difficulty": "expert", "kind": "equation",
-     "question_text": "An ingestion job moves $N = 6 \\times 10^{7}$ rows with $p = 8$ parallel workers, each handling $r = 5 \\times 10^{4}$ rows per second. The ideal time is $t = \\frac{N}{p \\cdot r}$ seconds. What is $t$?",
-     "options": {"A": "150 seconds", "B": "1200 seconds", "C": "7.5 seconds", "D": "60 seconds"},
-     "correct_option": "A",
-     "explanation": "$p \\cdot r = 8 \\cdot 5 \\times 10^{4} = 4 \\times 10^{5}$ rows per second, so $t = \\frac{6 \\times 10^{7}}{4 \\times 10^{5}} = 150$ seconds. Real jobs take longer because of coordination and skew, so this is a lower bound."},
-    {"number": 78, "difficulty": "expert", "kind": "equation",
-     "question_text": "Two regions each have availability $A = 0.99$, and their failures are assumed independent. The probability that both fail at the same time is $(1 - A)^2$. What is this probability, as a decimal?",
-     "options": {"A": "0.0001", "B": "0.0100", "C": "0.0199", "D": "0.0002"},
-     "correct_option": "A",
-     "explanation": "$(1 - 0.99)^2 = 0.01^2 = 0.0001$. The formula assumes independent failures, and shared causes such as a common cloud provider outage make real joint failures more likely than this suggests."},
-    {"number": 79, "difficulty": "expert", "kind": "equation",
-     "question_text": "A full load takes $T_f = 4$ hours. An incremental run takes $T_i = 0.25 \\cdot T_f$ plus a fixed overhead of $h = 0.5$ hours. The incremental total per day is $T_i + h$. What is it, in hours?",
-     "options": {"A": "1.5 hours", "B": "1.0 hour", "C": "4.5 hours", "D": "2.5 hours"},
-     "correct_option": "A",
-     "explanation": "$T_i = 0.25 \\cdot 4 = 1$ hour, and $1 + 0.5 = 1.5$ hours. The fixed overhead matters more as the incremental part shrinks, so the saving is smaller than the ratio alone suggests."},
-    {"number": 80, "difficulty": "expert", "kind": "equation",
-     "question_text": "Log-based CDC receives $\\lambda = 200$ events per second and keeps a retention window of $W = 3$ days. The number of stored events is $\\lambda \\cdot W_{s}$, where $W_{s}$ is the window in seconds. How many events are stored, in scientific notation?",
-     "options": {"A": "$5.184 \\times 10^{7}$", "B": "$5.184 \\times 10^{5}$", "C": "$6.0 \\times 10^{5}$", "D": "$1.728 \\times 10^{7}$"},
-     "correct_option": "A",
-     "explanation": "$W_{s} = 3 \\cdot 86400 = 259200$ seconds, so $200 \\cdot 259200 = 5.184 \\times 10^{7}$ events. Retention sizing like this decides how far back a consumer can replay after an outage."}
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "In an incremental sync, which field is used to track which source records have already been replicated?",
+      "options": {
+        "A": "The primary key",
+        "B": "The cursor field, such as a timestamp or an increasing id",
+        "C": "The foreign key",
+        "D": "The partition key"
+      },
+      "correct_option": "B",
+      "explanation": "The cursor field tracks progress. The most recent cursor value is stored as connection state, and only records with a greater value are read on the next sync. The primary key identifies records for deduplication, not for tracking progress."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Which tool reads the database transaction log to detect inserts, updates and deletes for change data capture?",
+      "options": {
+        "A": "dbt",
+        "B": "Debezium",
+        "C": "Snowflake Tasks",
+        "D": "Airflow"
+      },
+      "correct_option": "B",
+      "explanation": "Debezium reads the database log (for example the PostgreSQL logical decoding stream) and emits every change event. dbt transforms data already in the warehouse, Snowflake Tasks run scheduled SQL, and Airflow orchestrates jobs."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "What does the command `dbt run` do?",
+      "options": {
+        "A": "It generates the documentation website",
+        "B": "It executes the project's models and builds them as tables or views in the warehouse",
+        "C": "It runs only the data tests",
+        "D": "It pulls data from source APIs into the warehouse"
+      },
+      "correct_option": "B",
+      "explanation": "dbt run compiles and executes every model, materializing each one as a table, view or incremental table in the data warehouse. Tests use dbt test, documentation uses dbt docs, and extraction is the job of an ingestion tool such as Airbyte."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Which dbt command generates the documentation artifacts for a project?",
+      "options": {
+        "A": "dbt docs generate",
+        "B": "dbt docs serve",
+        "C": "dbt debug",
+        "D": "dbt compile"
+      },
+      "correct_option": "A",
+      "explanation": "dbt docs generate creates the documentation artifacts. dbt docs serve only starts a local web server to browse them, dbt debug validates the project and the connection, and dbt compile renders the SQL without running it."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Complete the dbt command that runs only one model, named `orders`.\n\n```bash\ndbt run ____ orders\n```",
+      "options": {
+        "A": "--select",
+        "B": "--full-refresh",
+        "C": "--debug",
+        "D": "--docs"
+      },
+      "correct_option": "A",
+      "explanation": "The --select flag (or -s) limits the run to the named model and its selection. --full-refresh rebuilds incremental models, --debug prints diagnostic information, and --docs is not a flag of dbt run."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Complete the command that rebuilds every incremental model from scratch.\n\n```bash\ndbt run ____\n```",
+      "options": {
+        "A": "--select",
+        "B": "--full-refresh",
+        "C": "--threads",
+        "D": "--target"
+      },
+      "correct_option": "B",
+      "explanation": "--full-refresh drops and recreates incremental models from the full query. Without it, an incremental model only processes new or changed rows. The other flags select models, set parallelism or choose a target environment."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Complete the window function that numbers the rows within each department.\n\n```sql\nSELECT name, department,\n       ____() OVER (PARTITION BY department ORDER BY salary)\nFROM employees;\n```",
+      "options": {
+        "A": "SUM",
+        "B": "NTILE",
+        "C": "LEAD",
+        "D": "ROW_NUMBER"
+      },
+      "correct_option": "D",
+      "explanation": "ROW_NUMBER() assigns a unique sequential number starting at 1 inside each partition, without reducing the number of rows. SUM aggregates, NTILE splits rows into buckets and requires an argument, and LEAD reads the following row's value."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Complete the common table expression definition.\n\n```sql\n____ recent_orders AS (\n    SELECT * FROM orders WHERE order_date >= '2025-01-01'\n)\nSELECT * FROM recent_orders;\n```",
+      "options": {
+        "A": "DEFINE",
+        "B": "TEMP",
+        "C": "WINDOW",
+        "D": "WITH"
+      },
+      "correct_option": "D",
+      "explanation": "WITH names a common table expression, a temporary result that can be referenced later in the same query. The other keywords do not start a CTE in standard SQL."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Complete the join that keeps every customer, even those without orders.\n\n```sql\nSELECT c.name, o.id\nFROM customers c\n____ JOIN orders o ON o.customer_id = c.id;\n```",
+      "options": {
+        "A": "LEFT",
+        "B": "INNER",
+        "C": "CROSS",
+        "D": "RIGHT"
+      },
+      "correct_option": "A",
+      "explanation": "A LEFT JOIN returns all rows from the left table and matches from the right, filling NULLs where there is no match. INNER keeps only matches, CROSS produces every combination, and RIGHT keeps every row of the right table instead."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "A CROSS JOIN combines table $A$, which has $|A| = 40$ rows, with table $B$, which has $|B| = 25$ rows. How many rows does the result contain, $|A \\times B|$?",
+      "options": {
+        "A": "65",
+        "B": "15",
+        "C": "1000",
+        "D": "40"
+      },
+      "correct_option": "C",
+      "explanation": "A CROSS JOIN pairs every row of one table with every row of the other, so the result has $|A| \\cdot |B| = 40 \\cdot 25 = 1000$ rows. This is why CROSS joins are avoided on large tables."
+    },
+    {
+      "number": 11,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Mean imputation replaces a missing value with $\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i$. For the four observed values 10, 20, 30 and 40, what is $\\bar{x}$?",
+      "options": {
+        "A": "25",
+        "B": "20",
+        "C": "30",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "explanation": "The sum is 10 + 20 + 30 + 40 = 100, and dividing by n = 4 gives $\\bar{x} = 25$."
+    },
+    {
+      "number": 12,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "A hash table stores $n = 75$ keys in $m = 100$ slots. What is its load factor $\\alpha = \\frac{n}{m}$?",
+      "options": {
+        "A": "0.75",
+        "B": "1.33",
+        "C": "0.25",
+        "D": "7.5"
+      },
+      "correct_option": "A",
+      "explanation": "The load factor is $\\alpha = n / m = 75 / 100 = 0.75$. Lookups stay close to O(1) while the table is not too full, which is why the load factor matters."
+    },
+    {
+      "number": 13,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Backups run every $T = 6$ hours. If a failure happens just before the next backup, the worst-case data loss in hours is $L = T$. What is $L$?",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "12",
+        "D": "0"
+      },
+      "correct_option": "B",
+      "explanation": "The recovery point objective is bounded by the backup interval. A failure just before the next backup loses everything written since the previous one, which is the full interval of 6 hours."
+    },
+    {
+      "number": 14,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Using `NTILE(4)` over $N = 100$ employees ordered by salary, how many rows does each group contain, $\\frac{N}{4}$?",
+      "options": {
+        "A": "25",
+        "B": "20",
+        "C": "33",
+        "D": "50"
+      },
+      "correct_option": "A",
+      "explanation": "NTILE(k) splits the ordered rows into k groups of approximately equal size, so each of the four quartiles contains $100 / 4 = 25$ rows."
+    },
+    {
+      "number": 15,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Which kind of join returns only the rows that match in both tables?",
+      "options": {
+        "A": "INNER JOIN",
+        "B": "LEFT JOIN",
+        "C": "FULL OUTER JOIN",
+        "D": "CROSS JOIN"
+      },
+      "correct_option": "A",
+      "explanation": "INNER JOIN keeps only pairs with matching keys in both tables. LEFT and FULL keep unmatched rows, and CROSS JOIN produces every combination regardless of keys."
+    },
+    {
+      "number": 16,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Which data quality dimension checks that no duplicate records exist?",
+      "options": {
+        "A": "Accuracy",
+        "B": "Uniqueness",
+        "C": "Timeliness",
+        "D": "Relevance"
+      },
+      "correct_option": "B",
+      "explanation": "Uniqueness means there are no duplicates. Accuracy checks that values are correct, timeliness checks how up to date they are, and relevance checks whether they fit the purpose."
+    },
+    {
+      "number": 17,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "In an ELT pipeline, where does the transformation step run?",
+      "options": {
+        "A": "In a staging area, before loading",
+        "B": "In the target system, after loading",
+        "C": "Inside the source database only",
+        "D": "Inside the connector that extracts the data"
+      },
+      "correct_option": "B",
+      "explanation": "ELT loads the raw data first and transforms it inside the target system, typically the data warehouse or lakehouse. ETL is the variant that transforms in a staging area before loading."
+    },
+    {
+      "number": 18,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "In dbt, which feature stores reusable Jinja-based SQL logic that can be called from models?",
+      "options": {
+        "A": "Seeds",
+        "B": "Macros",
+        "C": "Snapshots",
+        "D": "Sources"
+      },
+      "correct_option": "B",
+      "explanation": "Macros are reusable functions written in Jinja and stored in the macros folder. Seeds hold CSV reference data, snapshots track history, and sources declare raw tables."
+    },
+    {
+      "number": 19,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "What is a dbt seed?",
+      "options": {
+        "A": "A snapshot of data that changes over time",
+        "B": "A small CSV file loaded into the warehouse as reference data",
+        "C": "A stored procedure in the warehouse",
+        "D": "An API connector"
+      },
+      "correct_option": "B",
+      "explanation": "Seeds load small, mostly static CSV files into the warehouse, which suits configuration tables and mapping tables. Snapshots capture changes over time, and stored procedures and connectors are not dbt seeds."
+    },
+    {
+      "number": 20,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "If no materialization is configured, which one does dbt use by default for a model?",
+      "options": {
+        "A": "table",
+        "B": "incremental",
+        "C": "view",
+        "D": "ephemeral"
+      },
+      "correct_option": "C",
+      "explanation": "The default materialization is view, so the model is stored as a query that runs whenever it is read. Tables and incremental models must be set explicitly in configuration."
+    },
+    {
+      "number": 21,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "An incremental sync uses an `updated_at` cursor. A row is hard-deleted in the source. What happens to that row in the destination?",
+      "options": {
+        "A": "It is removed automatically on the next sync",
+        "B": "It stays in the destination, because the cursor query only returns rows whose cursor value is above the saved value",
+        "C": "It is removed only if the job runs a full refresh",
+        "D": "The sync fails with an integrity error"
+      },
+      "correct_option": "B",
+      "explanation": "A deleted row no longer appears in the source query, so nothing tells the destination to remove it. Incremental syncs do not propagate deletes. Change data capture is the better fit when deletes must be reflected."
+    },
+    {
+      "number": 22,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "A team needs a full history of how customer addresses changed, plus a current, deduplicated view. Which sync strategy fits best?",
+      "options": {
+        "A": "Full overwrite each night",
+        "B": "Incremental append only",
+        "C": "Incremental with deduped history",
+        "D": "CDC without a primary key"
+      },
+      "correct_option": "C",
+      "explanation": "Deduped history keeps a history table with validity dates and a deduplicated table with one current copy per record. It needs a primary key to identify each record. Append keeps duplicates of every change and overwrite loses history."
+    },
+    {
+      "number": 23,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "In incremental deduped history, what is the role of the primary key?",
+      "options": {
+        "A": "It identifies which version of each record is the most recent one",
+        "B": "It stores the cursor value between syncs",
+        "C": "It encrypts the records in transit",
+        "D": "It sets the partition layout of the destination"
+      },
+      "correct_option": "A",
+      "explanation": "Several versions of the same record can arrive over time. The primary key groups them so the latest version can be selected for the deduplicated table."
+    },
+    {
+      "number": 24,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Why does dbt's `ref()` function matter for a project with many models?",
+      "options": {
+        "A": "It builds a dependency graph so models run in order, and downstream models rebuild when upstream models change",
+        "B": "It encrypts the referenced table",
+        "C": "It copies the table into a seed file",
+        "D": "It replaces the need for tests"
+      },
+      "correct_option": "A",
+      "explanation": "ref() records the dependency between models. dbt uses those dependencies to form a directed acyclic graph, which sets the build order and shows which models are affected by a change."
+    },
+    {
+      "number": 25,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Which dbt materialization stores no data and reruns its query every time it is read?",
+      "options": {
+        "A": "table",
+        "B": "view",
+        "C": "incremental",
+        "D": "seed"
+      },
+      "correct_option": "B",
+      "explanation": "A view saves only the query definition. Each read executes the query again, so it stays fresh but can be slow on large transformations. A table stores the results physically, and incremental models update only changed rows."
+    },
+    {
+      "number": 26,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Which built-in dbt test checks that every foreign key value has a matching row in the parent table?",
+      "options": {
+        "A": "unique",
+        "B": "not_null",
+        "C": "relationships",
+        "D": "accepted_values"
+      },
+      "correct_option": "C",
+      "explanation": "The relationships test verifies referential integrity between two models. unique checks for duplicates, not_null checks for missing values, and accepted_values checks against a fixed list."
+    },
+    {
+      "number": 27,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "When are dbt snapshots most useful?",
+      "options": {
+        "A": "For auditing how a mutable source record changed over time, with validity dates",
+        "B": "For making queries faster on large tables",
+        "C": "For loading CSV reference files",
+        "D": "For scheduling jobs in an orchestrator"
+      },
+      "correct_option": "A",
+      "explanation": "Snapshots compare current source rows with previous captures and keep a versioned history, which suits slowly changing dimensions and audits. Speed, seeds and scheduling are handled by other features."
+    },
+    {
+      "number": 28,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Why does wrapping an indexed column in a function inside a WHERE clause often hurt performance?",
+      "options": {
+        "A": "The index on the raw column cannot be used directly, which can force a full scan",
+        "B": "The function locks the table for the whole query",
+        "C": "The function disables all joins",
+        "D": "The database then ignores the WHERE clause"
+      },
+      "correct_option": "A",
+      "explanation": "An index is ordered on the stored column values. A predicate such as WHERE LOWER(name) = 'x' does not match that order, so the optimizer usually has to read many more rows. Rewriting the predicate or indexing the expression fixes this."
+    },
+    {
+      "number": 29,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "When is a hash join most efficient?",
+      "options": {
+        "A": "When one of the inputs is small enough to fit in memory as a hash table",
+        "B": "When both tables are sorted on a non-key column",
+        "C": "When the join condition is an inequality",
+        "D": "When the query has no WHERE clause"
+      },
+      "correct_option": "A",
+      "explanation": "A hash join builds an in-memory hash table from the smaller input and probes it with the larger one. This works well when the build side fits in memory. Inequality joins usually need other strategies."
+    },
+    {
+      "number": 30,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Which practice follows the principle of least privilege for an ingestion tool such as Airbyte?",
+      "options": {
+        "A": "Grant it only read access to the tables it needs, not superuser or all-database privileges",
+        "B": "Grant it admin rights so that schema changes never fail",
+        "C": "Share the production password with every developer",
+        "D": "Disable authentication for the connection"
+      },
+      "correct_option": "A",
+      "explanation": "Least privilege limits the damage from a compromised or misconfigured tool. An ingestion connector usually needs only read access to the source tables, plus the replication setup for CDC."
+    },
+    {
+      "number": 31,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Complete the query so that customers without orders are kept and counted with zero orders.\n\n```sql\nSELECT c.customer_id, COUNT(o.order_id) AS orders\nFROM customers c\n____ JOIN orders o ON o.customer_id = c.customer_id\nGROUP BY c.customer_id;\n```",
+      "options": {
+        "A": "INNER",
+        "B": "CROSS",
+        "C": "LEFT",
+        "D": "FULL"
+      },
+      "correct_option": "C",
+      "explanation": "A LEFT JOIN keeps every customer. COUNT(o.order_id) ignores the NULLs from unmatched customers, so those customers get a count of 0. An INNER JOIN would drop them."
+    },
+    {
+      "number": 32,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Complete the window function that returns the previous amount for each row, in order of date.\n\n```sql\nSELECT order_date, amount,\n       ____(amount, 1) OVER (ORDER BY order_date) AS previous_amount\nFROM orders;\n```",
+      "options": {
+        "A": "LAG",
+        "B": "LEAD",
+        "C": "RANK",
+        "D": "NTILE"
+      },
+      "correct_option": "A",
+      "explanation": "LAG(column, n) reads the value n rows before the current one. LEAD reads rows after it, RANK assigns a rank, and NTILE assigns buckets."
+    },
+    {
+      "number": 33,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Complete the dbt reference to a staging model.\n\n```sql\nSELECT customer_id, SUM(amount) AS total\nFROM ____('stg_orders')\nGROUP BY customer_id\n```",
+      "options": {
+        "A": "ref",
+        "B": "config",
+        "C": "var",
+        "D": "this"
+      },
+      "correct_option": "A",
+      "explanation": "ref() points to another dbt model and registers the dependency, so the build order is correct. config sets model options, var reads project variables, and this refers to the current model."
+    },
+    {
+      "number": 34,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Complete the built-in test that rejects NULL values in a column.\n\n```yaml\ncolumns:\n  - name: order_id\n    tests:\n      - ____\n```",
+      "options": {
+        "A": "not_null",
+        "B": "nullable",
+        "C": "required",
+        "D": "non_null"
+      },
+      "correct_option": "A",
+      "explanation": "not_null is the native dbt generic test that fails when the column contains NULL. The other names are not built-in dbt tests."
+    },
+    {
+      "number": 35,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Complete the incremental filter so that only rows newer than what is already in the target are processed.\n\n```sql\n{% if is_incremental() %}\nWHERE updated_at > (SELECT MAX(updated_at) FROM ____)\n{% endif %}\n```",
+      "options": {
+        "A": "{{ this }}",
+        "B": "{{ ref('orders') }}",
+        "C": "{{ source('raw', 'orders') }}",
+        "D": "{{ var('start_date') }}"
+      },
+      "correct_option": "A",
+      "explanation": "{{ this }} refers to the model's own existing table, so the maximum timestamp comes from what has already been loaded. The other options point to upstream data or a variable, which is not the target table."
+    },
+    {
+      "number": 36,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "In a hash table with open addressing and load factor $\\alpha = 0.5$, the expected number of probes for an unsuccessful search is $\\frac{1}{1 - \\alpha}$. What is that expected number?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "0.5",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "explanation": "Substituting $\\alpha = 0.5$ gives $\\frac{1}{1 - 0.5} = 2$ probes. The cost rises quickly as the table fills, which is why resizing matters."
+    },
+    {
+      "number": 37,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "A LEFT JOIN from a table with $n = 1000$ rows to a table in which each key matches exactly $k = 3$ rows returns $n \\cdot k$ rows. How many rows does the result contain?",
+      "options": {
+        "A": "3000",
+        "B": "1000",
+        "C": "1003",
+        "D": "333"
+      },
+      "correct_option": "A",
+      "explanation": "Each of the 1000 left rows is repeated once for each of its 3 matches, so the result has $1000 \\cdot 3 = 3000$ rows. A join can multiply rows when the join key is not unique."
+    },
+    {
+      "number": 38,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "The observed values $\\{2, 3, 4, 100\\}$ are used for imputation. Which statistic is least affected by the outlier 100?",
+      "options": {
+        "A": "The mean",
+        "B": "The median",
+        "C": "The maximum",
+        "D": "The sum"
+      },
+      "correct_option": "B",
+      "explanation": "The median of $\\{2, 3, 4, 100\\}$ is $3.5$, which is barely moved by the outlier. The mean is pulled up to 27.25, and the maximum and sum are dominated by the outlier."
+    },
+    {
+      "number": 39,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "What is the mean $\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i$ of the values $\\{2, 3, 4, 100\\}$?",
+      "options": {
+        "A": "27.25",
+        "B": "27.5",
+        "C": "26",
+        "D": "31.5"
+      },
+      "correct_option": "A",
+      "explanation": "The sum is 2 + 3 + 4 + 100 = 109, and $\\bar{x} = 109 / 4 = 27.25$."
+    },
+    {
+      "number": 40,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "A recovery point objective requires at most $RPO = 15$ minutes of data loss. What is the longest interval, in minutes, allowed between backups to meet it?",
+      "options": {
+        "A": "15 minutes",
+        "B": "30 minutes",
+        "C": "60 minutes",
+        "D": "7.5 minutes"
+      },
+      "correct_option": "A",
+      "explanation": "Worst-case data loss equals the time since the last backup, so the interval between backups cannot exceed the RPO. An interval of 15 minutes gives exactly the allowed loss."
+    },
+    {
+      "number": 41,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "An incremental dbt model filters with `updated_at > max(updated_at)` in the target. Late-arriving source rows whose timestamps are older than that maximum are missing in the target. Which change fixes the gap most directly?",
+      "options": {
+        "A": "Add a lookback window to the incremental filter so that recent history is reprocessed, and let the unique key deduplicate it",
+        "B": "Change the model to a view",
+        "C": "Add a unique test only",
+        "D": "Increase the number of threads"
+      },
+      "correct_option": "A",
+      "explanation": "The filter misses rows that arrive late with older timestamps. A lookback window reprocesses a recent range, and a unique_key lets the merge replace rows instead of duplicating them. A view would not solve the filter logic, a test would only detect the gap, and threads change speed, not correctness."
+    },
+    {
+      "number": 42,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "After adding a dozen indexes to a busy fact table, query times improved for reads but inserts became much slower and the indexes keep growing. What is the most likely explanation, and the best next step?",
+      "options": {
+        "A": "Each write now maintains many indexes, and frequent inserts fragment them; remove the indexes that the workload does not use and review the query plans",
+        "B": "Indexes can only slow reads, so the reads must be wrong",
+        "C": "The database needs more table partitions and no index changes",
+        "D": "The inserts must be replaced by full overwrites"
+      },
+      "correct_option": "A",
+      "explanation": "Indexes must be updated on every write, and heavy insert activity fragments them. The standard response is to keep only indexes that match real filter and join patterns, then confirm with execution plans. Overwriting the table would not fix the cause."
+    },
+    {
+      "number": 43,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "A correlated subquery runs once for each of 10 million outer rows, and the execution plan shows a sub-plan per row. Which rewrite most likely helps?",
+      "options": {
+        "A": "Compute the aggregate once in a CTE with GROUP BY, then join it back to the outer rows",
+        "B": "Add a LIMIT to the outer query only",
+        "C": "Replace the join with a CROSS JOIN",
+        "D": "Turn the query into a view so it runs faster"
+      },
+      "correct_option": "A",
+      "explanation": "A correlated subquery is evaluated per outer row. Computing the aggregate once and joining it lets the engine use a hash or merge join over the whole set. A LIMIT or a view does not remove the per-row work."
+    },
+    {
+      "number": 44,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Source rows are hard-deleted and the deletions must appear in the warehouse. The source has a reliable `updated_at` column but no delete flag. Which approach is best?",
+      "options": {
+        "A": "Log-based change data capture, which reads the database log and emits delete events",
+        "B": "An incremental cursor sync on updated_at",
+        "C": "A nightly append of the source table",
+        "D": "A dbt snapshot on the warehouse table"
+      },
+      "correct_option": "A",
+      "explanation": "A cursor-based sync cannot see rows that no longer exist. Log-based CDC captures deletes as events from the transaction log. Appending keeps the deleted rows, and a snapshot only sees rows that still exist when it runs."
+    },
+    {
+      "number": 45,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "In an ELT setup where data lands in Snowflake, why do teams push transformations into the warehouse instead of an external Python process?",
+      "options": {
+        "A": "The warehouse compute scales with the job and avoids moving large volumes of data out, which lowers latency and cost",
+        "B": "Snowflake cannot store intermediate results outside its own engine",
+        "C": "External processes are not allowed to read SQL",
+        "D": "Warehouse transformations give a higher data quality score by default"
+      },
+      "correct_option": "A",
+      "explanation": "Running the SQL where the data lives avoids costly transfers and uses the platform's scalable compute. The benefit is about cost and latency, not about automatic quality."
+    },
+    {
+      "number": 46,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "A mart model combines four intermediate models and applies business rules. A source column is named inconsistently and needs renaming and type casting. In which layer should that be done?",
+      "options": {
+        "A": "In the staging layer, which performs one-to-one cleaning per source",
+        "B": "In the mart, together with the business rules",
+        "C": "In a seed file that maps column names",
+        "D": "In the BI tool, after the warehouse"
+      },
+      "correct_option": "A",
+      "explanation": "Staging models are the first layer after ingestion. Renaming and casting belong there, one source at a time, so every downstream model gets consistent columns. Doing it later spreads the same fixes across many models."
+    },
+    {
+      "number": 47,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "A table was dropped accidentally two hours ago in a cloud warehouse that supports time travel. What is the most direct way to recover its earlier state?",
+      "options": {
+        "A": "Query the table's historical version within the time-travel retention window and restore it",
+        "B": "Rebuild the table from last week's full backup",
+        "C": "Replay the CDC events from the source",
+        "D": "Re-run the dbt snapshot"
+      },
+      "correct_option": "A",
+      "explanation": "Time travel and table versioning keep prior states for a retention period, so the object can be restored quickly. A weekly backup or a CDC replay is slower, and a snapshot only captures what it runs on."
+    },
+    {
+      "number": 48,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "A customer's tier changes monthly. Reports need the tier that was valid on each order date. Which design fits?",
+      "options": {
+        "A": "A Type 2 slowly changing dimension with valid_from and valid_to dates",
+        "B": "A Type 1 dimension that overwrites the tier",
+        "C": "A full overwrite of the customer table each day",
+        "D": "A dimension without the tier, computed on the fly"
+      },
+      "correct_option": "A",
+      "explanation": "Type 2 keeps one row per version with validity dates, so each order can be joined to the tier that was valid on its date. Overwriting loses history, and removing the attribute does not answer the question."
+    },
+    {
+      "number": 49,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Which setup best stops bad transformations from reaching production?",
+      "options": {
+        "A": "Run dbt build and tests on the pull request in a separate schema, and deploy to production only after review and passing checks",
+        "B": "Run tests only once a month",
+        "C": "Deploy every commit directly to production and fix problems later",
+        "D": "Disable tests during deploys to save time"
+      },
+      "correct_option": "A",
+      "explanation": "Continuous integration tests changes in an isolated environment before merge, and a controlled deployment with review keeps production protected. Infrequent or skipped tests leave failures undetected until they reach users."
+    },
+    {
+      "number": 50,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "An orchestrated task appends rows to a target table. When a retry runs, the same rows are inserted twice. What change makes the load safe to retry?",
+      "options": {
+        "A": "Make the load idempotent, for example with a merge on a unique key or a delete and insert by partition",
+        "B": "Remove the retry setting so the task runs only once",
+        "C": "Add more rows to the target table",
+        "D": "Run the task at a different time of day"
+      },
+      "correct_option": "A",
+      "explanation": "An idempotent load produces the same result however many times it runs. A merge on a key or a partition-level replace guarantees this. Disabling retries hides the problem, and timing does not change the outcome."
+    },
+    {
+      "number": 51,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Complete the query that keeps only the most recent row per customer.\n\n```sql\nSELECT * FROM (\n  SELECT *, ____() OVER (PARTITION BY customer_id ORDER BY updated_at DESC) AS rn\n  FROM customers\n) t\nWHERE rn = 1;\n```",
+      "options": {
+        "A": "ROW_NUMBER",
+        "B": "SUM",
+        "C": "COUNT",
+        "D": "LAG"
+      },
+      "correct_option": "A",
+      "explanation": "ROW_NUMBER gives exactly one number 1 per partition, so filtering on rn = 1 keeps a single row per customer. RANK or DENSE_RANK could return several rows on a tie, and the other functions do not number rows."
+    },
+    {
+      "number": 52,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Complete the model configuration so that the model is built incrementally.\n\n```sql\n{{ config(\n    materialized='____',\n    unique_key='order_id'\n) }}\n```",
+      "options": {
+        "A": "incremental",
+        "B": "view",
+        "C": "ephemeral",
+        "D": "seed"
+      },
+      "correct_option": "A",
+      "explanation": "materialized='incremental' processes only new or changed rows, and unique_key tells dbt how to merge them. A view stores no data, ephemeral models are inlined into dependent queries, and seed is not a materialization for models."
+    },
+    {
+      "number": 53,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Complete the clause that filters groups after aggregation.\n\n```sql\nSELECT department, AVG(salary) AS avg_salary\nFROM employees\nGROUP BY department\n____ AVG(salary) > 5000;\n```",
+      "options": {
+        "A": "WHERE",
+        "B": "HAVING",
+        "C": "ON",
+        "D": "ORDER BY"
+      },
+      "correct_option": "B",
+      "explanation": "HAVING filters groups after aggregation, so it can use AVG(salary). WHERE filters rows before grouping and cannot reference the aggregate. ON belongs to joins, and ORDER BY sorts results."
+    },
+    {
+      "number": 54,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Complete the statement that tracks row-level changes on a table, so that downstream jobs can read only what changed.\n\n```sql\nCREATE ____ orders_changes ON TABLE orders;\n```",
+      "options": {
+        "A": "STREAM",
+        "B": "TASK",
+        "C": "VIEW",
+        "D": "PROCEDURE"
+      },
+      "correct_option": "A",
+      "explanation": "A stream records inserts, updates and deletes on a table since its last read, which supports incremental downstream processing. A task schedules work, a view stores a query, and a procedure holds reusable logic."
+    },
+    {
+      "number": 55,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "A singular dbt test is a SQL file in the tests folder. Complete the rule for when it fails.\n\n```sql\n-- tests/no_negative_amounts.sql\nSELECT *\nFROM {{ ref('orders') }}\nWHERE amount < 0\n-- The test FAILS when the query returns ____ row(s).\n```",
+      "options": {
+        "A": "at least one",
+        "B": "zero",
+        "C": "exactly one",
+        "D": "all"
+      },
+      "correct_option": "A",
+      "explanation": "A singular test is a query that should return no rows. Any returned row is a violation, so the test fails when the result contains at least one row."
+    },
+    {
+      "number": 56,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "A daily full overwrite loads $N = 5 \\times 10^{8}$ rows at a rate of $r = 2 \\times 10^{6}$ rows per minute. How many minutes does the load take, $t = \\frac{N}{r}$?",
+      "options": {
+        "A": "250",
+        "B": "2500",
+        "C": "25",
+        "D": "0.25"
+      },
+      "correct_option": "A",
+      "explanation": "$t = \\frac{5 \\times 10^{8}}{2 \\times 10^{6}} = 250$ minutes. Each day the full overwrite repeats this cost even if only a small share of rows changed."
+    },
+    {
+      "number": 57,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "A table starts with $N_0 = 20$ million rows and grows by $p = 0.5$ million rows per day. After $d = 30$ days, $N = N_0 + p \\cdot d$. How many million rows are there?",
+      "options": {
+        "A": "35",
+        "B": "30",
+        "C": "50",
+        "D": "20.5"
+      },
+      "correct_option": "A",
+      "explanation": "$N = 20 + 0.5 \\cdot 30 = 20 + 15 = 35$ million rows. The incremental cost grows with the change volume, not with the total size."
+    },
+    {
+      "number": 58,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "In a hash table with open addressing and load factor $\\alpha = 0.8$, the expected number of probes for an unsuccessful search is $\\frac{1}{1 - \\alpha}$. What is that expected number?",
+      "options": {
+        "A": "5",
+        "B": "1.25",
+        "C": "0.8",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "explanation": "$\\frac{1}{1 - 0.8} = \\frac{1}{0.2} = 5$ probes. Compared with a load factor of 0.5, which needs 2 probes, the cost more than doubles as the table fills."
+    },
+    {
+      "number": 59,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "A table of $S_0 = 40$ GB grows by $g = 2\\%$ per month, compounded. Its size after $m = 6$ months is $S_0(1 + g)^m$. Which value is closest to that size?",
+      "options": {
+        "A": "About 45.0 GB",
+        "B": "About 52.0 GB",
+        "C": "About 42.4 GB",
+        "D": "About 48.0 GB"
+      },
+      "correct_option": "A",
+      "explanation": "$40 \\cdot 1.02^{6} \\approx 40 \\cdot 1.1262 \\approx 45.0$ GB. Compounding makes the growth larger than a simple 2% per month applied to the original size, which would be about 44.8 GB."
+    },
+    {
+      "number": 60,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "A window function runs over $N = 10^{8}$ rows divided into $k = 1000$ partitions of equal size. How many rows are in each partition, $\\frac{N}{k}$?",
+      "options": {
+        "A": "100000",
+        "B": "10000",
+        "C": "1000000",
+        "D": "100"
+      },
+      "correct_option": "A",
+      "explanation": "$\\frac{10^{8}}{10^{3}} = 10^{5} = 100000$ rows per partition. Balanced partitions let the work spread evenly across parallel workers, while skew leaves some workers idle."
+    },
+    {
+      "number": 61,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "You inherit a dbt project with 400 models, long runs and frequent breakage. Which first step gives the best return?",
+      "options": {
+        "A": "Map the dependency graph, find the heaviest and most duplicated models, and refactor them into staging, intermediate and mart layers",
+        "B": "Rewrite the whole project in a different language",
+        "C": "Add more threads to every run without looking at the graph",
+        "D": "Turn every model into a view so that nothing is stored"
+      },
+      "correct_option": "A",
+      "explanation": "Mapping the graph shows where time and failures concentrate. Refactoring duplicated logic into layers reduces both runtime and breakage. Blind parallelism or a rewrite skips the diagnosis."
+    },
+    {
+      "number": 62,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "A company is moving from on-premises ETL to Airbyte and dbt on Snowflake. Which rollout order reduces risk the most?",
+      "options": {
+        "A": "Migrate one business domain end to end, run old and new pipelines in parallel with reconciliation checks, then expand domain by domain",
+        "B": "Switch all domains on the same night and remove the old pipelines immediately",
+        "C": "Rebuild every dashboard before any data moves",
+        "D": "Migrate only the tables that nobody uses"
+      },
+      "correct_option": "A",
+      "explanation": "A domain-by-domain migration with parallel runs and reconciliation exposes differences while the old system is still a fallback. Big-bang switches leave no safe path back, and migrating unused data tests nothing."
+    },
+    {
+      "number": 63,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "A colleague proposes a nightly full refresh from Airbyte for a fact table with about 2 billion rows that grows every day. What is the strongest critique?",
+      "options": {
+        "A": "A full refresh wastes compute and load windows at this size; an incremental or CDC sync with periodic reconciliation keeps cost bounded",
+        "B": "Full refreshes are never allowed in a warehouse",
+        "C": "Airbyte cannot read tables with more than a million rows",
+        "D": "The fact table should be stored as a seed"
+      },
+      "correct_option": "A",
+      "explanation": "At billions of rows, re-reading everything each night grows cost and risk with the data. Incremental or CDC loads bound the work to changes, and periodic reconciliation catches drift. Full refreshes still have a role for small tables or recovery."
+    },
+    {
+      "number": 64,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "In a regulated environment, which control best supports auditability of transformations?",
+      "options": {
+        "A": "Version-controlled dbt code with pull request reviews, automated CI tests and generated lineage documentation",
+        "B": "Editing production SQL directly in the warehouse console",
+        "C": "Keeping the logic only in a shared spreadsheet",
+        "D": "Running transformations without logs to keep them fast"
+      },
+      "correct_option": "A",
+      "explanation": "Version control records who changed what and when, reviews add a second check, and lineage shows how data flows. Direct production edits and undocumented logic cannot be audited reliably."
+    },
+    {
+      "number": 65,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Warehouse costs jumped after the team switched several models to incremental. What is the most useful next check?",
+      "options": {
+        "A": "Confirm that the incremental filter prunes data by partition or key, and look for merges that scan the whole target on every run",
+        "B": "Switch every model back to full tables without investigating",
+        "C": "Raise the warehouse size permanently",
+        "D": "Disable the query history"
+      },
+      "correct_option": "A",
+      "explanation": "Incremental models are only cheap when their filters let the engine skip most of the data. A filter that scans the whole target, or a merge without pruning, can cost more than a full build. Measuring first avoids both overspending and an unnecessary rollback."
+    },
+    {
+      "number": 66,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "When is a snapshot a better choice than an incremental mart table for keeping history?",
+      "options": {
+        "A": "When you need an auditable record of every change to a mutable source row, with validity ranges",
+        "B": "When you only need the latest value of each row",
+        "C": "When the source never changes",
+        "D": "When the data must be loaded from a CSV file"
+      },
+      "correct_option": "A",
+      "explanation": "A snapshot stores each version of a changing row with validity ranges, which suits audit and slowly changing dimensions. A mart that only holds current values, or a source that never changes, does not need that history."
+    },
+    {
+      "number": 67,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "An upstream team renames a column without warning and breaks ingestion. Which design limits the blast radius?",
+      "options": {
+        "A": "Schema contract tests at the staging layer and source freshness checks, with alerts that fail fast before downstream models run",
+        "B": "Removing all tests so that the pipeline keeps running",
+        "C": "Copying the whole source schema into every mart",
+        "D": "Waiting for analysts to report wrong numbers"
+      },
+      "correct_option": "A",
+      "explanation": "Contract tests and freshness checks catch schema and timing changes at the first layer, so failures stop early with a clear alert. Removing tests hides the breakage, and waiting for users is the most expensive detection method."
+    },
+    {
+      "number": 68,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "A small team with no platform engineers must choose between dbt Core and dbt Cloud. What is the key trade-off?",
+      "options": {
+        "A": "dbt Cloud reduces operational work for scheduling, the IDE and monitoring for a subscription cost, while dbt Core needs the team to build its own orchestration and CI",
+        "B": "dbt Core cannot run SQL models at all",
+        "C": "dbt Cloud removes the need for version control",
+        "D": "There is no difference in operational effort"
+      },
+      "correct_option": "A",
+      "explanation": "Core is free and flexible but leaves scheduling, CI and monitoring to the team. Cloud bundles those features at a cost. For a team without platform engineers, the operational savings often outweigh the subscription."
+    },
+    {
+      "number": 69,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Beyond not-null and uniqueness tests, which approach best operationalizes data quality over time?",
+      "options": {
+        "A": "Track metrics such as freshness and row volume, alert on anomalies against thresholds, and review trends",
+        "B": "Run the same tests once and assume the data stays correct",
+        "C": "Let each analyst decide the quality rules for their own report",
+        "D": "Delete any row that fails a test without review"
+      },
+      "correct_option": "A",
+      "explanation": "Quality degrades in ways a single rule does not catch, such as a feed that goes stale or a volume collapse. Ongoing metrics with anomaly alerts detect these changes early. Deleting rows without review destroys evidence."
+    },
+    {
+      "number": 70,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Why centralize metric definitions in a semantic layer?",
+      "options": {
+        "A": "So that every BI tool uses one governed definition of each metric, preventing divergent calculations",
+        "B": "So that metrics are computed twice for safety",
+        "C": "So that analysts never need to see the underlying tables",
+        "D": "So that metrics can be stored as CSV seeds only"
+      },
+      "correct_option": "A",
+      "explanation": "When each dashboard defines a metric differently, the numbers disagree. A central semantic layer keeps one definition that all consumers reuse, which supports consistency and trust."
+    },
+    {
+      "number": 71,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Complete the source freshness rule that warns when the data is more than 12 hours old.\n\n```yaml\nfreshness:\n  warn_after: {count: 12, period: ____}\n```",
+      "options": {
+        "A": "hour",
+        "B": "minute",
+        "C": "week",
+        "D": "millisecond"
+      },
+      "correct_option": "A",
+      "explanation": "dbt freshness periods accept minute, hour or day style units. Here count 12 with period hour gives a 12-hour threshold. The other units would change the threshold to a different duration."
+    },
+    {
+      "number": 72,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Complete the Snowflake object that runs a statement on a schedule.\n\n```sql\nCREATE ____ refresh_orders\n  WAREHOUSE = etl_wh\n  SCHEDULE = '60 MINUTE'\nAS CALL refresh_proc();\n```",
+      "options": {
+        "A": "TASK",
+        "B": "STREAM",
+        "C": "VIEW",
+        "D": "SEQUENCE"
+      },
+      "correct_option": "A",
+      "explanation": "A TASK runs a SQL statement on a schedule or after another task. A stream tracks changes, a view stores a query, and a sequence generates numbers."
+    },
+    {
+      "number": 73,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Complete the dbt model configuration so that the table is partitioned on a date column in BigQuery.\n\n```sql\n{{ config(\n  materialized='table',\n  ____={'field': 'order_date', 'data_type': 'date'}\n) }}\n```",
+      "options": {
+        "A": "partition_by",
+        "B": "cluster_by",
+        "C": "sort_key",
+        "D": "dist_key"
+      },
+      "correct_option": "A",
+      "explanation": "partition_by sets the partition column so that queries filtering on it scan fewer bytes. cluster_by orders data within partitions, and sort_key and dist_key are options of other warehouses."
+    },
+    {
+      "number": 74,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Complete the parameterized query that avoids SQL injection.\n\n```python\ncursor.execute('SELECT * FROM users WHERE id = %s', ____)\n```",
+      "options": {
+        "A": "(user_id,)",
+        "B": "user_id",
+        "C": "f\"{user_id}\"",
+        "D": "str(user_id)"
+      },
+      "correct_option": "A",
+      "explanation": "Passing a tuple of parameters lets the driver send the value separately from the SQL text, so input cannot change the query's structure. Building the string with f-strings or str() concatenates raw input into the SQL, which allows injection."
+    },
+    {
+      "number": 75,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Complete the dbt selector that rebuilds the `orders` model and everything downstream of it.\n\n```bash\ndbt run --select ____\n```",
+      "options": {
+        "A": "orders+",
+        "B": "+orders",
+        "C": "orders*",
+        "D": "@orders"
+      },
+      "correct_option": "A",
+      "explanation": "The trailing + selects a model and all of its descendants. A leading + selects its ancestors, and the other symbols are not dbt graph operators for this purpose."
+    },
+    {
+      "number": 76,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "A backup costs $c = 0.02$ USD per GB-month. Retention keeps $k = 30$ daily full backups of $S = 500$ GB each. The monthly cost is $c \\cdot k \\cdot S$. What is it, in USD?",
+      "options": {
+        "A": "300",
+        "B": "30",
+        "C": "15",
+        "D": "3000"
+      },
+      "correct_option": "A",
+      "explanation": "$0.02 \\cdot 30 \\cdot 500 = 300$ USD per month. Keeping full copies daily multiplies storage cost, so incremental backups or shorter retention are common ways to reduce it."
+    },
+    {
+      "number": 77,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "An ingestion job moves $N = 6 \\times 10^{7}$ rows with $p = 8$ parallel workers, each handling $r = 5 \\times 10^{4}$ rows per second. The ideal time is $t = \\frac{N}{p \\cdot r}$ seconds. What is $t$?",
+      "options": {
+        "A": "150 seconds",
+        "B": "1200 seconds",
+        "C": "7.5 seconds",
+        "D": "60 seconds"
+      },
+      "correct_option": "A",
+      "explanation": "$p \\cdot r = 8 \\cdot 5 \\times 10^{4} = 4 \\times 10^{5}$ rows per second, so $t = \\frac{6 \\times 10^{7}}{4 \\times 10^{5}} = 150$ seconds. Real jobs take longer because of coordination and skew, so this is a lower bound."
+    },
+    {
+      "number": 78,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Two regions each have availability $A = 0.99$, and their failures are assumed independent. The probability that both fail at the same time is $(1 - A)^2$. What is this probability, as a decimal?",
+      "options": {
+        "A": "0.0001",
+        "B": "0.0100",
+        "C": "0.0199",
+        "D": "0.0002"
+      },
+      "correct_option": "A",
+      "explanation": "$(1 - 0.99)^2 = 0.01^2 = 0.0001$. The formula assumes independent failures, and shared causes such as a common cloud provider outage make real joint failures more likely than this suggests."
+    },
+    {
+      "number": 79,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "A full load takes $T_f = 4$ hours. An incremental run takes $T_i = 0.25 \\cdot T_f$ plus a fixed overhead of $h = 0.5$ hours. The incremental total per day is $T_i + h$. What is it, in hours?",
+      "options": {
+        "A": "1.5 hours",
+        "B": "1.0 hour",
+        "C": "4.5 hours",
+        "D": "2.5 hours"
+      },
+      "correct_option": "A",
+      "explanation": "$T_i = 0.25 \\cdot 4 = 1$ hour, and $1 + 0.5 = 1.5$ hours. The fixed overhead matters more as the incremental part shrinks, so the saving is smaller than the ratio alone suggests."
+    },
+    {
+      "number": 80,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Log-based CDC receives $\\lambda = 200$ events per second and keeps a retention window of $W = 3$ days. The number of stored events is $\\lambda \\cdot W_{s}$, where $W_{s}$ is the window in seconds. How many events are stored, in scientific notation?",
+      "options": {
+        "A": "$5.184 \\times 10^{7}$",
+        "B": "$5.184 \\times 10^{5}$",
+        "C": "$6.0 \\times 10^{5}$",
+        "D": "$1.728 \\times 10^{7}$"
+      },
+      "correct_option": "A",
+      "explanation": "$W_{s} = 3 \\cdot 86400 = 259200$ seconds, so $200 \\cdot 259200 = 5.184 \\times 10^{7}$ events. Retention sizing like this decides how far back a consumer can replay after an outage."
+    }
   ]
 }
