@@ -1,6 +1,6 @@
 # Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)
 
-3 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML e tracking com MLflow. O título das notas acompanha o domínio de ML e IA generativa; a cobertura atual se concentra em MLOps.
+5 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs e tracking com MLflow. O título das notas acompanha o domínio de ML e IA generativa; a cobertura atual se concentra em MLOps.
 
 ## Tópicos cobertos
 
@@ -15,6 +15,8 @@
 - Experimentos AutoML com Python SDK: seleção de algoritmos, métrica primária, validação cruzada, limites de tempo, trials e paralelismo
 - Avaliação e comparação de modelos: guardrails, transformações de dados e explicabilidade
 - MLflow em notebooks locais e no Azure: tracking URI, experimentos, runs, autologging e logging personalizado de parâmetros, métricas e artefatos
+- Avaliação responsável com o Responsible AI dashboard: explicações, análise de erros, contrafactuais e análise causal
+- Scripts de treinamento: conversão de notebook em script, refatoração em funções, command jobs com `command()` do Python SDK e parâmetros lidos com `argparse`
 
 ## Notas
 
@@ -23,6 +25,8 @@
 | 30/11/2026 | [00 — Ciclo de vida e serviços Azure](00_ai300_mlops_30112026.md) | problema, ingestão, treinamento e compute |
 | 01/12/2026 | [01 — Deployment e experimentação](01_ai300_mlops_01122026.md) | endpoints, MLTable e featurização no AutoML |
 | 02/12/2026 | [02 — AutoML e MLflow em notebooks](02_ai300_mlops_02122026.md) | jobs com Python SDK, métricas, limites, guardrails e tracking |
+| 03/12/2026 | [03 — Responsible AI dashboard](03_ai300_mlops_03122026.md) | motivação da IA responsável e componentes do dashboard: explicações, erros, contrafactuais e causalidade |
+| 04/12/2026 | [04 — Scripts e command jobs com MLflow](04_ai300_mlops_04122026.md) | converter notebook em script, parâmetros com `argparse` e tracking de jobs |
 
 ## Relacionado
 
