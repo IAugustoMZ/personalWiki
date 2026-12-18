@@ -53,6 +53,7 @@ pesquisável. A organização favorece três movimentos:
 | Estudar analytics e BI | [Power BI](courses/microsoft_power_bi_for_business_intelligence_and_data_science/README.md) | [Questões de revisão](questions/README.md) |
 | Preparar uma certificação | [Certificações](certifications/README.md) | [Databricks ML Practitioner](certifications/databricks/machine_learning_practitioner_associate/README.md) e [Azure AI-300](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md) |
 | Experimentar com ML no Azure | [AI-300: AutoML e MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/02_ai300_mlops_02122026.md) | configuração de jobs, limites de treinamento, comparação de modelos e tracking em notebooks |
+| Operacionalizar modelos no Azure | [AI-300: scripts e command jobs](certifications/microsoft_azure/ai300_mlops_engineer_associate/04_ai300_mlops_04122026.md) | Responsible AI dashboard, parâmetros com `argparse`, tracking e busca de runs com MLflow, sweep jobs e ajuste de hiperparâmetros |
 | Consultar arquiteturas visuais | [Artefatos](artifacts/README.md) | diagramas de lakehouse, governança, ML e carreira |
 | Praticar idiomas | [Idiomas](languages/README.md) | notas do Duolingo e questões de revisão |
 | Revisitar leituras | [Livros](books/README.md) | [The Trusted Advisor](books/the_trusted_advisor/README.md) |
@@ -119,13 +120,15 @@ flowchart LR
 ### Azure AI-300: sequência de estudo
 
 A trilha de [Machine Learning Operations Engineer Associate](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md)
-reúne três notas, do ciclo de vida de ML à experimentação com AutoML e MLflow:
+reúne cinco notas, do ciclo de vida de ML à avaliação responsável, à execução de scripts e ao tracking com MLflow:
 
 | Data | Conteúdo |
 |---|---|
 | 30/11/2026 | [Ciclo de vida, ingestão de dados, serviços de treinamento e compute](certifications/microsoft_azure/ai300_mlops_engineer_associate/00_ai300_mlops_30112026.md) |
 | 01/12/2026 | [Endpoints batch e tempo real, experimentação e preparação de dados para AutoML](certifications/microsoft_azure/ai300_mlops_engineer_associate/01_ai300_mlops_01122026.md) |
 | 02/12/2026 | [Jobs AutoML com Python SDK, métricas, limites, guardrails e tracking com MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/02_ai300_mlops_02122026.md) |
+| 03/12/2026 | [Responsible AI dashboard: explicações, análise de erros, contrafactuais e análise causal](certifications/microsoft_azure/ai300_mlops_engineer_associate/03_ai300_mlops_03122026.md) |
+| 04/12/2026 | [Scripts de treinamento, parâmetros com `argparse` e command jobs rastreados com MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/04_ai300_mlops_04122026.md) |
 
 ## Site de documentação
 
