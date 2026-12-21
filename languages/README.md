@@ -14,17 +14,23 @@
 
 | Idioma | Porta de entrada | Foco atual |
 |---|---|---|
-| **Español** | [Abrir notas](spanish/00_lan_spn_10082026.md) | Duolingo 41.3; nível 41 em andamento |
-| **English · Inglês** | [Abrir notas](english/00_lan_eng_10112026.md) | Duolingo 45.5; nível 45 em andamento |
-| **中文 · Chinês** | [Abrir notas](chinese/00_lan_chn_10082026.md) | Duolingo 9.6; nível 9 em andamento (com gramática) |
-| **Français · Francês** | [Abrir notas](french/00_lan_fra_10112026.md) | Duolingo 25.1; nível 25 em andamento |
-| **Italiano** | [Abrir notas](italian/00_lan_ita_10112026.md) | Duolingo 22.1; nível 22 em andamento |
-| **Deutsch · Alemão** | [Abrir notas](german/00_lan_deu_10112026.md) | Duolingo 23.4; nível 23 em andamento |
-| **日本語 · Japonês** | [Abrir notas](japanese/00_lan_jpn_10082026.md) | Duolingo 10.4; nível 10 em andamento (com rōmaji) |
-| **Русский · Russo** | Sem notas locais | Duolingo 1.1; conteúdo iniciante |
-| **Nederlands · Holandês** | Sem notas locais | Duolingo 5.3; conteúdo iniciante |
-| **Latim** | [Abrir notas](latin/README.md) | Duolingo 6.1; unidade 6 em andamento |
-| **Ελληνικά · Grego moderno** | [Abrir notas](greek/README.md) | Duolingo 6.1; unidade 6 em andamento |
+| **Español** | [Notas](spanish/00_lan_spn_10082026.md) | Score 41.3 · A2 · [40 questões](../questions/spanish_duolingo_current_round1.json) |
+| **English · Inglês** | [Notas](english/00_lan_eng_10112026.md) | Score 45.5 · A2 · [40 questões](../questions/english_duolingo_current_round1.json) |
+| **中文 · Chinês** | [Notas](chinese/00_lan_chn_10082026.md) | Score 9.6 · A1 muito inicial · [40 questões](../questions/chinese_duolingo_current_round1.json) |
+| **Français · Francês** | [Notas](french/00_lan_fra_10112026.md) | Score 25.1 · A1 avançado · [40 questões](../questions/french_duolingo_current_round1.json) |
+| **Italiano** | [Notas](italian/00_lan_ita_10112026.md) | Score 22.1 · A1 avançado · [40 questões](../questions/italian_duolingo_current_round1.json) |
+| **Deutsch · Alemão** | [Notas](german/00_lan_deu_10112026.md) | Score 23.4 · A1 avançado · [40 questões](../questions/german_duolingo_current_round1.json) |
+| **日本語 · Japonês** | [Notas](japanese/00_lan_jpn_10082026.md) | Score 10.4 · início de A1 · [40 questões](../questions/japanese_duolingo_current_round1.json) |
+| **Русский · Russo** | [Índice Russo](russian/README.md) | Score 1.1 · A1 muito inicial · [40 questões](../questions/russian_duolingo_current_round1.json) |
+| **Nederlands · Holandês** | [Índice Holandês](dutch/README.md) | Score 5.3 · A1 muito inicial · [40 questões](../questions/dutch_duolingo_current_round1.json) |
+| **Latim** | [Notas](latin/README.md) | Score 6.1 · A1 muito inicial · [40 questões](../questions/latin_duolingo_current_round1.json) |
+| **Ελληνικά · Grego moderno** | [Notas](greek/README.md) | Score 6.1 · A1 muito inicial · [40 questões](../questions/greek_duolingo_current_round1.json) |
+
+O Duolingo Score é uma medida granular do conteúdo já aprendido. Na escala CEFR publicada pelo
+Duolingo, 0–9 corresponde a A1 muito inicial, 10–19 ao início de A1, 20–29 a A1 avançado,
+30–59 a A2, e as faixas seguintes avançam até C1/C2. Essa equivalência é uma referência para
+cursos alinhados ao CEFR; não é uma certificação de proficiência.
+Fonte: [Duolingo Score: progresso e faixas CEFR](https://blog.duolingo.com/duolingo-score/).
 
 ## Ciclo de revisão
 

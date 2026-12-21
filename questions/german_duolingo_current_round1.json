@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 44,
+    "name": "German"
+  },
+  "duolingo_score": "23.4 · A1 avançado",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the German phrase **Möchtest du mit mir tanzen?**?",
+      "options": {
+        "A": "Embora eu estivesse cansado, continuei dançando.",
+        "B": "Você quer dançar comigo?",
+        "C": "Ele ofereceu um lugar à namorada.",
+        "D": "Estou animado para a noite."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Você quer dançar comigo?.” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the German phrase **Die Musik war gestern sehr laut.**?",
+      "options": {
+        "A": "Quando a banda tocar, vamos para a pista.",
+        "B": "A música estava muito alta ontem.",
+        "C": "Ele ofereceu um lugar à namorada.",
+        "D": "Os convidados cantaram juntos."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A música estava muito alta ontem..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the German phrase **Wir sind bis zum Ende geblieben.**?",
+      "options": {
+        "A": "Estou animado para a noite.",
+        "B": "Ficamos até o fim.",
+        "C": "Ele ofereceu um lugar à namorada.",
+        "D": "Os convidados cantaram juntos."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Ficamos até o fim..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the German phrase **Obwohl ich müde war, habe ich weitergetanzt.**?",
+      "options": {
+        "A": "Embora eu estivesse cansado, continuei dançando.",
+        "B": "Tivemos que ir para casa cedo.",
+        "C": "Ficamos até o fim.",
+        "D": "Estou animado para a noite."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Embora eu estivesse cansado, continuei dançando..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this German phrase.\n\n```text\nKannst du mir ein Getränk bringen? = ____\n```",
+      "options": {
+        "A": "Você pode me trazer uma bebida?",
+        "B": "Quando a banda tocar, vamos para a pista.",
+        "C": "A música estava muito alta ontem.",
+        "D": "Você quer dançar comigo?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Você pode me trazer uma bebida?.” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this German phrase.\n\n```text\nDie Gäste haben zusammen gesungen. = ____\n```",
+      "options": {
+        "A": "Estou animado para a noite.",
+        "B": "Os convidados cantaram juntos.",
+        "C": "Você quer dançar comigo?",
+        "D": "Ficamos até o fim."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Os convidados cantaram juntos..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the German expression $\\text{Ich freue mich auf den Abend.} = \\text{____}$.",
+      "options": {
+        "A": "Os convidados cantaram juntos.",
+        "B": "Estou animado para a noite.",
+        "C": "Você quer dançar comigo?",
+        "D": "Quando a banda tocar, vamos para a pista."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Estou animado para a noite..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the German expression $\\text{Wenn die Band spielt, gehen wir auf die Tanzfläche.} = \\text{____}$.",
+      "options": {
+        "A": "Quando a banda tocar, vamos para a pista.",
+        "B": "A música estava muito alta ontem.",
+        "C": "Embora eu estivesse cansado, continuei dançando.",
+        "D": "Estou animado para a noite."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Quando a banda tocar, vamos para a pista..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Er hat seiner Freundin einen Platz angeboten.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "plural agreement with a future tense",
+        "C": "Perfekt com haben/sein, verbo final com obwohl/wenn, dativo",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Ele ofereceu um lugar à namorada..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Wir mussten früh nach Hause gehen.**, which grammar point is being practiced?",
+      "options": {
+        "A": "Perfekt com haben/sein, verbo final com obwohl/wenn, dativo",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Tivemos que ir para casa cedo..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the German phrase **Möchtest du mit mir tanzen?**?",
+      "options": {
+        "A": "Você pode me trazer uma bebida?",
+        "B": "Ficamos até o fim.",
+        "C": "Os convidados cantaram juntos.",
+        "D": "Você quer dançar comigo?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Você quer dançar comigo?.” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the German phrase **Die Musik war gestern sehr laut.**?",
+      "options": {
+        "A": "Tivemos que ir para casa cedo.",
+        "B": "A música estava muito alta ontem.",
+        "C": "Você quer dançar comigo?",
+        "D": "Ficamos até o fim."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A música estava muito alta ontem..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the German phrase **Wir sind bis zum Ende geblieben.**?",
+      "options": {
+        "A": "Embora eu estivesse cansado, continuei dançando.",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "Tivemos que ir para casa cedo.",
+        "D": "Ficamos até o fim."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Ficamos até o fim..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the German phrase **Obwohl ich müde war, habe ich weitergetanzt.**?",
+      "options": {
+        "A": "Você quer dançar comigo?",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "Tivemos que ir para casa cedo.",
+        "D": "Embora eu estivesse cansado, continuei dançando."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Embora eu estivesse cansado, continuei dançando..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this German phrase.\n\n```text\nKannst du mir ein Getränk bringen? = ____\n```",
+      "options": {
+        "A": "Você pode me trazer uma bebida?",
+        "B": "Tivemos que ir para casa cedo.",
+        "C": "Estou animado para a noite.",
+        "D": "Embora eu estivesse cansado, continuei dançando."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Você pode me trazer uma bebida?.” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this German phrase.\n\n```text\nDie Gäste haben zusammen gesungen. = ____\n```",
+      "options": {
+        "A": "Os convidados cantaram juntos.",
+        "B": "Estou animado para a noite.",
+        "C": "Você quer dançar comigo?",
+        "D": "Ficamos até o fim."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Os convidados cantaram juntos..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the German expression $\\text{Ich freue mich auf den Abend.} = \\text{____}$.",
+      "options": {
+        "A": "Ele ofereceu um lugar à namorada.",
+        "B": "Estou animado para a noite.",
+        "C": "Ficamos até o fim.",
+        "D": "Você quer dançar comigo?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Estou animado para a noite..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the German expression $\\text{Wenn die Band spielt, gehen wir auf die Tanzfläche.} = \\text{____}$.",
+      "options": {
+        "A": "Ele ofereceu um lugar à namorada.",
+        "B": "Quando a banda tocar, vamos para a pista.",
+        "C": "Tivemos que ir para casa cedo.",
+        "D": "A música estava muito alta ontem."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Quando a banda tocar, vamos para a pista..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Er hat seiner Freundin einen Platz angeboten.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "Perfekt com haben/sein, verbo final com obwohl/wenn, dativo",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Ele ofereceu um lugar à namorada..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Wir mussten früh nach Hause gehen.**, which grammar point is being practiced?",
+      "options": {
+        "A": "Perfekt com haben/sein, verbo final com obwohl/wenn, dativo",
+        "B": "plural agreement with a future tense",
+        "C": "a passive clause with an indirect question",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Tivemos que ir para casa cedo..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the German phrase **Möchtest du mit mir tanzen?**?",
+      "options": {
+        "A": "Você quer dançar comigo?",
+        "B": "A música estava muito alta ontem.",
+        "C": "Ficamos até o fim.",
+        "D": "Os convidados cantaram juntos."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Você quer dançar comigo?.” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the German phrase **Die Musik war gestern sehr laut.**?",
+      "options": {
+        "A": "A música estava muito alta ontem.",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "Embora eu estivesse cansado, continuei dançando.",
+        "D": "Os convidados cantaram juntos."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A música estava muito alta ontem..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the German phrase **Wir sind bis zum Ende geblieben.**?",
+      "options": {
+        "A": "Ficamos até o fim.",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "A música estava muito alta ontem.",
+        "D": "Quando a banda tocar, vamos para a pista."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Ficamos até o fim..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the German phrase **Obwohl ich müde war, habe ich weitergetanzt.**?",
+      "options": {
+        "A": "Tivemos que ir para casa cedo.",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "Ficamos até o fim.",
+        "D": "Embora eu estivesse cansado, continuei dançando."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Embora eu estivesse cansado, continuei dançando..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this German phrase.\n\n```text\nKannst du mir ein Getränk bringen? = ____\n```",
+      "options": {
+        "A": "Você pode me trazer uma bebida?",
+        "B": "A música estava muito alta ontem.",
+        "C": "Ficamos até o fim.",
+        "D": "Quando a banda tocar, vamos para a pista."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Você pode me trazer uma bebida?.” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this German phrase.\n\n```text\nDie Gäste haben zusammen gesungen. = ____\n```",
+      "options": {
+        "A": "Os convidados cantaram juntos.",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "Você quer dançar comigo?",
+        "D": "Tivemos que ir para casa cedo."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Os convidados cantaram juntos..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the German expression $\\text{Ich freue mich auf den Abend.} = \\text{____}$.",
+      "options": {
+        "A": "Quando a banda tocar, vamos para a pista.",
+        "B": "Estou animado para a noite.",
+        "C": "Os convidados cantaram juntos.",
+        "D": "A música estava muito alta ontem."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Estou animado para a noite..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the German expression $\\text{Wenn die Band spielt, gehen wir auf die Tanzfläche.} = \\text{____}$.",
+      "options": {
+        "A": "Embora eu estivesse cansado, continuei dançando.",
+        "B": "Estou animado para a noite.",
+        "C": "A música estava muito alta ontem.",
+        "D": "Quando a banda tocar, vamos para a pista."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Quando a banda tocar, vamos para a pista..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Er hat seiner Freundin einen Platz angeboten.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "Perfekt com haben/sein, verbo final com obwohl/wenn, dativo",
+        "C": "a comparative without a verb",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Ele ofereceu um lugar à namorada..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Wir mussten früh nach Hause gehen.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "Perfekt com haben/sein, verbo final com obwohl/wenn, dativo"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Tivemos que ir para casa cedo..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the German phrase **Möchtest du mit mir tanzen?**?",
+      "options": {
+        "A": "Você quer dançar comigo?",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "A música estava muito alta ontem.",
+        "D": "Estou animado para a noite."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Você quer dançar comigo?.” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the German phrase **Die Musik war gestern sehr laut.**?",
+      "options": {
+        "A": "A música estava muito alta ontem.",
+        "B": "Estou animado para a noite.",
+        "C": "Tivemos que ir para casa cedo.",
+        "D": "Você quer dançar comigo?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A música estava muito alta ontem..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the German phrase **Wir sind bis zum Ende geblieben.**?",
+      "options": {
+        "A": "Você quer dançar comigo?",
+        "B": "Ficamos até o fim.",
+        "C": "Você pode me trazer uma bebida?",
+        "D": "Tivemos que ir para casa cedo."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Ficamos até o fim..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the German phrase **Obwohl ich müde war, habe ich weitergetanzt.**?",
+      "options": {
+        "A": "Você quer dançar comigo?",
+        "B": "Ele ofereceu um lugar à namorada.",
+        "C": "Quando a banda tocar, vamos para a pista.",
+        "D": "Embora eu estivesse cansado, continuei dançando."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Embora eu estivesse cansado, continuei dançando..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this German phrase.\n\n```text\nKannst du mir ein Getränk bringen? = ____\n```",
+      "options": {
+        "A": "Tivemos que ir para casa cedo.",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "Ficamos até o fim.",
+        "D": "Você quer dançar comigo?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Você pode me trazer uma bebida?.” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this German phrase.\n\n```text\nDie Gäste haben zusammen gesungen. = ____\n```",
+      "options": {
+        "A": "Quando a banda tocar, vamos para a pista.",
+        "B": "Embora eu estivesse cansado, continuei dançando.",
+        "C": "Estou animado para a noite.",
+        "D": "Os convidados cantaram juntos."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Os convidados cantaram juntos..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the German expression $\\text{Ich freue mich auf den Abend.} = \\text{____}$.",
+      "options": {
+        "A": "Você pode me trazer uma bebida?",
+        "B": "Você quer dançar comigo?",
+        "C": "Estou animado para a noite.",
+        "D": "A música estava muito alta ontem."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Estou animado para a noite..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the German expression $\\text{Wenn die Band spielt, gehen wir auf die Tanzfläche.} = \\text{____}$.",
+      "options": {
+        "A": "Embora eu estivesse cansado, continuei dançando.",
+        "B": "Você pode me trazer uma bebida?",
+        "C": "Ficamos até o fim.",
+        "D": "Quando a banda tocar, vamos para a pista."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Quando a banda tocar, vamos para a pista..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Er hat seiner Freundin einen Platz angeboten.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "plural agreement with a future tense",
+        "C": "a comparative without a verb",
+        "D": "Perfekt com haben/sein, verbo final com obwohl/wenn, dativo"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Ele ofereceu um lugar à namorada..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Wir mussten früh nach Hause gehen.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "Perfekt com haben/sein, verbo final com obwohl/wenn, dativo",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Tivemos que ir para casa cedo..” Grammar focus: Perfekt com haben/sein, verbo final com obwohl/wenn, dativo. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    2921,
+    2922,
+    2923,
+    2924,
+    2925,
+    2926,
+    2927,
+    2928,
+    2929,
+    2930,
+    2931,
+    2932,
+    2933,
+    2934,
+    2935,
+    2936,
+    2937,
+    2938,
+    2939,
+    2940,
+    2941,
+    2942,
+    2943,
+    2944,
+    2945,
+    2946,
+    2947,
+    2948,
+    2949,
+    2950,
+    2951,
+    2952,
+    2953,
+    2954,
+    2955,
+    2956,
+    2957,
+    2958,
+    2959,
+    2960
+  ]
+}

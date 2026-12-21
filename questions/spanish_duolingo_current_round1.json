@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 40,
+    "name": "Spanish"
+  },
+  "duolingo_score": "41.3 · A2",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¡Feliz cumpleaños!**?",
+      "options": {
+        "A": "Vou contar isso a ele/ela amanhã.",
+        "B": "A comemoração será em casa.",
+        "C": "A que horas começa a festa?",
+        "D": "Feliz aniversário!"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Feliz aniversário!.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¿Qué planes tienes para hoy?**?",
+      "options": {
+        "A": "Vou contar isso a ele/ela amanhã.",
+        "B": "Quais são seus planos para hoje?",
+        "C": "A que horas começa a festa?",
+        "D": "A comemoração será em casa."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Quais são seus planos para hoje?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Spanish phrase **Cumplo años el doce de mayo.**?",
+      "options": {
+        "A": "Vou contar isso a ele/ela amanhã.",
+        "B": "Faço aniversário em doze de maio.",
+        "C": "Vamos convidar nossos amigos.",
+        "D": "Quais são seus planos para hoje?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Faço aniversário em doze de maio..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¿A qué hora empieza la fiesta?**?",
+      "options": {
+        "A": "Feliz aniversário!",
+        "B": "A que horas começa a festa?",
+        "C": "Faço aniversário em doze de maio.",
+        "D": "Você pode trazer algo para compartilhar?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A que horas começa a festa?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Spanish phrase.\n\n```text\nLa celebración será en casa. = ____\n```",
+      "options": {
+        "A": "A comemoração será em casa.",
+        "B": "Feliz aniversário!",
+        "C": "Fico feliz em ver você outra vez.",
+        "D": "Vamos convidar nossos amigos."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A comemoração será em casa..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Spanish phrase.\n\n```text\nVamos a invitar a nuestros amigos. = ____\n```",
+      "options": {
+        "A": "Vamos convidar nossos amigos.",
+        "B": "Fico feliz em ver você outra vez.",
+        "C": "Quais são seus planos para hoje?",
+        "D": "A comemoração será em casa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Vamos convidar nossos amigos..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Spanish expression $\\text{¿Puedes traer algo para compartir?} = \\text{____}$.",
+      "options": {
+        "A": "Fico feliz em ver você outra vez.",
+        "B": "Você pode trazer algo para compartilhar?",
+        "C": "A que horas começa a festa?",
+        "D": "A comemoração será em casa."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Você pode trazer algo para compartilhar?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Spanish expression $\\text{Me alegra verte otra vez.} = \\text{____}$.",
+      "options": {
+        "A": "Fico feliz em ver você outra vez.",
+        "B": "Quais são seus planos para hoje?",
+        "C": "Faço aniversário em doze de maio.",
+        "D": "A comemoração será em casa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Fico feliz em ver você outra vez..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Aunque llueva, iremos al parque.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "plural agreement with a future tense",
+        "C": "pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Embora chova, iremos ao parque..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Se lo voy a contar mañana.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto",
+        "C": "a comparative without a verb",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Vou contar isso a ele/ela amanhã..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¡Feliz cumpleaños!**?",
+      "options": {
+        "A": "A comemoração será em casa.",
+        "B": "Você pode trazer algo para compartilhar?",
+        "C": "Vou contar isso a ele/ela amanhã.",
+        "D": "Feliz aniversário!"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Feliz aniversário!.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¿Qué planes tienes para hoy?**?",
+      "options": {
+        "A": "Fico feliz em ver você outra vez.",
+        "B": "A comemoração será em casa.",
+        "C": "Quais são seus planos para hoje?",
+        "D": "Embora chova, iremos ao parque."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Quais são seus planos para hoje?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Spanish phrase **Cumplo años el doce de mayo.**?",
+      "options": {
+        "A": "A comemoração será em casa.",
+        "B": "A que horas começa a festa?",
+        "C": "Faço aniversário em doze de maio.",
+        "D": "Você pode trazer algo para compartilhar?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Faço aniversário em doze de maio..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¿A qué hora empieza la fiesta?**?",
+      "options": {
+        "A": "Vou contar isso a ele/ela amanhã.",
+        "B": "Vamos convidar nossos amigos.",
+        "C": "A que horas começa a festa?",
+        "D": "Embora chova, iremos ao parque."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A que horas começa a festa?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Spanish phrase.\n\n```text\nLa celebración será en casa. = ____\n```",
+      "options": {
+        "A": "Fico feliz em ver você outra vez.",
+        "B": "A que horas começa a festa?",
+        "C": "A comemoração será em casa.",
+        "D": "Vamos convidar nossos amigos."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A comemoração será em casa..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Spanish phrase.\n\n```text\nVamos a invitar a nuestros amigos. = ____\n```",
+      "options": {
+        "A": "A que horas começa a festa?",
+        "B": "Embora chova, iremos ao parque.",
+        "C": "Vamos convidar nossos amigos.",
+        "D": "Você pode trazer algo para compartilhar?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Vamos convidar nossos amigos..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Spanish expression $\\text{¿Puedes traer algo para compartir?} = \\text{____}$.",
+      "options": {
+        "A": "Fico feliz em ver você outra vez.",
+        "B": "Faço aniversário em doze de maio.",
+        "C": "Você pode trazer algo para compartilhar?",
+        "D": "Vou contar isso a ele/ela amanhã."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Você pode trazer algo para compartilhar?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Spanish expression $\\text{Me alegra verte otra vez.} = \\text{____}$.",
+      "options": {
+        "A": "Quais são seus planos para hoje?",
+        "B": "A comemoração será em casa.",
+        "C": "Vamos convidar nossos amigos.",
+        "D": "Fico feliz em ver você outra vez."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Fico feliz em ver você outra vez..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Aunque llueva, iremos al parque.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Embora chova, iremos ao parque..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Se lo voy a contar mañana.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Vou contar isso a ele/ela amanhã..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¡Feliz cumpleaños!**?",
+      "options": {
+        "A": "Fico feliz em ver você outra vez.",
+        "B": "Feliz aniversário!",
+        "C": "Faço aniversário em doze de maio.",
+        "D": "A que horas começa a festa?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Feliz aniversário!.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¿Qué planes tienes para hoy?**?",
+      "options": {
+        "A": "Faço aniversário em doze de maio.",
+        "B": "Fico feliz em ver você outra vez.",
+        "C": "Vou contar isso a ele/ela amanhã.",
+        "D": "Quais são seus planos para hoje?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Quais são seus planos para hoje?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Spanish phrase **Cumplo años el doce de mayo.**?",
+      "options": {
+        "A": "Faço aniversário em doze de maio.",
+        "B": "A que horas começa a festa?",
+        "C": "Feliz aniversário!",
+        "D": "Fico feliz em ver você outra vez."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Faço aniversário em doze de maio..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¿A qué hora empieza la fiesta?**?",
+      "options": {
+        "A": "Vou contar isso a ele/ela amanhã.",
+        "B": "Você pode trazer algo para compartilhar?",
+        "C": "Embora chova, iremos ao parque.",
+        "D": "A que horas começa a festa?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A que horas começa a festa?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Spanish phrase.\n\n```text\nLa celebración será en casa. = ____\n```",
+      "options": {
+        "A": "Fico feliz em ver você outra vez.",
+        "B": "A comemoração será em casa.",
+        "C": "Você pode trazer algo para compartilhar?",
+        "D": "A que horas começa a festa?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A comemoração será em casa..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Spanish phrase.\n\n```text\nVamos a invitar a nuestros amigos. = ____\n```",
+      "options": {
+        "A": "Embora chova, iremos ao parque.",
+        "B": "Você pode trazer algo para compartilhar?",
+        "C": "Faço aniversário em doze de maio.",
+        "D": "Vamos convidar nossos amigos."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Vamos convidar nossos amigos..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Spanish expression $\\text{¿Puedes traer algo para compartir?} = \\text{____}$.",
+      "options": {
+        "A": "Quais são seus planos para hoje?",
+        "B": "Você pode trazer algo para compartilhar?",
+        "C": "Vou contar isso a ele/ela amanhã.",
+        "D": "Fico feliz em ver você outra vez."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Você pode trazer algo para compartilhar?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Spanish expression $\\text{Me alegra verte otra vez.} = \\text{____}$.",
+      "options": {
+        "A": "Embora chova, iremos ao parque.",
+        "B": "Vou contar isso a ele/ela amanhã.",
+        "C": "Fico feliz em ver você outra vez.",
+        "D": "Quais são seus planos para hoje?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Fico feliz em ver você outra vez..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Aunque llueva, iremos al parque.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a comparative without a verb",
+        "C": "pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Embora chova, iremos ao parque..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Se lo voy a contar mañana.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "plural agreement with a future tense",
+        "C": "a comparative without a verb",
+        "D": "pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Vou contar isso a ele/ela amanhã..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¡Feliz cumpleaños!**?",
+      "options": {
+        "A": "A que horas começa a festa?",
+        "B": "Embora chova, iremos ao parque.",
+        "C": "Faço aniversário em doze de maio.",
+        "D": "Feliz aniversário!"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Feliz aniversário!.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¿Qué planes tienes para hoy?**?",
+      "options": {
+        "A": "Quais são seus planos para hoje?",
+        "B": "Faço aniversário em doze de maio.",
+        "C": "A que horas começa a festa?",
+        "D": "Embora chova, iremos ao parque."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Quais são seus planos para hoje?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Spanish phrase **Cumplo años el doce de mayo.**?",
+      "options": {
+        "A": "Faço aniversário em doze de maio.",
+        "B": "Embora chova, iremos ao parque.",
+        "C": "Você pode trazer algo para compartilhar?",
+        "D": "Feliz aniversário!"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Faço aniversário em doze de maio..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Spanish phrase **¿A qué hora empieza la fiesta?**?",
+      "options": {
+        "A": "Quais são seus planos para hoje?",
+        "B": "Você pode trazer algo para compartilhar?",
+        "C": "Feliz aniversário!",
+        "D": "A que horas começa a festa?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A que horas começa a festa?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Spanish phrase.\n\n```text\nLa celebración será en casa. = ____\n```",
+      "options": {
+        "A": "A comemoração será em casa.",
+        "B": "Vamos convidar nossos amigos.",
+        "C": "A que horas começa a festa?",
+        "D": "Quais são seus planos para hoje?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A comemoração será em casa..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Spanish phrase.\n\n```text\nVamos a invitar a nuestros amigos. = ____\n```",
+      "options": {
+        "A": "Embora chova, iremos ao parque.",
+        "B": "Faço aniversário em doze de maio.",
+        "C": "Vamos convidar nossos amigos.",
+        "D": "Fico feliz em ver você outra vez."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Vamos convidar nossos amigos..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Spanish expression $\\text{¿Puedes traer algo para compartir?} = \\text{____}$.",
+      "options": {
+        "A": "Embora chova, iremos ao parque.",
+        "B": "Faço aniversário em doze de maio.",
+        "C": "Você pode trazer algo para compartilhar?",
+        "D": "A comemoração será em casa."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Você pode trazer algo para compartilhar?.” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Spanish expression $\\text{Me alegra verte otra vez.} = \\text{____}$.",
+      "options": {
+        "A": "Feliz aniversário!",
+        "B": "Faço aniversário em doze de maio.",
+        "C": "Fico feliz em ver você outra vez.",
+        "D": "Quais são seus planos para hoje?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Fico feliz em ver você outra vez..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Aunque llueva, iremos al parque.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "plural agreement with a future tense",
+        "C": "pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Embora chova, iremos ao parque..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Se lo voy a contar mañana.**, which grammar point is being practiced?",
+      "options": {
+        "A": "pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto",
+        "B": "plural agreement with a future tense",
+        "C": "a comparative without a verb",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Vou contar isso a ele/ela amanhã..” Grammar focus: pretérito, futuro próximo, subjuntivo com aunque, pronomes de objeto. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019,
+    3020,
+    3021,
+    3022,
+    3023,
+    3024,
+    3025,
+    3026,
+    3027,
+    3028,
+    3029,
+    3030,
+    3031,
+    3032,
+    3033,
+    3034,
+    3035,
+    3036,
+    3037,
+    3038,
+    3039,
+    3040
+  ]
+}

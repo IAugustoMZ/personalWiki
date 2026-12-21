@@ -129,6 +129,8 @@ reúne sete notas, do ciclo de vida de ML à avaliação responsável, à execu�
 | 02/12/2026 | [Jobs AutoML com Python SDK, métricas, limites, guardrails e tracking com MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/02_ai300_mlops_02122026.md) |
 | 03/12/2026 | [Responsible AI dashboard: explicações, análise de erros, contrafactuais e análise causal](certifications/microsoft_azure/ai300_mlops_engineer_associate/03_ai300_mlops_03122026.md) |
 | 04/12/2026 | [Scripts de treinamento, parâmetros com `argparse` e command jobs rastreados com MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/04_ai300_mlops_04122026.md) |
+| 07/12/2026 | [MLflow e ajuste de hiperparâmetros](certifications/microsoft_azure/ai300_mlops_engineer_associate/05_ai300_mlops_07122026.md) |
+| 08/12/2026 | [Early termination em sweep jobs](certifications/microsoft_azure/ai300_mlops_engineer_associate/06_ai300_mlops_08122026.md) |
 
 ## Site de documentação
 

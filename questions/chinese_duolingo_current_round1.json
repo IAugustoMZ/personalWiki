@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 41,
+    "name": "Chinese"
+  },
+  "duolingo_score": "9.6 · A1 muito inicial",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Chinese phrase **你好，我叫王明。**?",
+      "options": {
+        "A": "Olá, eu me chamo Wang Ming.",
+        "B": "É verdade?",
+        "C": "Hoje temos aula de história.",
+        "D": "Hoje tem aula de chinês?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Olá, eu me chamo Wang Ming..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们有一个新同学。**?",
+      "options": {
+        "A": "Nós temos um colega novo.",
+        "B": "Wang Ming e Li Tianmei são colegas.",
+        "C": "Hoje temos aula de história.",
+        "D": "Como você se chama?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Nós temos um colega novo..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们今天有四节课。**?",
+      "options": {
+        "A": "Nós temos um colega novo.",
+        "B": "Hoje tem aula de chinês?",
+        "C": "Hoje temos quatro aulas.",
+        "D": "Hoje temos aula de história."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Hoje temos quatro aulas..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们今天上历史课。**?",
+      "options": {
+        "A": "Hoje temos quatro aulas.",
+        "B": "Hoje temos aula de história.",
+        "C": "Como você se chama?",
+        "D": "Olá, eu me chamo Wang Ming."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Hoje temos aula de história..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Chinese phrase.\n\n```text\n王明和李天美都是同学。 = ____\n```",
+      "options": {
+        "A": "Hoje tem aula de chinês?",
+        "B": "Wang Ming e Li Tianmei são colegas.",
+        "C": "Olá, eu me chamo Wang Ming.",
+        "D": "Todos nós gostamos de história."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Wang Ming e Li Tianmei são colegas..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Chinese phrase.\n\n```text\n真的吗？ = ____\n```",
+      "options": {
+        "A": "Hoje temos aula de história.",
+        "B": "Hoje temos quatro aulas.",
+        "C": "É verdade?",
+        "D": "Nós temos um colega novo."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “É verdade?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Chinese expression $\\text{你叫什么名字？} = \\text{____}$.",
+      "options": {
+        "A": "Como você se chama?",
+        "B": "Todos nós gostamos de história.",
+        "C": "Wang Ming e Li Tianmei são colegas.",
+        "D": "Hoje tem aula de chinês?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Como você se chama?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Chinese expression $\\text{今天有中文课吗？} = \\text{____}$.",
+      "options": {
+        "A": "Como você se chama?",
+        "B": "Wang Ming e Li Tianmei são colegas.",
+        "C": "Hoje tem aula de chinês?",
+        "D": "Todos nós gostamos de história."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Hoje tem aula de chinês?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **我们都喜欢历史。**, which grammar point is being practiced?",
+      "options": {
+        "A": "partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto",
+        "B": "plural agreement with a future tense",
+        "C": "a passive clause with an indirect question",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Todos nós gostamos de história..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **她是我的新同学。**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Ela é minha nova colega de classe..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Chinese phrase **你好，我叫王明。**?",
+      "options": {
+        "A": "Todos nós gostamos de história.",
+        "B": "Olá, eu me chamo Wang Ming.",
+        "C": "Hoje tem aula de chinês?",
+        "D": "Hoje temos quatro aulas."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Olá, eu me chamo Wang Ming..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们有一个新同学。**?",
+      "options": {
+        "A": "Nós temos um colega novo.",
+        "B": "Hoje temos quatro aulas.",
+        "C": "Wang Ming e Li Tianmei são colegas.",
+        "D": "É verdade?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Nós temos um colega novo..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们今天有四节课。**?",
+      "options": {
+        "A": "Todos nós gostamos de história.",
+        "B": "Hoje temos quatro aulas.",
+        "C": "Wang Ming e Li Tianmei são colegas.",
+        "D": "É verdade?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Hoje temos quatro aulas..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们今天上历史课。**?",
+      "options": {
+        "A": "Ela é minha nova colega de classe.",
+        "B": "Wang Ming e Li Tianmei são colegas.",
+        "C": "Todos nós gostamos de história.",
+        "D": "Hoje temos aula de história."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Hoje temos aula de história..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Chinese phrase.\n\n```text\n王明和李天美都是同学。 = ____\n```",
+      "options": {
+        "A": "Olá, eu me chamo Wang Ming.",
+        "B": "Hoje temos aula de história.",
+        "C": "Wang Ming e Li Tianmei são colegas.",
+        "D": "Hoje temos quatro aulas."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Wang Ming e Li Tianmei são colegas..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Chinese phrase.\n\n```text\n真的吗？ = ____\n```",
+      "options": {
+        "A": "Hoje temos quatro aulas.",
+        "B": "Todos nós gostamos de história.",
+        "C": "Nós temos um colega novo.",
+        "D": "É verdade?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “É verdade?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Chinese expression $\\text{你叫什么名字？} = \\text{____}$.",
+      "options": {
+        "A": "Wang Ming e Li Tianmei são colegas.",
+        "B": "É verdade?",
+        "C": "Como você se chama?",
+        "D": "Ela é minha nova colega de classe."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Como você se chama?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Chinese expression $\\text{今天有中文课吗？} = \\text{____}$.",
+      "options": {
+        "A": "Hoje tem aula de chinês?",
+        "B": "Wang Ming e Li Tianmei são colegas.",
+        "C": "É verdade?",
+        "D": "Hoje temos quatro aulas."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Hoje tem aula de chinês?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **我们都喜欢历史。**, which grammar point is being practiced?",
+      "options": {
+        "A": "partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto",
+        "B": "a comparative without a verb",
+        "C": "plural agreement with a future tense",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Todos nós gostamos de história..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **她是我的新同学。**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a comparative without a verb",
+        "C": "a passive clause with an indirect question",
+        "D": "partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Ela é minha nova colega de classe..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Chinese phrase **你好，我叫王明。**?",
+      "options": {
+        "A": "Olá, eu me chamo Wang Ming.",
+        "B": "Hoje temos quatro aulas.",
+        "C": "É verdade?",
+        "D": "Todos nós gostamos de história."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Olá, eu me chamo Wang Ming..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们有一个新同学。**?",
+      "options": {
+        "A": "Olá, eu me chamo Wang Ming.",
+        "B": "É verdade?",
+        "C": "Nós temos um colega novo.",
+        "D": "Hoje tem aula de chinês?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Nós temos um colega novo..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们今天有四节课。**?",
+      "options": {
+        "A": "Como você se chama?",
+        "B": "Wang Ming e Li Tianmei são colegas.",
+        "C": "Hoje temos quatro aulas.",
+        "D": "Nós temos um colega novo."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Hoje temos quatro aulas..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们今天上历史课。**?",
+      "options": {
+        "A": "Hoje temos aula de história.",
+        "B": "Olá, eu me chamo Wang Ming.",
+        "C": "É verdade?",
+        "D": "Ela é minha nova colega de classe."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Hoje temos aula de história..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Chinese phrase.\n\n```text\n王明和李天美都是同学。 = ____\n```",
+      "options": {
+        "A": "Hoje temos quatro aulas.",
+        "B": "Nós temos um colega novo.",
+        "C": "É verdade?",
+        "D": "Wang Ming e Li Tianmei são colegas."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Wang Ming e Li Tianmei são colegas..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Chinese phrase.\n\n```text\n真的吗？ = ____\n```",
+      "options": {
+        "A": "Hoje tem aula de chinês?",
+        "B": "Todos nós gostamos de história.",
+        "C": "Como você se chama?",
+        "D": "É verdade?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “É verdade?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Chinese expression $\\text{你叫什么名字？} = \\text{____}$.",
+      "options": {
+        "A": "É verdade?",
+        "B": "Hoje tem aula de chinês?",
+        "C": "Como você se chama?",
+        "D": "Olá, eu me chamo Wang Ming."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Como você se chama?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Chinese expression $\\text{今天有中文课吗？} = \\text{____}$.",
+      "options": {
+        "A": "Wang Ming e Li Tianmei são colegas.",
+        "B": "Como você se chama?",
+        "C": "Hoje tem aula de chinês?",
+        "D": "Ela é minha nova colega de classe."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Hoje tem aula de chinês?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **我们都喜欢历史。**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto",
+        "C": "a passive clause with an indirect question",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Todos nós gostamos de história..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **她是我的新同学。**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "plural agreement with a future tense",
+        "C": "partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Ela é minha nova colega de classe..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Chinese phrase **你好，我叫王明。**?",
+      "options": {
+        "A": "Olá, eu me chamo Wang Ming.",
+        "B": "É verdade?",
+        "C": "Todos nós gostamos de história.",
+        "D": "Hoje temos aula de história."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Olá, eu me chamo Wang Ming..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们有一个新同学。**?",
+      "options": {
+        "A": "É verdade?",
+        "B": "Como você se chama?",
+        "C": "Nós temos um colega novo.",
+        "D": "Wang Ming e Li Tianmei são colegas."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Nós temos um colega novo..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们今天有四节课。**?",
+      "options": {
+        "A": "Todos nós gostamos de história.",
+        "B": "Olá, eu me chamo Wang Ming.",
+        "C": "É verdade?",
+        "D": "Hoje temos quatro aulas."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Hoje temos quatro aulas..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Chinese phrase **我们今天上历史课。**?",
+      "options": {
+        "A": "Hoje temos aula de história.",
+        "B": "Olá, eu me chamo Wang Ming.",
+        "C": "Hoje tem aula de chinês?",
+        "D": "Nós temos um colega novo."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Hoje temos aula de história..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Chinese phrase.\n\n```text\n王明和李天美都是同学。 = ____\n```",
+      "options": {
+        "A": "Hoje tem aula de chinês?",
+        "B": "Todos nós gostamos de história.",
+        "C": "Wang Ming e Li Tianmei são colegas.",
+        "D": "Ela é minha nova colega de classe."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Wang Ming e Li Tianmei são colegas..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Chinese phrase.\n\n```text\n真的吗？ = ____\n```",
+      "options": {
+        "A": "Wang Ming e Li Tianmei são colegas.",
+        "B": "Como você se chama?",
+        "C": "É verdade?",
+        "D": "Hoje temos quatro aulas."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “É verdade?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Chinese expression $\\text{你叫什么名字？} = \\text{____}$.",
+      "options": {
+        "A": "Hoje temos quatro aulas.",
+        "B": "Como você se chama?",
+        "C": "Hoje temos aula de história.",
+        "D": "Nós temos um colega novo."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Como você se chama?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Chinese expression $\\text{今天有中文课吗？} = \\text{____}$.",
+      "options": {
+        "A": "Olá, eu me chamo Wang Ming.",
+        "B": "Hoje temos aula de história.",
+        "C": "Ela é minha nova colega de classe.",
+        "D": "Hoje tem aula de chinês?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Hoje tem aula de chinês?.” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **我们都喜欢历史。**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto",
+        "C": "a passive clause with an indirect question",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Todos nós gostamos de história..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **她是我的新同学。**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a comparative without a verb",
+        "C": "partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Ela é minha nova colega de classe..” Grammar focus: partícula 吗, classificador 节, 都, ordem sujeito-verbo-objeto. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3281,
+    3282,
+    3283,
+    3284,
+    3285,
+    3286,
+    3287,
+    3288,
+    3289,
+    3290,
+    3291,
+    3292,
+    3293,
+    3294,
+    3295,
+    3296,
+    3297,
+    3298,
+    3299,
+    3300,
+    3301,
+    3302,
+    3303,
+    3304,
+    3305,
+    3306,
+    3307,
+    3308,
+    3309,
+    3310,
+    3311,
+    3312,
+    3313,
+    3314,
+    3315,
+    3316,
+    3317,
+    3318,
+    3319,
+    3320
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 49,
+    "name": "Greek"
+  },
+  "duolingo_score": "6.1 · A1 muito inicial",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Greek phrase **Γεια σου!**?",
+      "options": {
+        "A": "Hoje vou à escola.",
+        "B": "Olá! (informal)",
+        "C": "Tenho um livro novo.",
+        "D": "Minha amiga mora em Atenas."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Olá! (informal).” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Greek phrase **Με λένε Μαρία.**?",
+      "options": {
+        "A": "Hoje vou à escola.",
+        "B": "Não entendo.",
+        "C": "Minha amiga mora em Atenas.",
+        "D": "Meu nome é Maria."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Meu nome é Maria..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Greek phrase **Πού είναι ο σταθμός;**?",
+      "options": {
+        "A": "Não entendo.",
+        "B": "Quero um copo de água.",
+        "C": "Onde fica a estação?",
+        "D": "Tenho um livro novo."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Greek phrase **Θέλω ένα ποτήρι νερό.**?",
+      "options": {
+        "A": "Hoje vou à escola.",
+        "B": "Quero um copo de água.",
+        "C": "Olá! (informal)",
+        "D": "Não entendo."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Quero um copo de água..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Greek phrase.\n\n```text\nΈχω ένα καινούριο βιβλίο. = ____\n```",
+      "options": {
+        "A": "A casa é pequena, mas bonita.",
+        "B": "Tenho um livro novo.",
+        "C": "Olá! (informal)",
+        "D": "Quero um copo de água."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Tenho um livro novo..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Greek phrase.\n\n```text\nΣήμερα πάω στο σχολείο. = ____\n```",
+      "options": {
+        "A": "Hoje vou à escola.",
+        "B": "Tenho um livro novo.",
+        "C": "Você fala inglês?",
+        "D": "Quero um copo de água."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Hoje vou à escola..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Greek expression $\\text{Η φίλη μου μένει στην Αθήνα.} = \\text{____}$.",
+      "options": {
+        "A": "Minha amiga mora em Atenas.",
+        "B": "Tenho um livro novo.",
+        "C": "A casa é pequena, mas bonita.",
+        "D": "Não entendo."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Minha amiga mora em Atenas..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Greek expression $\\text{Δεν καταλαβαίνω.} = \\text{____}$.",
+      "options": {
+        "A": "Hoje vou à escola.",
+        "B": "Olá! (informal)",
+        "C": "Não entendo.",
+        "D": "Meu nome é Maria."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Não entendo..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Μιλάς αγγλικά;**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a comparative without a verb",
+        "C": "a passive clause with an indirect question",
+        "D": "artigo definido, negação com δεν, gênero e concordância de adjetivos"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Você fala inglês?.” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Το σπίτι είναι μικρό αλλά όμορφο.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "plural agreement with a future tense",
+        "C": "a comparative without a verb",
+        "D": "artigo definido, negação com δεν, gênero e concordância de adjetivos"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A casa é pequena, mas bonita..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Greek phrase **Γεια σου!**?",
+      "options": {
+        "A": "Olá! (informal)",
+        "B": "Hoje vou à escola.",
+        "C": "Quero um copo de água.",
+        "D": "Minha amiga mora em Atenas."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Olá! (informal).” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Greek phrase **Με λένε Μαρία.**?",
+      "options": {
+        "A": "Meu nome é Maria.",
+        "B": "Tenho um livro novo.",
+        "C": "A casa é pequena, mas bonita.",
+        "D": "Minha amiga mora em Atenas."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Meu nome é Maria..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Greek phrase **Πού είναι ο σταθμός;**?",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Quero um copo de água.",
+        "C": "A casa é pequena, mas bonita.",
+        "D": "Você fala inglês?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Greek phrase **Θέλω ένα ποτήρι νερό.**?",
+      "options": {
+        "A": "Hoje vou à escola.",
+        "B": "Quero um copo de água.",
+        "C": "Não entendo.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Quero um copo de água..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Greek phrase.\n\n```text\nΈχω ένα καινούριο βιβλίο. = ____\n```",
+      "options": {
+        "A": "Meu nome é Maria.",
+        "B": "Onde fica a estação?",
+        "C": "Minha amiga mora em Atenas.",
+        "D": "Tenho um livro novo."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Tenho um livro novo..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Greek phrase.\n\n```text\nΣήμερα πάω στο σχολείο. = ____\n```",
+      "options": {
+        "A": "A casa é pequena, mas bonita.",
+        "B": "Hoje vou à escola.",
+        "C": "Onde fica a estação?",
+        "D": "Quero um copo de água."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Hoje vou à escola..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Greek expression $\\text{Η φίλη μου μένει στην Αθήνα.} = \\text{____}$.",
+      "options": {
+        "A": "A casa é pequena, mas bonita.",
+        "B": "Meu nome é Maria.",
+        "C": "Minha amiga mora em Atenas.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Minha amiga mora em Atenas..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Greek expression $\\text{Δεν καταλαβαίνω.} = \\text{____}$.",
+      "options": {
+        "A": "Hoje vou à escola.",
+        "B": "Minha amiga mora em Atenas.",
+        "C": "Não entendo.",
+        "D": "A casa é pequena, mas bonita."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Não entendo..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Μιλάς αγγλικά;**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "plural agreement with a future tense",
+        "C": "artigo definido, negação com δεν, gênero e concordância de adjetivos",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Você fala inglês?.” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Το σπίτι είναι μικρό αλλά όμορφο.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "plural agreement with a future tense",
+        "D": "artigo definido, negação com δεν, gênero e concordância de adjetivos"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A casa é pequena, mas bonita..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Greek phrase **Γεια σου!**?",
+      "options": {
+        "A": "Não entendo.",
+        "B": "Olá! (informal)",
+        "C": "Onde fica a estação?",
+        "D": "Quero um copo de água."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Olá! (informal).” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Greek phrase **Με λένε Μαρία.**?",
+      "options": {
+        "A": "A casa é pequena, mas bonita.",
+        "B": "Olá! (informal)",
+        "C": "Hoje vou à escola.",
+        "D": "Meu nome é Maria."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Meu nome é Maria..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Greek phrase **Πού είναι ο σταθμός;**?",
+      "options": {
+        "A": "Olá! (informal)",
+        "B": "Você fala inglês?",
+        "C": "Hoje vou à escola.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Greek phrase **Θέλω ένα ποτήρι νερό.**?",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Não entendo.",
+        "C": "Quero um copo de água.",
+        "D": "A casa é pequena, mas bonita."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Quero um copo de água..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Greek phrase.\n\n```text\nΈχω ένα καινούριο βιβλίο. = ____\n```",
+      "options": {
+        "A": "A casa é pequena, mas bonita.",
+        "B": "Tenho um livro novo.",
+        "C": "Quero um copo de água.",
+        "D": "Olá! (informal)"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Tenho um livro novo..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Greek phrase.\n\n```text\nΣήμερα πάω στο σχολείο. = ____\n```",
+      "options": {
+        "A": "Olá! (informal)",
+        "B": "A casa é pequena, mas bonita.",
+        "C": "Hoje vou à escola.",
+        "D": "Não entendo."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Hoje vou à escola..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Greek expression $\\text{Η φίλη μου μένει στην Αθήνα.} = \\text{____}$.",
+      "options": {
+        "A": "A casa é pequena, mas bonita.",
+        "B": "Olá! (informal)",
+        "C": "Você fala inglês?",
+        "D": "Minha amiga mora em Atenas."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Minha amiga mora em Atenas..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Greek expression $\\text{Δεν καταλαβαίνω.} = \\text{____}$.",
+      "options": {
+        "A": "Minha amiga mora em Atenas.",
+        "B": "Não entendo.",
+        "C": "Hoje vou à escola.",
+        "D": "Quero um copo de água."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Não entendo..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Μιλάς αγγλικά;**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "artigo definido, negação com δεν, gênero e concordância de adjetivos",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Você fala inglês?.” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Το σπίτι είναι μικρό αλλά όμορφο.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "artigo definido, negação com δεν, gênero e concordância de adjetivos"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A casa é pequena, mas bonita..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Greek phrase **Γεια σου!**?",
+      "options": {
+        "A": "Olá! (informal)",
+        "B": "Tenho um livro novo.",
+        "C": "Meu nome é Maria.",
+        "D": "A casa é pequena, mas bonita."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Olá! (informal).” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Greek phrase **Με λένε Μαρία.**?",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Hoje vou à escola.",
+        "C": "Meu nome é Maria.",
+        "D": "Minha amiga mora em Atenas."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Meu nome é Maria..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Greek phrase **Πού είναι ο σταθμός;**?",
+      "options": {
+        "A": "Hoje vou à escola.",
+        "B": "Onde fica a estação?",
+        "C": "Olá! (informal)",
+        "D": "Você fala inglês?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Greek phrase **Θέλω ένα ποτήρι νερό.**?",
+      "options": {
+        "A": "Quero um copo de água.",
+        "B": "Não entendo.",
+        "C": "Olá! (informal)",
+        "D": "Minha amiga mora em Atenas."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Quero um copo de água..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Greek phrase.\n\n```text\nΈχω ένα καινούριο βιβλίο. = ____\n```",
+      "options": {
+        "A": "Quero um copo de água.",
+        "B": "A casa é pequena, mas bonita.",
+        "C": "Você fala inglês?",
+        "D": "Tenho um livro novo."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Tenho um livro novo..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Greek phrase.\n\n```text\nΣήμερα πάω στο σχολείο. = ____\n```",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Tenho um livro novo.",
+        "C": "Hoje vou à escola.",
+        "D": "Minha amiga mora em Atenas."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Hoje vou à escola..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Greek expression $\\text{Η φίλη μου μένει στην Αθήνα.} = \\text{____}$.",
+      "options": {
+        "A": "Minha amiga mora em Atenas.",
+        "B": "Hoje vou à escola.",
+        "C": "Onde fica a estação?",
+        "D": "Tenho um livro novo."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Minha amiga mora em Atenas..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Greek expression $\\text{Δεν καταλαβαίνω.} = \\text{____}$.",
+      "options": {
+        "A": "Quero um copo de água.",
+        "B": "Minha amiga mora em Atenas.",
+        "C": "Não entendo.",
+        "D": "Hoje vou à escola."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Não entendo..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Μιλάς αγγλικά;**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "artigo definido, negação com δεν, gênero e concordância de adjetivos",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Você fala inglês?.” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Το σπίτι είναι μικρό αλλά όμορφο.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "artigo definido, negação com δεν, gênero e concordância de adjetivos"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A casa é pequena, mas bonita..” Grammar focus: artigo definido, negação com δεν, gênero e concordância de adjetivos. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3121,
+    3122,
+    3123,
+    3124,
+    3125,
+    3126,
+    3127,
+    3128,
+    3129,
+    3130,
+    3131,
+    3132,
+    3133,
+    3134,
+    3135,
+    3136,
+    3137,
+    3138,
+    3139,
+    3140,
+    3141,
+    3142,
+    3143,
+    3144,
+    3145,
+    3146,
+    3147,
+    3148,
+    3149,
+    3150,
+    3151,
+    3152,
+    3153,
+    3154,
+    3155,
+    3156,
+    3157,
+    3158,
+    3159,
+    3160
+  ]
+}

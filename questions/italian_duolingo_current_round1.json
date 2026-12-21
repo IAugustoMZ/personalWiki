@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 46,
+    "name": "Italian"
+  },
+  "duolingo_score": "22.1 · A1 avançado",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Italian phrase **C'è una perdita sotto il lavandino.**?",
+      "options": {
+        "A": "Gostaria de comunicar um problema.",
+        "B": "Pode substituí-lo, por favor?",
+        "C": "Há um vazamento embaixo da pia.",
+        "D": "A porta do quarto não fecha."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Há um vazamento embaixo da pia..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Italian phrase **Ci sono due prese guaste.**?",
+      "options": {
+        "A": "A luz está apagada desde esta manhã.",
+        "B": "Pode substituí-lo, por favor?",
+        "C": "Há duas tomadas com defeito.",
+        "D": "Gostaria de comunicar um problema."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Há duas tomadas com defeito..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Italian phrase **La porta della camera non si chiude.**?",
+      "options": {
+        "A": "O controle remoto está quebrado.",
+        "B": "Há um vazamento embaixo da pia.",
+        "C": "A porta do quarto não fecha.",
+        "D": "A maçaneta não se move."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A porta do quarto não fecha..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Italian phrase **Potrebbe controllare la serratura?**?",
+      "options": {
+        "A": "Há duas tomadas com defeito.",
+        "B": "A porta do quarto não fecha.",
+        "C": "Poderia verificar a fechadura?",
+        "D": "A luz está apagada desde esta manhã."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Poderia verificar a fechadura?.” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Italian phrase.\n\n```text\nLa luce è spenta da stamattina. = ____\n```",
+      "options": {
+        "A": "Há duas tomadas com defeito.",
+        "B": "A luz está apagada desde esta manhã.",
+        "C": "O controle remoto está quebrado.",
+        "D": "A porta do quarto não fecha."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A luz está apagada desde esta manhã..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Italian phrase.\n\n```text\nPuò sostituirlo, per favore? = ____\n```",
+      "options": {
+        "A": "Há duas tomadas com defeito.",
+        "B": "A maçaneta não se move.",
+        "C": "Pode substituí-lo, por favor?",
+        "D": "Isso acontece também quando giro a chave."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Pode substituí-lo, por favor?.” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Italian expression $\\text{Il telecomando è rotto.} = \\text{____}$.",
+      "options": {
+        "A": "A maçaneta não se move.",
+        "B": "O controle remoto está quebrado.",
+        "C": "Há duas tomadas com defeito.",
+        "D": "Isso acontece também quando giro a chave."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “O controle remoto está quebrado..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Italian expression $\\text{Succede anche quando giro la chiave.} = \\text{____}$.",
+      "options": {
+        "A": "Isso acontece também quando giro a chave.",
+        "B": "Pode substituí-lo, por favor?",
+        "C": "A porta do quarto não fecha.",
+        "D": "A maçaneta não se move."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Isso acontece também quando giro a chave..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Vorrei segnalare un problema.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "c'è/ci sono, negação, duração com da, pronomes diretos",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Gostaria de comunicar um problema..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **La maniglia non si muove.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "c'è/ci sono, negação, duração com da, pronomes diretos",
+        "C": "a passive clause with an indirect question",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A maçaneta não se move..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Italian phrase **C'è una perdita sotto il lavandino.**?",
+      "options": {
+        "A": "A luz está apagada desde esta manhã.",
+        "B": "Há um vazamento embaixo da pia.",
+        "C": "A maçaneta não se move.",
+        "D": "Pode substituí-lo, por favor?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Há um vazamento embaixo da pia..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Italian phrase **Ci sono due prese guaste.**?",
+      "options": {
+        "A": "Há duas tomadas com defeito.",
+        "B": "Pode substituí-lo, por favor?",
+        "C": "O controle remoto está quebrado.",
+        "D": "Gostaria de comunicar um problema."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Há duas tomadas com defeito..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Italian phrase **La porta della camera non si chiude.**?",
+      "options": {
+        "A": "Gostaria de comunicar um problema.",
+        "B": "O controle remoto está quebrado.",
+        "C": "Isso acontece também quando giro a chave.",
+        "D": "A porta do quarto não fecha."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A porta do quarto não fecha..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Italian phrase **Potrebbe controllare la serratura?**?",
+      "options": {
+        "A": "Há um vazamento embaixo da pia.",
+        "B": "Há duas tomadas com defeito.",
+        "C": "Isso acontece também quando giro a chave.",
+        "D": "Poderia verificar a fechadura?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Poderia verificar a fechadura?.” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Italian phrase.\n\n```text\nLa luce è spenta da stamattina. = ____\n```",
+      "options": {
+        "A": "O controle remoto está quebrado.",
+        "B": "A porta do quarto não fecha.",
+        "C": "Há um vazamento embaixo da pia.",
+        "D": "A luz está apagada desde esta manhã."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A luz está apagada desde esta manhã..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Italian phrase.\n\n```text\nPuò sostituirlo, per favore? = ____\n```",
+      "options": {
+        "A": "Pode substituí-lo, por favor?",
+        "B": "O controle remoto está quebrado.",
+        "C": "Gostaria de comunicar um problema.",
+        "D": "Isso acontece também quando giro a chave."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Pode substituí-lo, por favor?.” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Italian expression $\\text{Il telecomando è rotto.} = \\text{____}$.",
+      "options": {
+        "A": "Há duas tomadas com defeito.",
+        "B": "Pode substituí-lo, por favor?",
+        "C": "O controle remoto está quebrado.",
+        "D": "A maçaneta não se move."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O controle remoto está quebrado..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Italian expression $\\text{Succede anche quando giro la chiave.} = \\text{____}$.",
+      "options": {
+        "A": "A luz está apagada desde esta manhã.",
+        "B": "Isso acontece também quando giro a chave.",
+        "C": "Há um vazamento embaixo da pia.",
+        "D": "Pode substituí-lo, por favor?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Isso acontece também quando giro a chave..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Vorrei segnalare un problema.**, which grammar point is being practiced?",
+      "options": {
+        "A": "c'è/ci sono, negação, duração com da, pronomes diretos",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Gostaria de comunicar um problema..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **La maniglia non si muove.**, which grammar point is being practiced?",
+      "options": {
+        "A": "c'è/ci sono, negação, duração com da, pronomes diretos",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A maçaneta não se move..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Italian phrase **C'è una perdita sotto il lavandino.**?",
+      "options": {
+        "A": "Há duas tomadas com defeito.",
+        "B": "O controle remoto está quebrado.",
+        "C": "Pode substituí-lo, por favor?",
+        "D": "Há um vazamento embaixo da pia."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Há um vazamento embaixo da pia..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Italian phrase **Ci sono due prese guaste.**?",
+      "options": {
+        "A": "O controle remoto está quebrado.",
+        "B": "A maçaneta não se move.",
+        "C": "Há duas tomadas com defeito.",
+        "D": "Isso acontece também quando giro a chave."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Há duas tomadas com defeito..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Italian phrase **La porta della camera non si chiude.**?",
+      "options": {
+        "A": "A maçaneta não se move.",
+        "B": "Há duas tomadas com defeito.",
+        "C": "Poderia verificar a fechadura?",
+        "D": "A porta do quarto não fecha."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A porta do quarto não fecha..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Italian phrase **Potrebbe controllare la serratura?**?",
+      "options": {
+        "A": "A porta do quarto não fecha.",
+        "B": "Isso acontece também quando giro a chave.",
+        "C": "Pode substituí-lo, por favor?",
+        "D": "Poderia verificar a fechadura?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Poderia verificar a fechadura?.” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Italian phrase.\n\n```text\nLa luce è spenta da stamattina. = ____\n```",
+      "options": {
+        "A": "Há um vazamento embaixo da pia.",
+        "B": "A maçaneta não se move.",
+        "C": "A luz está apagada desde esta manhã.",
+        "D": "Há duas tomadas com defeito."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A luz está apagada desde esta manhã..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Italian phrase.\n\n```text\nPuò sostituirlo, per favore? = ____\n```",
+      "options": {
+        "A": "Isso acontece também quando giro a chave.",
+        "B": "A porta do quarto não fecha.",
+        "C": "A maçaneta não se move.",
+        "D": "Pode substituí-lo, por favor?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Pode substituí-lo, por favor?.” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Italian expression $\\text{Il telecomando è rotto.} = \\text{____}$.",
+      "options": {
+        "A": "Há um vazamento embaixo da pia.",
+        "B": "Há duas tomadas com defeito.",
+        "C": "O controle remoto está quebrado.",
+        "D": "A luz está apagada desde esta manhã."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O controle remoto está quebrado..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Italian expression $\\text{Succede anche quando giro la chiave.} = \\text{____}$.",
+      "options": {
+        "A": "Há um vazamento embaixo da pia.",
+        "B": "A porta do quarto não fecha.",
+        "C": "A maçaneta não se move.",
+        "D": "Isso acontece também quando giro a chave."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Isso acontece também quando giro a chave..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Vorrei segnalare un problema.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "plural agreement with a future tense",
+        "D": "c'è/ci sono, negação, duração com da, pronomes diretos"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Gostaria de comunicar um problema..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **La maniglia non si muove.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "c'è/ci sono, negação, duração com da, pronomes diretos",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A maçaneta não se move..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Italian phrase **C'è una perdita sotto il lavandino.**?",
+      "options": {
+        "A": "Há um vazamento embaixo da pia.",
+        "B": "Há duas tomadas com defeito.",
+        "C": "A luz está apagada desde esta manhã.",
+        "D": "Isso acontece também quando giro a chave."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Há um vazamento embaixo da pia..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Italian phrase **Ci sono due prese guaste.**?",
+      "options": {
+        "A": "Há duas tomadas com defeito.",
+        "B": "Poderia verificar a fechadura?",
+        "C": "A maçaneta não se move.",
+        "D": "Há um vazamento embaixo da pia."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Há duas tomadas com defeito..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Italian phrase **La porta della camera non si chiude.**?",
+      "options": {
+        "A": "A porta do quarto não fecha.",
+        "B": "Gostaria de comunicar um problema.",
+        "C": "O controle remoto está quebrado.",
+        "D": "A maçaneta não se move."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A porta do quarto não fecha..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Italian phrase **Potrebbe controllare la serratura?**?",
+      "options": {
+        "A": "A maçaneta não se move.",
+        "B": "Há um vazamento embaixo da pia.",
+        "C": "Pode substituí-lo, por favor?",
+        "D": "Poderia verificar a fechadura?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Poderia verificar a fechadura?.” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Italian phrase.\n\n```text\nLa luce è spenta da stamattina. = ____\n```",
+      "options": {
+        "A": "Gostaria de comunicar um problema.",
+        "B": "Poderia verificar a fechadura?",
+        "C": "Isso acontece também quando giro a chave.",
+        "D": "A luz está apagada desde esta manhã."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A luz está apagada desde esta manhã..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Italian phrase.\n\n```text\nPuò sostituirlo, per favore? = ____\n```",
+      "options": {
+        "A": "Pode substituí-lo, por favor?",
+        "B": "A luz está apagada desde esta manhã.",
+        "C": "Há um vazamento embaixo da pia.",
+        "D": "O controle remoto está quebrado."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Pode substituí-lo, por favor?.” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Italian expression $\\text{Il telecomando è rotto.} = \\text{____}$.",
+      "options": {
+        "A": "A porta do quarto não fecha.",
+        "B": "O controle remoto está quebrado.",
+        "C": "Poderia verificar a fechadura?",
+        "D": "Há duas tomadas com defeito."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “O controle remoto está quebrado..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Italian expression $\\text{Succede anche quando giro la chiave.} = \\text{____}$.",
+      "options": {
+        "A": "Há um vazamento embaixo da pia.",
+        "B": "Pode substituí-lo, por favor?",
+        "C": "O controle remoto está quebrado.",
+        "D": "Isso acontece também quando giro a chave."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Isso acontece também quando giro a chave..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Vorrei segnalare un problema.**, which grammar point is being practiced?",
+      "options": {
+        "A": "c'è/ci sono, negação, duração com da, pronomes diretos",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Gostaria de comunicar um problema..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **La maniglia non si muove.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "plural agreement with a future tense",
+        "C": "c'è/ci sono, negação, duração com da, pronomes diretos",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A maçaneta não se move..” Grammar focus: c'è/ci sono, negação, duração com da, pronomes diretos. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3081,
+    3082,
+    3083,
+    3084,
+    3085,
+    3086,
+    3087,
+    3088,
+    3089,
+    3090,
+    3091,
+    3092,
+    3093,
+    3094,
+    3095,
+    3096,
+    3097,
+    3098,
+    3099,
+    3100,
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112,
+    3113,
+    3114,
+    3115,
+    3116,
+    3117,
+    3118,
+    3119,
+    3120
+  ]
+}

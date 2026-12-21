@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 45,
+    "name": "French"
+  },
+  "duolingo_score": "25.1 · A1 avançado",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the French phrase **Je voudrais réserver une table.**?",
+      "options": {
+        "A": "Embora seja tarde, ela continua trabalhando.",
+        "B": "A estação fica perto do rio.",
+        "C": "Preciso disso para amanhã.",
+        "D": "Eu gostaria de reservar uma mesa."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu gostaria de reservar uma mesa..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the French phrase **Nous sommes arrivés hier soir.**?",
+      "options": {
+        "A": "Preciso disso para amanhã.",
+        "B": "Chegamos ontem à noite.",
+        "C": "Embora seja tarde, ela continua trabalhando.",
+        "D": "Eu gostaria de reservar uma mesa."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Chegamos ontem à noite..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the French phrase **Il faut prendre le bus jusqu'au centre.**?",
+      "options": {
+        "A": "O quarto é mais silencioso que a rua.",
+        "B": "A que horas o museu abre?",
+        "C": "Se quiser, posso acompanhar você.",
+        "D": "É preciso pegar o ônibus até o centro."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “É preciso pegar o ônibus até o centro..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the French phrase **La chambre est plus calme que la rue.**?",
+      "options": {
+        "A": "Se quiser, posso acompanhar você.",
+        "B": "Preciso disso para amanhã.",
+        "C": "O quarto é mais silencioso que a rua.",
+        "D": "A estação fica perto do rio."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O quarto é mais silencioso que a rua..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this French phrase.\n\n```text\nQuand est-ce que le musée ouvre ? = ____\n```",
+      "options": {
+        "A": "Escolhemos a padaria pequena.",
+        "B": "A que horas o museu abre?",
+        "C": "Preciso disso para amanhã.",
+        "D": "O quarto é mais silencioso que a rua."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A que horas o museu abre?.” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this French phrase.\n\n```text\nJ'en ai besoin pour demain. = ____\n```",
+      "options": {
+        "A": "Eu gostaria de reservar uma mesa.",
+        "B": "Preciso disso para amanhã.",
+        "C": "É preciso pegar o ônibus até o centro.",
+        "D": "Se quiser, posso acompanhar você."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Preciso disso para amanhã..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the French expression $\\text{Bien qu'il soit tard, elle continue à travailler.} = \\text{____}$.",
+      "options": {
+        "A": "A estação fica perto do rio.",
+        "B": "Embora seja tarde, ela continua trabalhando.",
+        "C": "Preciso disso para amanhã.",
+        "D": "Chegamos ontem à noite."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Embora seja tarde, ela continua trabalhando..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the French expression $\\text{Nous avons choisi la petite boulangerie.} = \\text{____}$.",
+      "options": {
+        "A": "Escolhemos a padaria pequena.",
+        "B": "Embora seja tarde, ela continua trabalhando.",
+        "C": "A estação fica perto do rio.",
+        "D": "Eu gostaria de reservar uma mesa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Escolhemos a padaria pequena..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Si vous voulez, je peux vous accompagner.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a passive clause with an indirect question",
+        "C": "passé composé, il faut, comparativo, subjuntivo após bien que",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Se quiser, posso acompanhar você..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **La gare se trouve près de la rivière.**, which grammar point is being practiced?",
+      "options": {
+        "A": "passé composé, il faut, comparativo, subjuntivo após bien que",
+        "B": "a comparative without a verb",
+        "C": "a passive clause with an indirect question",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A estação fica perto do rio..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the French phrase **Je voudrais réserver une table.**?",
+      "options": {
+        "A": "É preciso pegar o ônibus até o centro.",
+        "B": "Chegamos ontem à noite.",
+        "C": "Eu gostaria de reservar uma mesa.",
+        "D": "Embora seja tarde, ela continua trabalhando."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Eu gostaria de reservar uma mesa..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the French phrase **Nous sommes arrivés hier soir.**?",
+      "options": {
+        "A": "Chegamos ontem à noite.",
+        "B": "O quarto é mais silencioso que a rua.",
+        "C": "Escolhemos a padaria pequena.",
+        "D": "A que horas o museu abre?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Chegamos ontem à noite..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the French phrase **Il faut prendre le bus jusqu'au centre.**?",
+      "options": {
+        "A": "É preciso pegar o ônibus até o centro.",
+        "B": "O quarto é mais silencioso que a rua.",
+        "C": "A estação fica perto do rio.",
+        "D": "Eu gostaria de reservar uma mesa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “É preciso pegar o ônibus até o centro..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the French phrase **La chambre est plus calme que la rue.**?",
+      "options": {
+        "A": "Chegamos ontem à noite.",
+        "B": "Se quiser, posso acompanhar você.",
+        "C": "É preciso pegar o ônibus até o centro.",
+        "D": "O quarto é mais silencioso que a rua."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “O quarto é mais silencioso que a rua..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this French phrase.\n\n```text\nQuand est-ce que le musée ouvre ? = ____\n```",
+      "options": {
+        "A": "Escolhemos a padaria pequena.",
+        "B": "Embora seja tarde, ela continua trabalhando.",
+        "C": "Chegamos ontem à noite.",
+        "D": "A que horas o museu abre?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A que horas o museu abre?.” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this French phrase.\n\n```text\nJ'en ai besoin pour demain. = ____\n```",
+      "options": {
+        "A": "Eu gostaria de reservar uma mesa.",
+        "B": "Preciso disso para amanhã.",
+        "C": "O quarto é mais silencioso que a rua.",
+        "D": "É preciso pegar o ônibus até o centro."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Preciso disso para amanhã..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the French expression $\\text{Bien qu'il soit tard, elle continue à travailler.} = \\text{____}$.",
+      "options": {
+        "A": "Escolhemos a padaria pequena.",
+        "B": "A que horas o museu abre?",
+        "C": "É preciso pegar o ônibus até o centro.",
+        "D": "Embora seja tarde, ela continua trabalhando."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Embora seja tarde, ela continua trabalhando..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the French expression $\\text{Nous avons choisi la petite boulangerie.} = \\text{____}$.",
+      "options": {
+        "A": "Embora seja tarde, ela continua trabalhando.",
+        "B": "Escolhemos a padaria pequena.",
+        "C": "Preciso disso para amanhã.",
+        "D": "Eu gostaria de reservar uma mesa."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Escolhemos a padaria pequena..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Si vous voulez, je peux vous accompagner.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a comparative without a verb",
+        "C": "passé composé, il faut, comparativo, subjuntivo após bien que",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Se quiser, posso acompanhar você..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **La gare se trouve près de la rivière.**, which grammar point is being practiced?",
+      "options": {
+        "A": "passé composé, il faut, comparativo, subjuntivo após bien que",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A estação fica perto do rio..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the French phrase **Je voudrais réserver une table.**?",
+      "options": {
+        "A": "Eu gostaria de reservar uma mesa.",
+        "B": "É preciso pegar o ônibus até o centro.",
+        "C": "Embora seja tarde, ela continua trabalhando.",
+        "D": "O quarto é mais silencioso que a rua."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Eu gostaria de reservar uma mesa..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the French phrase **Nous sommes arrivés hier soir.**?",
+      "options": {
+        "A": "É preciso pegar o ônibus até o centro.",
+        "B": "A que horas o museu abre?",
+        "C": "Chegamos ontem à noite.",
+        "D": "Escolhemos a padaria pequena."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Chegamos ontem à noite..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the French phrase **Il faut prendre le bus jusqu'au centre.**?",
+      "options": {
+        "A": "O quarto é mais silencioso que a rua.",
+        "B": "É preciso pegar o ônibus até o centro.",
+        "C": "Se quiser, posso acompanhar você.",
+        "D": "Preciso disso para amanhã."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “É preciso pegar o ônibus até o centro..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the French phrase **La chambre est plus calme que la rue.**?",
+      "options": {
+        "A": "Escolhemos a padaria pequena.",
+        "B": "O quarto é mais silencioso que a rua.",
+        "C": "É preciso pegar o ônibus até o centro.",
+        "D": "Eu gostaria de reservar uma mesa."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “O quarto é mais silencioso que a rua..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this French phrase.\n\n```text\nQuand est-ce que le musée ouvre ? = ____\n```",
+      "options": {
+        "A": "Embora seja tarde, ela continua trabalhando.",
+        "B": "Preciso disso para amanhã.",
+        "C": "A que horas o museu abre?",
+        "D": "Chegamos ontem à noite."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A que horas o museu abre?.” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this French phrase.\n\n```text\nJ'en ai besoin pour demain. = ____\n```",
+      "options": {
+        "A": "Preciso disso para amanhã.",
+        "B": "Se quiser, posso acompanhar você.",
+        "C": "A que horas o museu abre?",
+        "D": "Chegamos ontem à noite."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Preciso disso para amanhã..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the French expression $\\text{Bien qu'il soit tard, elle continue à travailler.} = \\text{____}$.",
+      "options": {
+        "A": "Se quiser, posso acompanhar você.",
+        "B": "Preciso disso para amanhã.",
+        "C": "Embora seja tarde, ela continua trabalhando.",
+        "D": "É preciso pegar o ônibus até o centro."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Embora seja tarde, ela continua trabalhando..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the French expression $\\text{Nous avons choisi la petite boulangerie.} = \\text{____}$.",
+      "options": {
+        "A": "Eu gostaria de reservar uma mesa.",
+        "B": "Embora seja tarde, ela continua trabalhando.",
+        "C": "A estação fica perto do rio.",
+        "D": "Escolhemos a padaria pequena."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Escolhemos a padaria pequena..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Si vous voulez, je peux vous accompagner.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "passé composé, il faut, comparativo, subjuntivo após bien que",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Se quiser, posso acompanhar você..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **La gare se trouve près de la rivière.**, which grammar point is being practiced?",
+      "options": {
+        "A": "passé composé, il faut, comparativo, subjuntivo após bien que",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A estação fica perto do rio..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the French phrase **Je voudrais réserver une table.**?",
+      "options": {
+        "A": "Eu gostaria de reservar uma mesa.",
+        "B": "É preciso pegar o ônibus até o centro.",
+        "C": "Escolhemos a padaria pequena.",
+        "D": "A que horas o museu abre?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Eu gostaria de reservar uma mesa..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the French phrase **Nous sommes arrivés hier soir.**?",
+      "options": {
+        "A": "Chegamos ontem à noite.",
+        "B": "Embora seja tarde, ela continua trabalhando.",
+        "C": "Preciso disso para amanhã.",
+        "D": "É preciso pegar o ônibus até o centro."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Chegamos ontem à noite..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the French phrase **Il faut prendre le bus jusqu'au centre.**?",
+      "options": {
+        "A": "A estação fica perto do rio.",
+        "B": "Se quiser, posso acompanhar você.",
+        "C": "É preciso pegar o ônibus até o centro.",
+        "D": "Eu gostaria de reservar uma mesa."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “É preciso pegar o ônibus até o centro..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the French phrase **La chambre est plus calme que la rue.**?",
+      "options": {
+        "A": "O quarto é mais silencioso que a rua.",
+        "B": "A estação fica perto do rio.",
+        "C": "A que horas o museu abre?",
+        "D": "Eu gostaria de reservar uma mesa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “O quarto é mais silencioso que a rua..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this French phrase.\n\n```text\nQuand est-ce que le musée ouvre ? = ____\n```",
+      "options": {
+        "A": "É preciso pegar o ônibus até o centro.",
+        "B": "Se quiser, posso acompanhar você.",
+        "C": "A estação fica perto do rio.",
+        "D": "A que horas o museu abre?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A que horas o museu abre?.” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this French phrase.\n\n```text\nJ'en ai besoin pour demain. = ____\n```",
+      "options": {
+        "A": "Embora seja tarde, ela continua trabalhando.",
+        "B": "É preciso pegar o ônibus até o centro.",
+        "C": "Escolhemos a padaria pequena.",
+        "D": "Preciso disso para amanhã."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Preciso disso para amanhã..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the French expression $\\text{Bien qu'il soit tard, elle continue à travailler.} = \\text{____}$.",
+      "options": {
+        "A": "O quarto é mais silencioso que a rua.",
+        "B": "Escolhemos a padaria pequena.",
+        "C": "Eu gostaria de reservar uma mesa.",
+        "D": "Embora seja tarde, ela continua trabalhando."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Embora seja tarde, ela continua trabalhando..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the French expression $\\text{Nous avons choisi la petite boulangerie.} = \\text{____}$.",
+      "options": {
+        "A": "Escolhemos a padaria pequena.",
+        "B": "A estação fica perto do rio.",
+        "C": "Eu gostaria de reservar uma mesa.",
+        "D": "Embora seja tarde, ela continua trabalhando."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Escolhemos a padaria pequena..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Si vous voulez, je peux vous accompagner.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "passé composé, il faut, comparativo, subjuntivo após bien que",
+        "C": "a comparative without a verb",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Se quiser, posso acompanhar você..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **La gare se trouve près de la rivière.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "passé composé, il faut, comparativo, subjuntivo após bien que",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A estação fica perto do rio..” Grammar focus: passé composé, il faut, comparativo, subjuntivo após bien que. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3161,
+    3162,
+    3163,
+    3164,
+    3165,
+    3166,
+    3167,
+    3168,
+    3169,
+    3170,
+    3171,
+    3172,
+    3173,
+    3174,
+    3175,
+    3176,
+    3177,
+    3178,
+    3179,
+    3180,
+    3181,
+    3182,
+    3183,
+    3184,
+    3185,
+    3186,
+    3187,
+    3188,
+    3189,
+    3190,
+    3191,
+    3192,
+    3193,
+    3194,
+    3195,
+    3196,
+    3197,
+    3198,
+    3199,
+    3200
+  ]
+}
