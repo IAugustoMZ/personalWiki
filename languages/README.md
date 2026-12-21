@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Pequenas sessões, revisão constante e vocabulário em contexto.</strong><br>
-  Registros de estudo para espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno.
+  Registros de estudo para espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno. Russo e holandês também fazem parte dos estudos atuais; notas locais ainda não foram criadas para esses dois idiomas.
 </p>
 
 <p align="center">
@@ -14,15 +14,17 @@
 
 | Idioma | Porta de entrada | Foco atual |
 |---|---|---|
-| **Español** | [Abrir notas](spanish/00_lan_spn_10082026.md) | Duolingo, níveis 1–41 |
-| **English · Inglês** | [Abrir notas](english/00_lan_eng_10112026.md) | Duolingo, níveis 1–45 |
-| **中文 · Chinês** | [Abrir notas](chinese/00_lan_chn_10082026.md) | Duolingo, níveis 1–9 (com gramática) |
-| **Français · Francês** | [Abrir notas](french/00_lan_fra_10112026.md) | Duolingo, níveis 1–24 |
-| **Italiano** | [Abrir notas](italian/00_lan_ita_10112026.md) | Duolingo, níveis 1–22 |
-| **Deutsch · Alemão** | [Abrir notas](german/00_lan_deu_10112026.md) | Duolingo, níveis 1–23 |
-| **日本語 · Japonês** | [Abrir notas](japanese/00_lan_jpn_10082026.md) | Duolingo, níveis 1–10 (com rōmaji) |
-| **Latim** | [Abrir notas](latin/README.md) | Duolingo, unidades 1–5 |
-| **Ελληνικά · Grego moderno** | [Abrir notas](greek/README.md) | Duolingo, unidades 1–5 |
+| **Español** | [Abrir notas](spanish/00_lan_spn_10082026.md) | Duolingo 41.3; nível 41 em andamento |
+| **English · Inglês** | [Abrir notas](english/00_lan_eng_10112026.md) | Duolingo 45.5; nível 45 em andamento |
+| **中文 · Chinês** | [Abrir notas](chinese/00_lan_chn_10082026.md) | Duolingo 9.6; nível 9 em andamento (com gramática) |
+| **Français · Francês** | [Abrir notas](french/00_lan_fra_10112026.md) | Duolingo 25.1; nível 25 em andamento |
+| **Italiano** | [Abrir notas](italian/00_lan_ita_10112026.md) | Duolingo 22.1; nível 22 em andamento |
+| **Deutsch · Alemão** | [Abrir notas](german/00_lan_deu_10112026.md) | Duolingo 23.4; nível 23 em andamento |
+| **日本語 · Japonês** | [Abrir notas](japanese/00_lan_jpn_10082026.md) | Duolingo 10.4; nível 10 em andamento (com rōmaji) |
+| **Русский · Russo** | Sem notas locais | Duolingo 1.1; conteúdo iniciante |
+| **Nederlands · Holandês** | Sem notas locais | Duolingo 5.3; conteúdo iniciante |
+| **Latim** | [Abrir notas](latin/README.md) | Duolingo 6.1; unidade 6 em andamento |
+| **Ελληνικά · Grego moderno** | [Abrir notas](greek/README.md) | Duolingo 6.1; unidade 6 em andamento |
 
 ## Ciclo de revisão
 

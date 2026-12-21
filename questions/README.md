@@ -13,6 +13,11 @@
 
 ## Banco disponível
 
+As rodadas de idiomas usam quatro dificuldades (`easy`, `medium`, `hard` e `expert`) e, quando
+marcadas como rodada completa, incluem dez questões por dificuldade. O estado do Duolingo é um
+progresso granular no curso; os números decimais indicam a unidade em andamento e não são uma
+certificação CEFR. Veja os níveis atuais e a cobertura das notas em [Idiomas](../languages/README.md).
+
 | Arquivo | Tema | Relacionado |
 |---|---|---|
 | [`sql_analise_dados_round1.json`](sql_analise_dados_round1.json) | SQL para análise de dados, rodada 1 (80 perguntas, 20 por nível) | [SQL para análise](../courses/data_engineer_formation/sql_analise_dados/README.md) |

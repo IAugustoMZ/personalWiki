@@ -111,7 +111,7 @@ flowchart LR
 
     ---
 
-    Notas e exercícios de idiomas, de italiano e espanhol a latim e grego moderno.
+    Notas e exercícios de espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno. Os estudos atuais também incluem russo e holandês; essas duas línguas ainda não têm notas locais.
 
     [→ Abrir idiomas](languages/README.md)
 
@@ -120,7 +120,7 @@ flowchart LR
 ### Azure AI-300: sequência de estudo
 
 A trilha de [Machine Learning Operations Engineer Associate](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md)
-reúne cinco notas, do ciclo de vida de ML à avaliação responsável, à execução de scripts e ao tracking com MLflow:
+reúne sete notas, do ciclo de vida de ML à avaliação responsável, à execução de scripts, ao tracking com MLflow e ao ajuste de hiperparâmetros:
 
 | Data | Conteúdo |
 |---|---|
@@ -206,7 +206,7 @@ acrescenta 80 perguntas, 20 por dificuldade, à revisão da formação de engenh
 |---|---|
 | [`courses/`](courses/README.md) | formações, cursos e módulos de estudo |
 | [`certifications/`](certifications/README.md) | preparação para certificações técnicas |
-| [`languages/`](languages/README.md) | espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno |
+| [`languages/`](languages/README.md) | espanhol, inglês, francês, italiano, alemão, chinês, japonês, russo, holandês, latim e grego moderno |
 | [`books/`](books/README.md) | notas de leitura organizadas por livro |
 | [`questions/`](questions/README.md) | bancos de questões para revisão |
 | [`artifacts/`](artifacts/README.md) | diagramas, imagens e fontes visuais |
