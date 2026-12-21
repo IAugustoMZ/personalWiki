@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Pequenas sessões, revisão constante e vocabulário em contexto.</strong><br>
-  Registros de estudo para espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno. Russo e holandês também fazem parte dos estudos atuais; notas locais ainda não foram criadas para esses dois idiomas.
+  Registros de estudo para espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno. Russo e holandês também fazem parte dos estudos atuais; as notas das sessões ainda serão adicionadas.
 </p>
 
 <p align="center">

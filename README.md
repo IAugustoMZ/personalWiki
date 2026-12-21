@@ -111,7 +111,7 @@ flowchart LR
 
     ---
 
-    Notas e exercícios de espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno. Os estudos atuais também incluem russo e holandês; essas duas línguas ainda não têm notas locais.
+    Notas e exercícios de espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno. Os estudos atuais também incluem russo e holandês; os índices já estão disponíveis e as notas das sessões serão adicionadas.
 
     [→ Abrir idiomas](languages/README.md)
 
