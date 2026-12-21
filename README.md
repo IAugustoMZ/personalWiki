@@ -111,7 +111,7 @@ flowchart LR
 
     ---
 
-    Notas e exercícios de idiomas, de italiano e espanhol a latim e grego moderno.
+    Notas e exercícios de espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno. Os estudos atuais também incluem russo e holandês; os índices já estão disponíveis e as notas das sessões serão adicionadas.
 
     [→ Abrir idiomas](languages/README.md)
 
@@ -120,7 +120,7 @@ flowchart LR
 ### Azure AI-300: sequência de estudo
 
 A trilha de [Machine Learning Operations Engineer Associate](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md)
-reúne cinco notas, do ciclo de vida de ML à avaliação responsável, à execução de scripts e ao tracking com MLflow:
+reúne sete notas, do ciclo de vida de ML à avaliação responsável, à execução de scripts, ao tracking com MLflow e ao ajuste de hiperparâmetros:
 
 | Data | Conteúdo |
 |---|---|
@@ -129,6 +129,8 @@ reúne cinco notas, do ciclo de vida de ML à avaliação responsável, à execu
 | 02/12/2026 | [Jobs AutoML com Python SDK, métricas, limites, guardrails e tracking com MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/02_ai300_mlops_02122026.md) |
 | 03/12/2026 | [Responsible AI dashboard: explicações, análise de erros, contrafactuais e análise causal](certifications/microsoft_azure/ai300_mlops_engineer_associate/03_ai300_mlops_03122026.md) |
 | 04/12/2026 | [Scripts de treinamento, parâmetros com `argparse` e command jobs rastreados com MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/04_ai300_mlops_04122026.md) |
+| 07/12/2026 | [MLflow e ajuste de hiperparâmetros](certifications/microsoft_azure/ai300_mlops_engineer_associate/05_ai300_mlops_07122026.md) |
+| 08/12/2026 | [Early termination em sweep jobs](certifications/microsoft_azure/ai300_mlops_engineer_associate/06_ai300_mlops_08122026.md) |
 
 ## Site de documentação
 
@@ -206,7 +208,7 @@ acrescenta 80 perguntas, 20 por dificuldade, à revisão da formação de engenh
 |---|---|
 | [`courses/`](courses/README.md) | formações, cursos e módulos de estudo |
 | [`certifications/`](certifications/README.md) | preparação para certificações técnicas |
-| [`languages/`](languages/README.md) | espanhol, inglês, francês, italiano, alemão, chinês, japonês, latim e grego moderno |
+| [`languages/`](languages/README.md) | espanhol, inglês, francês, italiano, alemão, chinês, japonês, russo, holandês, latim e grego moderno |
 | [`books/`](books/README.md) | notas de leitura organizadas por livro |
 | [`questions/`](questions/README.md) | bancos de questões para revisão |
 | [`artifacts/`](artifacts/README.md) | diagramas, imagens e fontes visuais |

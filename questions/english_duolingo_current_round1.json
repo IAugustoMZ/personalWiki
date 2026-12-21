@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 43,
+    "name": "English"
+  },
+  "duolingo_score": "45.5 · A2",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the English phrase **When does the celebration start?**?",
+      "options": {
+        "A": "Quando a comemoração começa?",
+        "B": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "C": "Estou esperando desde o meio-dia.",
+        "D": "Eles já reservaram as passagens."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Quando a comemoração começa?.” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the English phrase **I have been waiting since noon.**?",
+      "options": {
+        "A": "Estou esperando desde o meio-dia.",
+        "B": "O livro que você recomendou foi excelente.",
+        "C": "Eles já reservaram as passagens.",
+        "D": "Se eu tivesse mais tempo, aprenderia outro idioma."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Estou esperando desde o meio-dia..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the English phrase **We invited everyone from the class.**?",
+      "options": {
+        "A": "Embora estivesse chovendo, saímos.",
+        "B": "Convidamos todos da turma.",
+        "C": "O livro que você recomendou foi excelente.",
+        "D": "Estou esperando desde o meio-dia."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Convidamos todos da turma..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the English phrase **She will bring a cake tomorrow.**?",
+      "options": {
+        "A": "Quando a comemoração começa?",
+        "B": "O livro que você recomendou foi excelente.",
+        "C": "Estou esperando desde o meio-dia.",
+        "D": "Ela vai trazer um bolo amanhã."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Ela vai trazer um bolo amanhã..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this English phrase.\n\n```text\nAlthough it was raining, we went out. = ____\n```",
+      "options": {
+        "A": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "B": "Eu costumava visitar meus avós todo verão.",
+        "C": "O livro que você recomendou foi excelente.",
+        "D": "Embora estivesse chovendo, saímos."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Embora estivesse chovendo, saímos..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this English phrase.\n\n```text\nCould you tell me where the station is? = ____\n```",
+      "options": {
+        "A": "O livro que você recomendou foi excelente.",
+        "B": "Eles já reservaram as passagens.",
+        "C": "Estou esperando desde o meio-dia.",
+        "D": "Você poderia me dizer onde fica a estação?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Você poderia me dizer onde fica a estação?.” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the English expression $\\text{I used to visit my grandparents every summer.} = \\text{____}$.",
+      "options": {
+        "A": "Eu costumava visitar meus avós todo verão.",
+        "B": "Estou esperando desde o meio-dia.",
+        "C": "Convidamos todos da turma.",
+        "D": "Quando a comemoração começa?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Eu costumava visitar meus avós todo verão..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the English expression $\\text{They have already booked the tickets.} = \\text{____}$.",
+      "options": {
+        "A": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "B": "Ela vai trazer um bolo amanhã.",
+        "C": "Eles já reservaram as passagens.",
+        "D": "Estou esperando desde o meio-dia."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Eles já reservaram as passagens..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **If I had more time, I would learn another language.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "plural agreement with a future tense",
+        "C": "present perfect, used to, conditionals, relative clauses",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Se eu tivesse mais tempo, aprenderia outro idioma..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **The book that you recommended was excellent.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "present perfect, used to, conditionals, relative clauses"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “O livro que você recomendou foi excelente..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the English phrase **When does the celebration start?**?",
+      "options": {
+        "A": "Ela vai trazer um bolo amanhã.",
+        "B": "Eu costumava visitar meus avós todo verão.",
+        "C": "Você poderia me dizer onde fica a estação?",
+        "D": "Quando a comemoração começa?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Quando a comemoração começa?.” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the English phrase **I have been waiting since noon.**?",
+      "options": {
+        "A": "Quando a comemoração começa?",
+        "B": "Estou esperando desde o meio-dia.",
+        "C": "Embora estivesse chovendo, saímos.",
+        "D": "O livro que você recomendou foi excelente."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Estou esperando desde o meio-dia..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the English phrase **We invited everyone from the class.**?",
+      "options": {
+        "A": "Você poderia me dizer onde fica a estação?",
+        "B": "Quando a comemoração começa?",
+        "C": "Convidamos todos da turma.",
+        "D": "O livro que você recomendou foi excelente."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Convidamos todos da turma..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the English phrase **She will bring a cake tomorrow.**?",
+      "options": {
+        "A": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "B": "Eles já reservaram as passagens.",
+        "C": "Ela vai trazer um bolo amanhã.",
+        "D": "Estou esperando desde o meio-dia."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Ela vai trazer um bolo amanhã..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this English phrase.\n\n```text\nAlthough it was raining, we went out. = ____\n```",
+      "options": {
+        "A": "Embora estivesse chovendo, saímos.",
+        "B": "O livro que você recomendou foi excelente.",
+        "C": "Eles já reservaram as passagens.",
+        "D": "Convidamos todos da turma."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Embora estivesse chovendo, saímos..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this English phrase.\n\n```text\nCould you tell me where the station is? = ____\n```",
+      "options": {
+        "A": "Estou esperando desde o meio-dia.",
+        "B": "Você poderia me dizer onde fica a estação?",
+        "C": "Eles já reservaram as passagens.",
+        "D": "O livro que você recomendou foi excelente."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Você poderia me dizer onde fica a estação?.” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the English expression $\\text{I used to visit my grandparents every summer.} = \\text{____}$.",
+      "options": {
+        "A": "Quando a comemoração começa?",
+        "B": "Estou esperando desde o meio-dia.",
+        "C": "Eles já reservaram as passagens.",
+        "D": "Eu costumava visitar meus avós todo verão."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu costumava visitar meus avós todo verão..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the English expression $\\text{They have already booked the tickets.} = \\text{____}$.",
+      "options": {
+        "A": "Eles já reservaram as passagens.",
+        "B": "Quando a comemoração começa?",
+        "C": "Ela vai trazer um bolo amanhã.",
+        "D": "Se eu tivesse mais tempo, aprenderia outro idioma."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Eles já reservaram as passagens..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **If I had more time, I would learn another language.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "present perfect, used to, conditionals, relative clauses"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Se eu tivesse mais tempo, aprenderia outro idioma..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **The book that you recommended was excellent.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "present perfect, used to, conditionals, relative clauses",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O livro que você recomendou foi excelente..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the English phrase **When does the celebration start?**?",
+      "options": {
+        "A": "Ela vai trazer um bolo amanhã.",
+        "B": "Estou esperando desde o meio-dia.",
+        "C": "Quando a comemoração começa?",
+        "D": "Você poderia me dizer onde fica a estação?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Quando a comemoração começa?.” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the English phrase **I have been waiting since noon.**?",
+      "options": {
+        "A": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "B": "Eles já reservaram as passagens.",
+        "C": "Estou esperando desde o meio-dia.",
+        "D": "Ela vai trazer um bolo amanhã."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Estou esperando desde o meio-dia..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the English phrase **We invited everyone from the class.**?",
+      "options": {
+        "A": "Embora estivesse chovendo, saímos.",
+        "B": "Você poderia me dizer onde fica a estação?",
+        "C": "Ela vai trazer um bolo amanhã.",
+        "D": "Convidamos todos da turma."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Convidamos todos da turma..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the English phrase **She will bring a cake tomorrow.**?",
+      "options": {
+        "A": "Ela vai trazer um bolo amanhã.",
+        "B": "Você poderia me dizer onde fica a estação?",
+        "C": "Eles já reservaram as passagens.",
+        "D": "Se eu tivesse mais tempo, aprenderia outro idioma."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Ela vai trazer um bolo amanhã..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this English phrase.\n\n```text\nAlthough it was raining, we went out. = ____\n```",
+      "options": {
+        "A": "Estou esperando desde o meio-dia.",
+        "B": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "C": "Embora estivesse chovendo, saímos.",
+        "D": "Você poderia me dizer onde fica a estação?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Embora estivesse chovendo, saímos..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this English phrase.\n\n```text\nCould you tell me where the station is? = ____\n```",
+      "options": {
+        "A": "Estou esperando desde o meio-dia.",
+        "B": "Você poderia me dizer onde fica a estação?",
+        "C": "Eles já reservaram as passagens.",
+        "D": "Convidamos todos da turma."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Você poderia me dizer onde fica a estação?.” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the English expression $\\text{I used to visit my grandparents every summer.} = \\text{____}$.",
+      "options": {
+        "A": "Eu costumava visitar meus avós todo verão.",
+        "B": "Embora estivesse chovendo, saímos.",
+        "C": "O livro que você recomendou foi excelente.",
+        "D": "Eles já reservaram as passagens."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Eu costumava visitar meus avós todo verão..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the English expression $\\text{They have already booked the tickets.} = \\text{____}$.",
+      "options": {
+        "A": "O livro que você recomendou foi excelente.",
+        "B": "Você poderia me dizer onde fica a estação?",
+        "C": "Eles já reservaram as passagens.",
+        "D": "Se eu tivesse mais tempo, aprenderia outro idioma."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Eles já reservaram as passagens..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **If I had more time, I would learn another language.**, which grammar point is being practiced?",
+      "options": {
+        "A": "present perfect, used to, conditionals, relative clauses",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Se eu tivesse mais tempo, aprenderia outro idioma..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **The book that you recommended was excellent.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "present perfect, used to, conditionals, relative clauses",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O livro que você recomendou foi excelente..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the English phrase **When does the celebration start?**?",
+      "options": {
+        "A": "Embora estivesse chovendo, saímos.",
+        "B": "Quando a comemoração começa?",
+        "C": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "D": "Estou esperando desde o meio-dia."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Quando a comemoração começa?.” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the English phrase **I have been waiting since noon.**?",
+      "options": {
+        "A": "Embora estivesse chovendo, saímos.",
+        "B": "Estou esperando desde o meio-dia.",
+        "C": "Eu costumava visitar meus avós todo verão.",
+        "D": "Quando a comemoração começa?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Estou esperando desde o meio-dia..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the English phrase **We invited everyone from the class.**?",
+      "options": {
+        "A": "Você poderia me dizer onde fica a estação?",
+        "B": "Eles já reservaram as passagens.",
+        "C": "Convidamos todos da turma.",
+        "D": "Embora estivesse chovendo, saímos."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Convidamos todos da turma..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the English phrase **She will bring a cake tomorrow.**?",
+      "options": {
+        "A": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "B": "Embora estivesse chovendo, saímos.",
+        "C": "Eu costumava visitar meus avós todo verão.",
+        "D": "Ela vai trazer um bolo amanhã."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Ela vai trazer um bolo amanhã..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this English phrase.\n\n```text\nAlthough it was raining, we went out. = ____\n```",
+      "options": {
+        "A": "Ela vai trazer um bolo amanhã.",
+        "B": "Estou esperando desde o meio-dia.",
+        "C": "O livro que você recomendou foi excelente.",
+        "D": "Embora estivesse chovendo, saímos."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Embora estivesse chovendo, saímos..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this English phrase.\n\n```text\nCould you tell me where the station is? = ____\n```",
+      "options": {
+        "A": "Você poderia me dizer onde fica a estação?",
+        "B": "Quando a comemoração começa?",
+        "C": "Se eu tivesse mais tempo, aprenderia outro idioma.",
+        "D": "Embora estivesse chovendo, saímos."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Você poderia me dizer onde fica a estação?.” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the English expression $\\text{I used to visit my grandparents every summer.} = \\text{____}$.",
+      "options": {
+        "A": "O livro que você recomendou foi excelente.",
+        "B": "Eu costumava visitar meus avós todo verão.",
+        "C": "Estou esperando desde o meio-dia.",
+        "D": "Se eu tivesse mais tempo, aprenderia outro idioma."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Eu costumava visitar meus avós todo verão..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the English expression $\\text{They have already booked the tickets.} = \\text{____}$.",
+      "options": {
+        "A": "O livro que você recomendou foi excelente.",
+        "B": "Convidamos todos da turma.",
+        "C": "Embora estivesse chovendo, saímos.",
+        "D": "Eles já reservaram as passagens."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eles já reservaram as passagens..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **If I had more time, I would learn another language.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "present perfect, used to, conditionals, relative clauses",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Se eu tivesse mais tempo, aprenderia outro idioma..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **The book that you recommended was excellent.**, which grammar point is being practiced?",
+      "options": {
+        "A": "present perfect, used to, conditionals, relative clauses",
+        "B": "a comparative without a verb",
+        "C": "plural agreement with a future tense",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “O livro que você recomendou foi excelente..” Grammar focus: present perfect, used to, conditionals, relative clauses. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3041,
+    3042,
+    3043,
+    3044,
+    3045,
+    3046,
+    3047,
+    3048,
+    3049,
+    3050,
+    3051,
+    3052,
+    3053,
+    3054,
+    3055,
+    3056,
+    3057,
+    3058,
+    3059,
+    3060,
+    3061,
+    3062,
+    3063,
+    3064,
+    3065,
+    3066,
+    3067,
+    3068,
+    3069,
+    3070,
+    3071,
+    3072,
+    3073,
+    3074,
+    3075,
+    3076,
+    3077,
+    3078,
+    3079,
+    3080
+  ]
+}

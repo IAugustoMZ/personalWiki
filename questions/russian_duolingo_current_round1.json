@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 55,
+    "name": "Russian"
+  },
+  "duolingo_score": "1.1 · A1 muito inicial",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Russian phrase **Здравствуйте!**?",
+      "options": {
+        "A": "Você fala inglês?",
+        "B": "Olá! (formal)",
+        "C": "Estou estudando russo.",
+        "D": "Nós moramos na cidade."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Olá! (formal).” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Russian phrase **Меня зовут Анна.**?",
+      "options": {
+        "A": "Onde fica o metrô?",
+        "B": "Olá! (formal)",
+        "C": "Nós moramos na cidade.",
+        "D": "Meu nome é Anna."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Meu nome é Anna..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Russian phrase **Как дела?**?",
+      "options": {
+        "A": "Como vai?",
+        "B": "Eu tenho água.",
+        "C": "Olá! (formal)",
+        "D": "Muito obrigado(a)."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Como vai?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Russian phrase **Я изучаю русский язык.**?",
+      "options": {
+        "A": "Nós moramos na cidade.",
+        "B": "Eu tenho água.",
+        "C": "Estou estudando russo.",
+        "D": "Este é o meu livro."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Estou estudando russo..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Russian phrase.\n\n```text\nЭто моя книга. = ____\n```",
+      "options": {
+        "A": "Este é o meu livro.",
+        "B": "Olá! (formal)",
+        "C": "Como vai?",
+        "D": "Nós moramos na cidade."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Este é o meu livro..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Russian phrase.\n\n```text\nГде метро? = ____\n```",
+      "options": {
+        "A": "Estou estudando russo.",
+        "B": "Olá! (formal)",
+        "C": "Onde fica o metrô?",
+        "D": "Nós moramos na cidade."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Onde fica o metrô?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Russian expression $\\text{У меня есть вода.} = \\text{____}$.",
+      "options": {
+        "A": "Eu tenho água.",
+        "B": "Olá! (formal)",
+        "C": "Como vai?",
+        "D": "Você fala inglês?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Eu tenho água..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Russian expression $\\text{Спасибо большое.} = \\text{____}$.",
+      "options": {
+        "A": "Estou estudando russo.",
+        "B": "Olá! (formal)",
+        "C": "Muito obrigado(a).",
+        "D": "Este é o meu livro."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Muito obrigado(a)..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Мы живём в городе.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "gênero gramatical, согласование, есть para posse, formas formal/informal",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Nós moramos na cidade..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Вы говорите по-английски?**, which grammar point is being practiced?",
+      "options": {
+        "A": "gênero gramatical, согласование, есть para posse, formas formal/informal",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Você fala inglês?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Russian phrase **Здравствуйте!**?",
+      "options": {
+        "A": "Meu nome é Anna.",
+        "B": "Olá! (formal)",
+        "C": "Como vai?",
+        "D": "Você fala inglês?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Olá! (formal).” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Russian phrase **Меня зовут Анна.**?",
+      "options": {
+        "A": "Olá! (formal)",
+        "B": "Meu nome é Anna.",
+        "C": "Você fala inglês?",
+        "D": "Onde fica o metrô?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Meu nome é Anna..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Russian phrase **Как дела?**?",
+      "options": {
+        "A": "Onde fica o metrô?",
+        "B": "Como vai?",
+        "C": "Eu tenho água.",
+        "D": "Estou estudando russo."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Como vai?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Russian phrase **Я изучаю русский язык.**?",
+      "options": {
+        "A": "Olá! (formal)",
+        "B": "Este é o meu livro.",
+        "C": "Estou estudando russo.",
+        "D": "Eu tenho água."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Estou estudando russo..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Russian phrase.\n\n```text\nЭто моя книга. = ____\n```",
+      "options": {
+        "A": "Eu tenho água.",
+        "B": "Onde fica o metrô?",
+        "C": "Este é o meu livro.",
+        "D": "Como vai?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Este é o meu livro..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Russian phrase.\n\n```text\nГде метро? = ____\n```",
+      "options": {
+        "A": "Como vai?",
+        "B": "Nós moramos na cidade.",
+        "C": "Meu nome é Anna.",
+        "D": "Onde fica o metrô?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Onde fica o metrô?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Russian expression $\\text{У меня есть вода.} = \\text{____}$.",
+      "options": {
+        "A": "Como vai?",
+        "B": "Eu tenho água.",
+        "C": "Muito obrigado(a).",
+        "D": "Onde fica o metrô?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Eu tenho água..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Russian expression $\\text{Спасибо большое.} = \\text{____}$.",
+      "options": {
+        "A": "Estou estudando russo.",
+        "B": "Você fala inglês?",
+        "C": "Este é o meu livro.",
+        "D": "Muito obrigado(a)."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Muito obrigado(a)..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Мы живём в городе.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "gênero gramatical, согласование, есть para posse, formas formal/informal",
+        "C": "a passive clause with an indirect question",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Nós moramos na cidade..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Вы говорите по-английски?**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a comparative without a verb",
+        "C": "a passive clause with an indirect question",
+        "D": "gênero gramatical, согласование, есть para posse, formas formal/informal"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Você fala inglês?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Russian phrase **Здравствуйте!**?",
+      "options": {
+        "A": "Este é o meu livro.",
+        "B": "Olá! (formal)",
+        "C": "Muito obrigado(a).",
+        "D": "Onde fica o metrô?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Olá! (formal).” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Russian phrase **Меня зовут Анна.**?",
+      "options": {
+        "A": "Como vai?",
+        "B": "Eu tenho água.",
+        "C": "Olá! (formal)",
+        "D": "Meu nome é Anna."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Meu nome é Anna..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Russian phrase **Как дела?**?",
+      "options": {
+        "A": "Eu tenho água.",
+        "B": "Você fala inglês?",
+        "C": "Meu nome é Anna.",
+        "D": "Como vai?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Como vai?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Russian phrase **Я изучаю русский язык.**?",
+      "options": {
+        "A": "Olá! (formal)",
+        "B": "Estou estudando russo.",
+        "C": "Este é o meu livro.",
+        "D": "Meu nome é Anna."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Estou estudando russo..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Russian phrase.\n\n```text\nЭто моя книга. = ____\n```",
+      "options": {
+        "A": "Este é o meu livro.",
+        "B": "Estou estudando russo.",
+        "C": "Muito obrigado(a).",
+        "D": "Como vai?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Este é o meu livro..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Russian phrase.\n\n```text\nГде метро? = ____\n```",
+      "options": {
+        "A": "Você fala inglês?",
+        "B": "Estou estudando russo.",
+        "C": "Onde fica o metrô?",
+        "D": "Este é o meu livro."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Onde fica o metrô?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Russian expression $\\text{У меня есть вода.} = \\text{____}$.",
+      "options": {
+        "A": "Estou estudando russo.",
+        "B": "Este é o meu livro.",
+        "C": "Nós moramos na cidade.",
+        "D": "Eu tenho água."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu tenho água..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Russian expression $\\text{Спасибо большое.} = \\text{____}$.",
+      "options": {
+        "A": "Como vai?",
+        "B": "Nós moramos na cidade.",
+        "C": "Meu nome é Anna.",
+        "D": "Muito obrigado(a)."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Muito obrigado(a)..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Мы живём в городе.**, which grammar point is being practiced?",
+      "options": {
+        "A": "gênero gramatical, согласование, есть para posse, formas formal/informal",
+        "B": "plural agreement with a future tense",
+        "C": "a comparative without a verb",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Nós moramos na cidade..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Вы говорите по-английски?**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "gênero gramatical, согласование, есть para posse, formas formal/informal",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Você fala inglês?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Russian phrase **Здравствуйте!**?",
+      "options": {
+        "A": "Muito obrigado(a).",
+        "B": "Olá! (formal)",
+        "C": "Você fala inglês?",
+        "D": "Eu tenho água."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Olá! (formal).” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Russian phrase **Меня зовут Анна.**?",
+      "options": {
+        "A": "Estou estudando russo.",
+        "B": "Eu tenho água.",
+        "C": "Este é o meu livro.",
+        "D": "Meu nome é Anna."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Meu nome é Anna..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Russian phrase **Как дела?**?",
+      "options": {
+        "A": "Onde fica o metrô?",
+        "B": "Eu tenho água.",
+        "C": "Meu nome é Anna.",
+        "D": "Como vai?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Como vai?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Russian phrase **Я изучаю русский язык.**?",
+      "options": {
+        "A": "Como vai?",
+        "B": "Estou estudando russo.",
+        "C": "Onde fica o metrô?",
+        "D": "Este é o meu livro."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Estou estudando russo..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Russian phrase.\n\n```text\nЭто моя книга. = ____\n```",
+      "options": {
+        "A": "Onde fica o metrô?",
+        "B": "Muito obrigado(a).",
+        "C": "Você fala inglês?",
+        "D": "Este é o meu livro."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Este é o meu livro..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Russian phrase.\n\n```text\nГде метро? = ____\n```",
+      "options": {
+        "A": "Onde fica o metrô?",
+        "B": "Meu nome é Anna.",
+        "C": "Este é o meu livro.",
+        "D": "Você fala inglês?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Onde fica o metrô?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Russian expression $\\text{У меня есть вода.} = \\text{____}$.",
+      "options": {
+        "A": "Onde fica o metrô?",
+        "B": "Eu tenho água.",
+        "C": "Muito obrigado(a).",
+        "D": "Meu nome é Anna."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Eu tenho água..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Russian expression $\\text{Спасибо большое.} = \\text{____}$.",
+      "options": {
+        "A": "Muito obrigado(a).",
+        "B": "Estou estudando russo.",
+        "C": "Meu nome é Anna.",
+        "D": "Nós moramos na cidade."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Muito obrigado(a)..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Мы живём в городе.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "plural agreement with a future tense",
+        "C": "a passive clause with an indirect question",
+        "D": "gênero gramatical, согласование, есть para posse, formas formal/informal"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Nós moramos na cidade..” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Вы говорите по-английски?**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a comparative without a verb",
+        "C": "a passive clause with an indirect question",
+        "D": "gênero gramatical, согласование, есть para posse, formas formal/informal"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Você fala inglês?.” Grammar focus: gênero gramatical, согласование, есть para posse, formas formal/informal. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3201,
+    3202,
+    3203,
+    3204,
+    3205,
+    3206,
+    3207,
+    3208,
+    3209,
+    3210,
+    3211,
+    3212,
+    3213,
+    3214,
+    3215,
+    3216,
+    3217,
+    3218,
+    3219,
+    3220,
+    3221,
+    3222,
+    3223,
+    3224,
+    3225,
+    3226,
+    3227,
+    3228,
+    3229,
+    3230,
+    3231,
+    3232,
+    3233,
+    3234,
+    3235,
+    3236,
+    3237,
+    3238,
+    3239,
+    3240
+  ]
+}

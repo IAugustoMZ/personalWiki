@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 56,
+    "name": "Dutch"
+  },
+  "duolingo_score": "5.3 · A1 muito inicial",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Hallo, hoe heet je?**?",
+      "options": {
+        "A": "A loja fica ao lado do banco.",
+        "B": "Eu tenho uma bicicleta nova.",
+        "C": "Onde fica a estação?",
+        "D": "Olá, como você se chama?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Olá, como você se chama?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Ik kom uit Brazilië.**?",
+      "options": {
+        "A": "Olá, como você se chama?",
+        "B": "A loja fica ao lado do banco.",
+        "C": "Eu tenho uma bicicleta nova.",
+        "D": "Eu venho do Brasil."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu venho do Brasil..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Waar is het station?**?",
+      "options": {
+        "A": "Posso tomar um copo de água?",
+        "B": "Onde fica a estação?",
+        "C": "Nós aprendemos holandês.",
+        "D": "Eu venho do Brasil."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Ik heb een nieuwe fiets.**?",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "A loja fica ao lado do banco.",
+        "C": "Nós aprendemos holandês.",
+        "D": "Eu tenho uma bicicleta nova."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu tenho uma bicicleta nova..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Dutch phrase.\n\n```text\nWij leren Nederlands. = ____\n```",
+      "options": {
+        "A": "Olá, como você se chama?",
+        "B": "Posso tomar um copo de água?",
+        "C": "Eu venho do Brasil.",
+        "D": "Nós aprendemos holandês."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Nós aprendemos holandês..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Dutch phrase.\n\n```text\nDe koffie is erg warm. = ____\n```",
+      "options": {
+        "A": "Ela mora em uma casa pequena.",
+        "B": "A loja fica ao lado do banco.",
+        "C": "O café está muito quente.",
+        "D": "Posso tomar um copo de água?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O café está muito quente..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Dutch expression $\\text{Zij woont in een klein huis.} = \\text{____}$.",
+      "options": {
+        "A": "Ela mora em uma casa pequena.",
+        "B": "Onde fica a estação?",
+        "C": "Eu venho do Brasil.",
+        "D": "Nós aprendemos holandês."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Ela mora em uma casa pequena..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Dutch expression $\\text{Mag ik een glas water?} = \\text{____}$.",
+      "options": {
+        "A": "Ela mora em uma casa pequena.",
+        "B": "Olá, como você se chama?",
+        "C": "Posso tomar um copo de água?",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Posso tomar um copo de água?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Vandaag ga ik naar school.**, which grammar point is being practiced?",
+      "options": {
+        "A": "verbo na segunda posição, artigos de/het, pergunta com waar, inversão",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Hoje vou para a escola..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **De winkel is naast de bank.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "plural agreement with a future tense",
+        "C": "a passive clause with an indirect question",
+        "D": "verbo na segunda posição, artigos de/het, pergunta com waar, inversão"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A loja fica ao lado do banco..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Hallo, hoe heet je?**?",
+      "options": {
+        "A": "A loja fica ao lado do banco.",
+        "B": "Posso tomar um copo de água?",
+        "C": "Olá, como você se chama?",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Olá, como você se chama?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Ik kom uit Brazilië.**?",
+      "options": {
+        "A": "Eu venho do Brasil.",
+        "B": "Ela mora em uma casa pequena.",
+        "C": "A loja fica ao lado do banco.",
+        "D": "Posso tomar um copo de água?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Eu venho do Brasil..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Waar is het station?**?",
+      "options": {
+        "A": "A loja fica ao lado do banco.",
+        "B": "Ela mora em uma casa pequena.",
+        "C": "Hoje vou para a escola.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Ik heb een nieuwe fiets.**?",
+      "options": {
+        "A": "Eu tenho uma bicicleta nova.",
+        "B": "O café está muito quente.",
+        "C": "Onde fica a estação?",
+        "D": "Olá, como você se chama?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Eu tenho uma bicicleta nova..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Dutch phrase.\n\n```text\nWij leren Nederlands. = ____\n```",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "A loja fica ao lado do banco.",
+        "C": "Olá, como você se chama?",
+        "D": "Nós aprendemos holandês."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Nós aprendemos holandês..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Dutch phrase.\n\n```text\nDe koffie is erg warm. = ____\n```",
+      "options": {
+        "A": "Ela mora em uma casa pequena.",
+        "B": "O café está muito quente.",
+        "C": "Olá, como você se chama?",
+        "D": "Hoje vou para a escola."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “O café está muito quente..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Dutch expression $\\text{Zij woont in een klein huis.} = \\text{____}$.",
+      "options": {
+        "A": "Olá, como você se chama?",
+        "B": "Hoje vou para a escola.",
+        "C": "A loja fica ao lado do banco.",
+        "D": "Ela mora em uma casa pequena."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Ela mora em uma casa pequena..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Dutch expression $\\text{Mag ik een glas water?} = \\text{____}$.",
+      "options": {
+        "A": "Posso tomar um copo de água?",
+        "B": "Onde fica a estação?",
+        "C": "Nós aprendemos holandês.",
+        "D": "Ela mora em uma casa pequena."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Posso tomar um copo de água?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Vandaag ga ik naar school.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a passive clause with an indirect question",
+        "C": "verbo na segunda posição, artigos de/het, pergunta com waar, inversão",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Hoje vou para a escola..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **De winkel is naast de bank.**, which grammar point is being practiced?",
+      "options": {
+        "A": "verbo na segunda posição, artigos de/het, pergunta com waar, inversão",
+        "B": "a comparative without a verb",
+        "C": "a passive clause with an indirect question",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A loja fica ao lado do banco..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Hallo, hoe heet je?**?",
+      "options": {
+        "A": "Eu venho do Brasil.",
+        "B": "Olá, como você se chama?",
+        "C": "Posso tomar um copo de água?",
+        "D": "A loja fica ao lado do banco."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Olá, como você se chama?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Ik kom uit Brazilië.**?",
+      "options": {
+        "A": "Eu tenho uma bicicleta nova.",
+        "B": "Eu venho do Brasil.",
+        "C": "Onde fica a estação?",
+        "D": "Olá, como você se chama?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Eu venho do Brasil..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Waar is het station?**?",
+      "options": {
+        "A": "Olá, como você se chama?",
+        "B": "A loja fica ao lado do banco.",
+        "C": "Onde fica a estação?",
+        "D": "Nós aprendemos holandês."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Ik heb een nieuwe fiets.**?",
+      "options": {
+        "A": "Hoje vou para a escola.",
+        "B": "Eu tenho uma bicicleta nova.",
+        "C": "Ela mora em uma casa pequena.",
+        "D": "A loja fica ao lado do banco."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Eu tenho uma bicicleta nova..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Dutch phrase.\n\n```text\nWij leren Nederlands. = ____\n```",
+      "options": {
+        "A": "Hoje vou para a escola.",
+        "B": "Olá, como você se chama?",
+        "C": "Nós aprendemos holandês.",
+        "D": "O café está muito quente."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Nós aprendemos holandês..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Dutch phrase.\n\n```text\nDe koffie is erg warm. = ____\n```",
+      "options": {
+        "A": "O café está muito quente.",
+        "B": "Ela mora em uma casa pequena.",
+        "C": "Posso tomar um copo de água?",
+        "D": "Eu tenho uma bicicleta nova."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “O café está muito quente..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Dutch expression $\\text{Zij woont in een klein huis.} = \\text{____}$.",
+      "options": {
+        "A": "Ela mora em uma casa pequena.",
+        "B": "Olá, como você se chama?",
+        "C": "Posso tomar um copo de água?",
+        "D": "Nós aprendemos holandês."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Ela mora em uma casa pequena..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Dutch expression $\\text{Mag ik een glas water?} = \\text{____}$.",
+      "options": {
+        "A": "Eu tenho uma bicicleta nova.",
+        "B": "Eu venho do Brasil.",
+        "C": "Olá, como você se chama?",
+        "D": "Posso tomar um copo de água?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Posso tomar um copo de água?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Vandaag ga ik naar school.**, which grammar point is being practiced?",
+      "options": {
+        "A": "verbo na segunda posição, artigos de/het, pergunta com waar, inversão",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Hoje vou para a escola..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **De winkel is naast de bank.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "a comparative without a verb",
+        "C": "plural agreement with a future tense",
+        "D": "verbo na segunda posição, artigos de/het, pergunta com waar, inversão"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A loja fica ao lado do banco..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Hallo, hoe heet je?**?",
+      "options": {
+        "A": "Eu tenho uma bicicleta nova.",
+        "B": "Onde fica a estação?",
+        "C": "Posso tomar um copo de água?",
+        "D": "Olá, como você se chama?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Olá, como você se chama?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Ik kom uit Brazilië.**?",
+      "options": {
+        "A": "A loja fica ao lado do banco.",
+        "B": "Posso tomar um copo de água?",
+        "C": "Ela mora em uma casa pequena.",
+        "D": "Eu venho do Brasil."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu venho do Brasil..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Waar is het station?**?",
+      "options": {
+        "A": "Eu venho do Brasil.",
+        "B": "Onde fica a estação?",
+        "C": "Posso tomar um copo de água?",
+        "D": "Eu tenho uma bicicleta nova."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Dutch phrase **Ik heb een nieuwe fiets.**?",
+      "options": {
+        "A": "Eu venho do Brasil.",
+        "B": "Eu tenho uma bicicleta nova.",
+        "C": "Posso tomar um copo de água?",
+        "D": "Olá, como você se chama?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Eu tenho uma bicicleta nova..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Dutch phrase.\n\n```text\nWij leren Nederlands. = ____\n```",
+      "options": {
+        "A": "Eu venho do Brasil.",
+        "B": "A loja fica ao lado do banco.",
+        "C": "Nós aprendemos holandês.",
+        "D": "Olá, como você se chama?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Nós aprendemos holandês..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Dutch phrase.\n\n```text\nDe koffie is erg warm. = ____\n```",
+      "options": {
+        "A": "Nós aprendemos holandês.",
+        "B": "O café está muito quente.",
+        "C": "Ela mora em uma casa pequena.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “O café está muito quente..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Dutch expression $\\text{Zij woont in een klein huis.} = \\text{____}$.",
+      "options": {
+        "A": "Ela mora em uma casa pequena.",
+        "B": "A loja fica ao lado do banco.",
+        "C": "Posso tomar um copo de água?",
+        "D": "Eu tenho uma bicicleta nova."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Ela mora em uma casa pequena..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Dutch expression $\\text{Mag ik een glas water?} = \\text{____}$.",
+      "options": {
+        "A": "Olá, como você se chama?",
+        "B": "Posso tomar um copo de água?",
+        "C": "Ela mora em uma casa pequena.",
+        "D": "Nós aprendemos holandês."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Posso tomar um copo de água?.” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Vandaag ga ik naar school.**, which grammar point is being practiced?",
+      "options": {
+        "A": "verbo na segunda posição, artigos de/het, pergunta com waar, inversão",
+        "B": "plural agreement with a future tense",
+        "C": "a comparative without a verb",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Hoje vou para a escola..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **De winkel is naast de bank.**, which grammar point is being practiced?",
+      "options": {
+        "A": "verbo na segunda posição, artigos de/het, pergunta com waar, inversão",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A loja fica ao lado do banco..” Grammar focus: verbo na segunda posição, artigos de/het, pergunta com waar, inversão. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3321,
+    3322,
+    3323,
+    3324,
+    3325,
+    3326,
+    3327,
+    3328,
+    3329,
+    3330,
+    3331,
+    3332,
+    3333,
+    3334,
+    3335,
+    3336,
+    3337,
+    3338,
+    3339,
+    3340,
+    3341,
+    3342,
+    3343,
+    3344,
+    3345,
+    3346,
+    3347,
+    3348,
+    3349,
+    3350,
+    3351,
+    3352,
+    3353,
+    3354,
+    3355,
+    3356,
+    3357,
+    3358,
+    3359,
+    3360
+  ]
+}

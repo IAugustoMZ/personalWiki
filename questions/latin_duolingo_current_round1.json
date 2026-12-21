@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 48,
+    "name": "Latin"
+  },
+  "duolingo_score": "6.1 · A1 muito inicial",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Latin phrase **Puella aquam portat.**?",
+      "options": {
+        "A": "A menina carrega água.",
+        "B": "O menino caminha com um amigo.",
+        "C": "O senhor chama o filho.",
+        "D": "A água é boa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A menina carrega água..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Latin phrase **Servus in villa laborat.**?",
+      "options": {
+        "A": "A água é boa.",
+        "B": "O menino caminha com um amigo.",
+        "C": "O escravo trabalha na casa.",
+        "D": "A menina carrega água."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O escravo trabalha na casa..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Latin phrase **Marcus librum legit.**?",
+      "options": {
+        "A": "O menino caminha com um amigo.",
+        "B": "A mulher prepara o jantar.",
+        "C": "A água é boa.",
+        "D": "Marcus lê um livro."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Marcus lê um livro..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Latin phrase **Puellae rosas amant.**?",
+      "options": {
+        "A": "Marcus lê um livro.",
+        "B": "O escravo trabalha na casa.",
+        "C": "As meninas amam as rosas.",
+        "D": "A menina carrega água."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “As meninas amam as rosas..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Latin phrase.\n\n```text\nUbi est via? = ____\n```",
+      "options": {
+        "A": "O escravo trabalha na casa.",
+        "B": "O senhor chama o filho.",
+        "C": "A mulher prepara o jantar.",
+        "D": "Onde está a estrada?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Onde está a estrada?.” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Latin phrase.\n\n```text\nDominus filium vocat. = ____\n```",
+      "options": {
+        "A": "O senhor chama o filho.",
+        "B": "O escravo trabalha na casa.",
+        "C": "Onde está a estrada?",
+        "D": "As meninas amam as rosas."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “O senhor chama o filho..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Latin expression $\\text{Aqua bona est.} = \\text{____}$.",
+      "options": {
+        "A": "A mulher prepara o jantar.",
+        "B": "A água é boa.",
+        "C": "O senhor chama o filho.",
+        "D": "Marcus lê um livro."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A água é boa..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Latin expression $\\text{Puer cum amico ambulat.} = \\text{____}$.",
+      "options": {
+        "A": "O menino caminha com um amigo.",
+        "B": "O escravo trabalha na casa.",
+        "C": "Marcus lê um livro.",
+        "D": "A professora elogia os alunos."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “O menino caminha com um amigo..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Femina cenam parat.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "nominativo como sujeito, acusativo como objeto, concordância de gênero/número",
+        "C": "a passive clause with an indirect question",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A mulher prepara o jantar..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **Magistra discipulos laudat.**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "nominativo como sujeito, acusativo como objeto, concordância de gênero/número",
+        "C": "a comparative without a verb",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A professora elogia os alunos..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Latin phrase **Puella aquam portat.**?",
+      "options": {
+        "A": "O menino caminha com um amigo.",
+        "B": "A menina carrega água.",
+        "C": "A água é boa.",
+        "D": "O senhor chama o filho."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A menina carrega água..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Latin phrase **Servus in villa laborat.**?",
+      "options": {
+        "A": "A mulher prepara o jantar.",
+        "B": "O escravo trabalha na casa.",
+        "C": "O menino caminha com um amigo.",
+        "D": "A professora elogia os alunos."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “O escravo trabalha na casa..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Latin phrase **Marcus librum legit.**?",
+      "options": {
+        "A": "Onde está a estrada?",
+        "B": "As meninas amam as rosas.",
+        "C": "Marcus lê um livro.",
+        "D": "O menino caminha com um amigo."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Marcus lê um livro..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Latin phrase **Puellae rosas amant.**?",
+      "options": {
+        "A": "A menina carrega água.",
+        "B": "O menino caminha com um amigo.",
+        "C": "Onde está a estrada?",
+        "D": "As meninas amam as rosas."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “As meninas amam as rosas..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Latin phrase.\n\n```text\nUbi est via? = ____\n```",
+      "options": {
+        "A": "A professora elogia os alunos.",
+        "B": "Onde está a estrada?",
+        "C": "O menino caminha com um amigo.",
+        "D": "A menina carrega água."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Onde está a estrada?.” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Latin phrase.\n\n```text\nDominus filium vocat. = ____\n```",
+      "options": {
+        "A": "A menina carrega água.",
+        "B": "O escravo trabalha na casa.",
+        "C": "O senhor chama o filho.",
+        "D": "O menino caminha com um amigo."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O senhor chama o filho..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Latin expression $\\text{Aqua bona est.} = \\text{____}$.",
+      "options": {
+        "A": "A menina carrega água.",
+        "B": "Onde está a estrada?",
+        "C": "As meninas amam as rosas.",
+        "D": "A água é boa."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A água é boa..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Latin expression $\\text{Puer cum amico ambulat.} = \\text{____}$.",
+      "options": {
+        "A": "Marcus lê um livro.",
+        "B": "A professora elogia os alunos.",
+        "C": "O menino caminha com um amigo.",
+        "D": "Onde está a estrada?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O menino caminha com um amigo..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Femina cenam parat.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "plural agreement with a future tense",
+        "C": "a passive clause with an indirect question",
+        "D": "nominativo como sujeito, acusativo como objeto, concordância de gênero/número"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A mulher prepara o jantar..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **Magistra discipulos laudat.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "plural agreement with a future tense",
+        "C": "nominativo como sujeito, acusativo como objeto, concordância de gênero/número",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A professora elogia os alunos..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Latin phrase **Puella aquam portat.**?",
+      "options": {
+        "A": "Onde está a estrada?",
+        "B": "A menina carrega água.",
+        "C": "A água é boa.",
+        "D": "A professora elogia os alunos."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A menina carrega água..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Latin phrase **Servus in villa laborat.**?",
+      "options": {
+        "A": "O escravo trabalha na casa.",
+        "B": "O menino caminha com um amigo.",
+        "C": "O senhor chama o filho.",
+        "D": "A menina carrega água."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “O escravo trabalha na casa..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Latin phrase **Marcus librum legit.**?",
+      "options": {
+        "A": "Marcus lê um livro.",
+        "B": "A menina carrega água.",
+        "C": "O senhor chama o filho.",
+        "D": "O escravo trabalha na casa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Marcus lê um livro..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Latin phrase **Puellae rosas amant.**?",
+      "options": {
+        "A": "A professora elogia os alunos.",
+        "B": "Marcus lê um livro.",
+        "C": "As meninas amam as rosas.",
+        "D": "O menino caminha com um amigo."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “As meninas amam as rosas..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Latin phrase.\n\n```text\nUbi est via? = ____\n```",
+      "options": {
+        "A": "A menina carrega água.",
+        "B": "A professora elogia os alunos.",
+        "C": "Onde está a estrada?",
+        "D": "O senhor chama o filho."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Onde está a estrada?.” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Latin phrase.\n\n```text\nDominus filium vocat. = ____\n```",
+      "options": {
+        "A": "A água é boa.",
+        "B": "A menina carrega água.",
+        "C": "O senhor chama o filho.",
+        "D": "As meninas amam as rosas."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O senhor chama o filho..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Latin expression $\\text{Aqua bona est.} = \\text{____}$.",
+      "options": {
+        "A": "O senhor chama o filho.",
+        "B": "A água é boa.",
+        "C": "A mulher prepara o jantar.",
+        "D": "O menino caminha com um amigo."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A água é boa..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Latin expression $\\text{Puer cum amico ambulat.} = \\text{____}$.",
+      "options": {
+        "A": "O menino caminha com um amigo.",
+        "B": "A professora elogia os alunos.",
+        "C": "Onde está a estrada?",
+        "D": "A água é boa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “O menino caminha com um amigo..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Femina cenam parat.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "plural agreement with a future tense",
+        "C": "a comparative without a verb",
+        "D": "nominativo como sujeito, acusativo como objeto, concordância de gênero/número"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “A mulher prepara o jantar..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **Magistra discipulos laudat.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a passive clause with an indirect question",
+        "B": "nominativo como sujeito, acusativo como objeto, concordância de gênero/número",
+        "C": "plural agreement with a future tense",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “A professora elogia os alunos..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Latin phrase **Puella aquam portat.**?",
+      "options": {
+        "A": "As meninas amam as rosas.",
+        "B": "A professora elogia os alunos.",
+        "C": "A menina carrega água.",
+        "D": "A mulher prepara o jantar."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A menina carrega água..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Latin phrase **Servus in villa laborat.**?",
+      "options": {
+        "A": "A água é boa.",
+        "B": "O senhor chama o filho.",
+        "C": "O escravo trabalha na casa.",
+        "D": "Onde está a estrada?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O escravo trabalha na casa..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Latin phrase **Marcus librum legit.**?",
+      "options": {
+        "A": "O menino caminha com um amigo.",
+        "B": "A menina carrega água.",
+        "C": "As meninas amam as rosas.",
+        "D": "Marcus lê um livro."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Marcus lê um livro..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Latin phrase **Puellae rosas amant.**?",
+      "options": {
+        "A": "O senhor chama o filho.",
+        "B": "Marcus lê um livro.",
+        "C": "A água é boa.",
+        "D": "As meninas amam as rosas."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “As meninas amam as rosas..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Latin phrase.\n\n```text\nUbi est via? = ____\n```",
+      "options": {
+        "A": "Onde está a estrada?",
+        "B": "O escravo trabalha na casa.",
+        "C": "As meninas amam as rosas.",
+        "D": "A água é boa."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Onde está a estrada?.” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Latin phrase.\n\n```text\nDominus filium vocat. = ____\n```",
+      "options": {
+        "A": "O escravo trabalha na casa.",
+        "B": "A mulher prepara o jantar.",
+        "C": "O senhor chama o filho.",
+        "D": "Marcus lê um livro."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O senhor chama o filho..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Latin expression $\\text{Aqua bona est.} = \\text{____}$.",
+      "options": {
+        "A": "A água é boa.",
+        "B": "As meninas amam as rosas.",
+        "C": "O menino caminha com um amigo.",
+        "D": "Onde está a estrada?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A água é boa..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Latin expression $\\text{Puer cum amico ambulat.} = \\text{____}$.",
+      "options": {
+        "A": "A mulher prepara o jantar.",
+        "B": "A professora elogia os alunos.",
+        "C": "O menino caminha com um amigo.",
+        "D": "A menina carrega água."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “O menino caminha com um amigo..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Femina cenam parat.**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "nominativo como sujeito, acusativo como objeto, concordância de gênero/número",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “A mulher prepara o jantar..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **Magistra discipulos laudat.**, which grammar point is being practiced?",
+      "options": {
+        "A": "nominativo como sujeito, acusativo como objeto, concordância de gênero/número",
+        "B": "plural agreement with a future tense",
+        "C": "a passive clause with an indirect question",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “A professora elogia os alunos..” Grammar focus: nominativo como sujeito, acusativo como objeto, concordância de gênero/número. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    2961,
+    2962,
+    2963,
+    2964,
+    2965,
+    2966,
+    2967,
+    2968,
+    2969,
+    2970,
+    2971,
+    2972,
+    2973,
+    2974,
+    2975,
+    2976,
+    2977,
+    2978,
+    2979,
+    2980,
+    2981,
+    2982,
+    2983,
+    2984,
+    2985,
+    2986,
+    2987,
+    2988,
+    2989,
+    2990,
+    2991,
+    2992,
+    2993,
+    2994,
+    2995,
+    2996,
+    2997,
+    2998,
+    2999,
+    3000
+  ]
+}

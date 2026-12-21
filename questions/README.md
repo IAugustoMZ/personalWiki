@@ -13,6 +13,15 @@
 
 ## Banco disponível
 
+As rodadas atuais de idiomas usam quatro dificuldades (`easy`, `medium`, `hard` e `expert`),
+com dez questões por dificuldade. Os scores decimais são progresso granular no curso; as faixas
+CEFR publicadas pelo Duolingo são referências para cursos alinhados e não certificações. Consulte
+os scores e as faixas em [Idiomas](../languages/README.md).
+
+As onze rodadas de score atual foram geradas pelo utilitário
+[`generate_duolingo_current.py`](generate_duolingo_current.py) e validadas com `--per-flavor 10 --grammar`.
+Cada JSON mantém os IDs das perguntas gravadas no timesheet.
+
 | Arquivo | Tema | Relacionado |
 |---|---|---|
 | [`sql_analise_dados_round1.json`](sql_analise_dados_round1.json) | SQL para análise de dados, rodada 1 (80 perguntas, 20 por nível) | [SQL para análise](../courses/data_engineer_formation/sql_analise_dados/README.md) |
@@ -33,6 +42,17 @@
 | [`german_duolingo_levels_01_23_round1.json`](german_duolingo_levels_01_23_round1.json) | Alemão: Duolingo, níveis 1–23 (200 perguntas, 50 por dificuldade) | [Notas de Alemão](../languages/german/00_lan_deu_10112026.md) |
 | [`chinese_duolingo_levels_01_09_round2.json`](chinese_duolingo_levels_01_09_round2.json) | Chinês: Duolingo, níveis 1–9, rodada 2 (200 perguntas, 50 por dificuldade) | [Notas de Chinês](../languages/chinese/00_lan_chn_10082026.md) |
 | [`japanese_duolingo_levels_01_10_round1.json`](japanese_duolingo_levels_01_10_round1.json) | Japonês: Duolingo, níveis 1–10 (200 perguntas, 50 por dificuldade) | [Notas de Japonês](../languages/japanese/00_lan_jpn_10082026.md) |
+| [`spanish_duolingo_current_round1.json`](spanish_duolingo_current_round1.json) | Espanhol, Score 41.3 · A2 (40 perguntas, 10 por dificuldade) | [Notas de Espanhol](../languages/spanish/00_lan_spn_10082026.md) |
+| [`english_duolingo_current_round1.json`](english_duolingo_current_round1.json) | Inglês, Score 45.5 · A2 (40 perguntas, 10 por dificuldade) | [Notas de Inglês](../languages/english/00_lan_eng_10112026.md) |
+| [`chinese_duolingo_current_round1.json`](chinese_duolingo_current_round1.json) | Chinês, Score 9.6 · A1 muito inicial (40 perguntas, 10 por dificuldade) | [Notas de Chinês](../languages/chinese/00_lan_chn_10082026.md) |
+| [`japanese_duolingo_current_round1.json`](japanese_duolingo_current_round1.json) | Japonês, Score 10.4 · início de A1 (40 perguntas, 10 por dificuldade) | [Notas de Japonês](../languages/japanese/00_lan_jpn_10082026.md) |
+| [`german_duolingo_current_round1.json`](german_duolingo_current_round1.json) | Alemão, Score 23.4 · A1 avançado (40 perguntas, 10 por dificuldade) | [Notas de Alemão](../languages/german/00_lan_deu_10112026.md) |
+| [`italian_duolingo_current_round1.json`](italian_duolingo_current_round1.json) | Italiano, Score 22.1 · A1 avançado (40 perguntas, 10 por dificuldade) | [Notas de Italiano](../languages/italian/00_lan_ita_10112026.md) |
+| [`french_duolingo_current_round1.json`](french_duolingo_current_round1.json) | Francês, Score 25.1 · A1 avançado (40 perguntas, 10 por dificuldade) | [Notas de Francês](../languages/french/00_lan_fra_10112026.md) |
+| [`russian_duolingo_current_round1.json`](russian_duolingo_current_round1.json) | Russo, Score 1.1 · A1 muito inicial (40 perguntas, 10 por dificuldade) | [Índice de idiomas](../languages/README.md) · notas locais ainda não criadas |
+| [`dutch_duolingo_current_round1.json`](dutch_duolingo_current_round1.json) | Holandês, Score 5.3 · A1 muito inicial (40 perguntas, 10 por dificuldade) | [Índice de idiomas](../languages/README.md) · notas locais ainda não criadas |
+| [`latin_duolingo_current_round1.json`](latin_duolingo_current_round1.json) | Latim, Score 6.1 · A1 muito inicial (40 perguntas, 10 por dificuldade) | [Notas de Latim](../languages/latin/README.md) |
+| [`greek_duolingo_current_round1.json`](greek_duolingo_current_round1.json) | Grego moderno, Score 6.1 · A1 muito inicial (40 perguntas, 10 por dificuldade) | [Notas de Grego moderno](../languages/greek/README.md) |
 | [`databricks_mlpa_round1.json`](databricks_mlpa_round1.json) | Databricks ML Practitioner Associate, rodada 1 (80 perguntas, 20 por nível) | [Databricks ML Practitioner](../certifications/databricks/machine_learning_practitioner_associate/README.md) |
 | [`databricks_mlpa_round2.json`](databricks_mlpa_round2.json) | Databricks ML Practitioner Associate, rodada 2 (80 perguntas, 20 por nível) | [Databricks ML Practitioner](../certifications/databricks/machine_learning_practitioner_associate/README.md) |
 | [`databricks_mlpa_round3.json`](databricks_mlpa_round3.json) | Databricks ML Practitioner Associate, rodada 3 (120 perguntas aprovadas e registradas, 30 por nível) | [Databricks ML Practitioner](../certifications/databricks/machine_learning_practitioner_associate/README.md) |

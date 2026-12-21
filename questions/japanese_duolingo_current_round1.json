@@ -1,0 +1,613 @@
+{
+  "approved_by": "user (explicit bulk generation request)",
+  "approved_on": "2026-12-21",
+  "topic": {
+    "subsubcategory_id": 42,
+    "name": "Japanese"
+  },
+  "duolingo_score": "10.4 · início de A1",
+  "questions": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Japanese phrase **わたしは学生です。**?",
+      "options": {
+        "A": "Há dois gatos.",
+        "B": "Ontem assisti a um filme em casa.",
+        "C": "Vamos almoçar juntos?",
+        "D": "Eu sou estudante."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu sou estudante..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 2,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Japanese phrase **これは新しい本です。**?",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Este é um livro novo.",
+        "C": "Ontem assisti a um filme em casa.",
+        "D": "Hoje vou estudar japonês."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Este é um livro novo..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 3,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Japanese phrase **友だちは学校にいます。**?",
+      "options": {
+        "A": "Hoje vou estudar japonês.",
+        "B": "Eu sou estudante.",
+        "C": "Este é um livro novo.",
+        "D": "Meu amigo está na escola."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Meu amigo está na escola..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 4,
+      "difficulty": "easy",
+      "kind": "concept",
+      "question_text": "Choose the direct, everyday interpretation.\n\nWhat is the best Portuguese meaning of the Japanese phrase **水をください。**?",
+      "options": {
+        "A": "Ontem assisti a um filme em casa.",
+        "B": "Meu amigo está na escola.",
+        "C": "Água, por favor.",
+        "D": "Há dois gatos."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Água, por favor..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 5,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Japanese phrase.\n\n```text\n今日は日本語を勉強します。 = ____\n```",
+      "options": {
+        "A": "Vamos almoçar juntos?",
+        "B": "Água, por favor.",
+        "C": "Onde fica a estação?",
+        "D": "Hoje vou estudar japonês."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Hoje vou estudar japonês..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 6,
+      "difficulty": "easy",
+      "kind": "code",
+      "question_text": "Choose the direct, everyday interpretation.\n\nComplete the translation of this Japanese phrase.\n\n```text\n駅はどこですか。 = ____\n```",
+      "options": {
+        "A": "Água, por favor.",
+        "B": "Esta loja não é muito cara.",
+        "C": "Eu sou estudante.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 7,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Japanese expression $\\text{猫が二匹います。} = \\text{____}$.",
+      "options": {
+        "A": "Eu sou estudante.",
+        "B": "Há dois gatos.",
+        "C": "Ontem assisti a um filme em casa.",
+        "D": "Meu amigo está na escola."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Há dois gatos..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 8,
+      "difficulty": "easy",
+      "kind": "equation",
+      "question_text": "Choose the direct, everyday interpretation.\n\nChoose the correct meaning of the Japanese expression $\\text{一緒に昼ご飯を食べませんか。} = \\text{____}$.",
+      "options": {
+        "A": "Há dois gatos.",
+        "B": "Vamos almoçar juntos?",
+        "C": "Eu sou estudante.",
+        "D": "Água, por favor."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Vamos almoçar juntos?.” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 9,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **この店はあまり高くないです。**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "partículas は/が/を, です, negação com ない, passado em ました",
+        "C": "a passive clause with an indirect question",
+        "D": "plural agreement with a future tense"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Esta loja não é muito cara..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 10,
+      "difficulty": "easy",
+      "kind": "grammar",
+      "question_text": "Choose the direct, everyday interpretation.\n\nIn **昨日、家で映画を見ました。**, which grammar point is being practiced?",
+      "options": {
+        "A": "partículas は/が/を, です, negação com ない, passado em ました",
+        "B": "a comparative without a verb",
+        "C": "plural agreement with a future tense",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Ontem assisti a um filme em casa..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 11,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Japanese phrase **わたしは学生です。**?",
+      "options": {
+        "A": "Ontem assisti a um filme em casa.",
+        "B": "Esta loja não é muito cara.",
+        "C": "Vamos almoçar juntos?",
+        "D": "Eu sou estudante."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu sou estudante..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 12,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Japanese phrase **これは新しい本です。**?",
+      "options": {
+        "A": "Hoje vou estudar japonês.",
+        "B": "Este é um livro novo.",
+        "C": "Esta loja não é muito cara.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Este é um livro novo..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 13,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Japanese phrase **友だちは学校にいます。**?",
+      "options": {
+        "A": "Água, por favor.",
+        "B": "Ontem assisti a um filme em casa.",
+        "C": "Meu amigo está na escola.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Meu amigo está na escola..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 14,
+      "difficulty": "medium",
+      "kind": "concept",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nWhat is the best Portuguese meaning of the Japanese phrase **水をください。**?",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Água, por favor.",
+        "C": "Vamos almoçar juntos?",
+        "D": "Meu amigo está na escola."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Água, por favor..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 15,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Japanese phrase.\n\n```text\n今日は日本語を勉強します。 = ____\n```",
+      "options": {
+        "A": "Este é um livro novo.",
+        "B": "Há dois gatos.",
+        "C": "Onde fica a estação?",
+        "D": "Hoje vou estudar japonês."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Hoje vou estudar japonês..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 16,
+      "difficulty": "medium",
+      "kind": "code",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nComplete the translation of this Japanese phrase.\n\n```text\n駅はどこですか。 = ____\n```",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Água, por favor.",
+        "C": "Hoje vou estudar japonês.",
+        "D": "Há dois gatos."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 17,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Japanese expression $\\text{猫が二匹います。} = \\text{____}$.",
+      "options": {
+        "A": "Há dois gatos.",
+        "B": "Eu sou estudante.",
+        "C": "Este é um livro novo.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Há dois gatos..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 18,
+      "difficulty": "medium",
+      "kind": "equation",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nChoose the correct meaning of the Japanese expression $\\text{一緒に昼ご飯を食べませんか。} = \\text{____}$.",
+      "options": {
+        "A": "Eu sou estudante.",
+        "B": "Este é um livro novo.",
+        "C": "Vamos almoçar juntos?",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Vamos almoçar juntos?.” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 19,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **この店はあまり高くないです。**, which grammar point is being practiced?",
+      "options": {
+        "A": "partículas は/が/を, です, negação com ない, passado em ました",
+        "B": "plural agreement with a future tense",
+        "C": "a passive clause with an indirect question",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Esta loja não é muito cara..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 20,
+      "difficulty": "medium",
+      "kind": "grammar",
+      "question_text": "Use the phrase in a familiar short exchange.\n\nIn **昨日、家で映画を見ました。**, which grammar point is being practiced?",
+      "options": {
+        "A": "partículas は/が/を, です, negação com ない, passado em ました",
+        "B": "plural agreement with a future tense",
+        "C": "a comparative without a verb",
+        "D": "a passive clause with an indirect question"
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Ontem assisti a um filme em casa..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 21,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Japanese phrase **わたしは学生です。**?",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Meu amigo está na escola.",
+        "C": "Vamos almoçar juntos?",
+        "D": "Eu sou estudante."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Eu sou estudante..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 22,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Japanese phrase **これは新しい本です。**?",
+      "options": {
+        "A": "Esta loja não é muito cara.",
+        "B": "Água, por favor.",
+        "C": "Este é um livro novo.",
+        "D": "Ontem assisti a um filme em casa."
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Este é um livro novo..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 23,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Japanese phrase **友だちは学校にいます。**?",
+      "options": {
+        "A": "Vamos almoçar juntos?",
+        "B": "Meu amigo está na escola.",
+        "C": "Água, por favor.",
+        "D": "Eu sou estudante."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Meu amigo está na escola..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 24,
+      "difficulty": "hard",
+      "kind": "concept",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nWhat is the best Portuguese meaning of the Japanese phrase **水をください。**?",
+      "options": {
+        "A": "Água, por favor.",
+        "B": "Meu amigo está na escola.",
+        "C": "Onde fica a estação?",
+        "D": "Há dois gatos."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Água, por favor..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 25,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Japanese phrase.\n\n```text\n今日は日本語を勉強します。 = ____\n```",
+      "options": {
+        "A": "Ontem assisti a um filme em casa.",
+        "B": "Água, por favor.",
+        "C": "Este é um livro novo.",
+        "D": "Hoje vou estudar japonês."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Hoje vou estudar japonês..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 26,
+      "difficulty": "hard",
+      "kind": "code",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nComplete the translation of this Japanese phrase.\n\n```text\n駅はどこですか。 = ____\n```",
+      "options": {
+        "A": "Meu amigo está na escola.",
+        "B": "Esta loja não é muito cara.",
+        "C": "Eu sou estudante.",
+        "D": "Onde fica a estação?"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 27,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Japanese expression $\\text{猫が二匹います。} = \\text{____}$.",
+      "options": {
+        "A": "Este é um livro novo.",
+        "B": "Água, por favor.",
+        "C": "Esta loja não é muito cara.",
+        "D": "Há dois gatos."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Há dois gatos..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 28,
+      "difficulty": "hard",
+      "kind": "equation",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nChoose the correct meaning of the Japanese expression $\\text{一緒に昼ご飯を食べませんか。} = \\text{____}$.",
+      "options": {
+        "A": "Vamos almoçar juntos?",
+        "B": "Há dois gatos.",
+        "C": "Ontem assisti a um filme em casa.",
+        "D": "Água, por favor."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Vamos almoçar juntos?.” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 29,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **この店はあまり高くないです。**, which grammar point is being practiced?",
+      "options": {
+        "A": "a comparative without a verb",
+        "B": "a passive clause with an indirect question",
+        "C": "plural agreement with a future tense",
+        "D": "partículas は/が/を, です, negação com ない, passado em ました"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Esta loja não é muito cara..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 30,
+      "difficulty": "hard",
+      "kind": "grammar",
+      "question_text": "Interpret the sentence carefully, including its grammar.\n\nIn **昨日、家で映画を見ました。**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "partículas は/が/を, です, negação com ない, passado em ました"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Ontem assisti a um filme em casa..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 31,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Japanese phrase **わたしは学生です。**?",
+      "options": {
+        "A": "Meu amigo está na escola.",
+        "B": "Este é um livro novo.",
+        "C": "Eu sou estudante.",
+        "D": "Vamos almoçar juntos?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Eu sou estudante..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 32,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Japanese phrase **これは新しい本です。**?",
+      "options": {
+        "A": "Há dois gatos.",
+        "B": "Este é um livro novo.",
+        "C": "Onde fica a estação?",
+        "D": "Esta loja não é muito cara."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Este é um livro novo..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 33,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Japanese phrase **友だちは学校にいます。**?",
+      "options": {
+        "A": "Água, por favor.",
+        "B": "Meu amigo está na escola.",
+        "C": "Onde fica a estação?",
+        "D": "Este é um livro novo."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Meu amigo está na escola..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 34,
+      "difficulty": "expert",
+      "kind": "concept",
+      "question_text": "Choose the most precise interpretation in context.\n\nWhat is the best Portuguese meaning of the Japanese phrase **水をください。**?",
+      "options": {
+        "A": "Esta loja não é muito cara.",
+        "B": "Há dois gatos.",
+        "C": "Ontem assisti a um filme em casa.",
+        "D": "Água, por favor."
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Água, por favor..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 35,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Japanese phrase.\n\n```text\n今日は日本語を勉強します。 = ____\n```",
+      "options": {
+        "A": "Onde fica a estação?",
+        "B": "Meu amigo está na escola.",
+        "C": "Hoje vou estudar japonês.",
+        "D": "Vamos almoçar juntos?"
+      },
+      "correct_option": "C",
+      "explanation": "The phrase means “Hoje vou estudar japonês..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 36,
+      "difficulty": "expert",
+      "kind": "code",
+      "question_text": "Choose the most precise interpretation in context.\n\nComplete the translation of this Japanese phrase.\n\n```text\n駅はどこですか。 = ____\n```",
+      "options": {
+        "A": "Ontem assisti a um filme em casa.",
+        "B": "Onde fica a estação?",
+        "C": "Vamos almoçar juntos?",
+        "D": "Este é um livro novo."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Onde fica a estação?.” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 37,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Japanese expression $\\text{猫が二匹います。} = \\text{____}$.",
+      "options": {
+        "A": "Há dois gatos.",
+        "B": "Vamos almoçar juntos?",
+        "C": "Onde fica a estação?",
+        "D": "Água, por favor."
+      },
+      "correct_option": "A",
+      "explanation": "The phrase means “Há dois gatos..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 38,
+      "difficulty": "expert",
+      "kind": "equation",
+      "question_text": "Choose the most precise interpretation in context.\n\nChoose the correct meaning of the Japanese expression $\\text{一緒に昼ご飯を食べませんか。} = \\text{____}$.",
+      "options": {
+        "A": "Ontem assisti a um filme em casa.",
+        "B": "Vamos almoçar juntos?",
+        "C": "Eu sou estudante.",
+        "D": "Há dois gatos."
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Vamos almoçar juntos?.” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 39,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **この店はあまり高くないです。**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "partículas は/が/を, です, negação com ない, passado em ました",
+        "C": "a passive clause with an indirect question",
+        "D": "a comparative without a verb"
+      },
+      "correct_option": "B",
+      "explanation": "The phrase means “Esta loja não é muito cara..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    },
+    {
+      "number": 40,
+      "difficulty": "expert",
+      "kind": "grammar",
+      "question_text": "Choose the most precise interpretation in context.\n\nIn **昨日、家で映画を見ました。**, which grammar point is being practiced?",
+      "options": {
+        "A": "plural agreement with a future tense",
+        "B": "a passive clause with an indirect question",
+        "C": "a comparative without a verb",
+        "D": "partículas は/が/を, です, negação com ない, passado em ました"
+      },
+      "correct_option": "D",
+      "explanation": "The phrase means “Ontem assisti a um filme em casa..” Grammar focus: partículas は/が/を, です, negação com ない, passado em ました. For example, this pattern is used naturally in a short everyday exchange."
+    }
+  ],
+  "registered_question_ids": [
+    3241,
+    3242,
+    3243,
+    3244,
+    3245,
+    3246,
+    3247,
+    3248,
+    3249,
+    3250,
+    3251,
+    3252,
+    3253,
+    3254,
+    3255,
+    3256,
+    3257,
+    3258,
+    3259,
+    3260,
+    3261,
+    3262,
+    3263,
+    3264,
+    3265,
+    3266,
+    3267,
+    3268,
+    3269,
+    3270,
+    3271,
+    3272,
+    3273,
+    3274,
+    3275,
+    3276,
+    3277,
+    3278,
+    3279,
+    3280
+  ]
+}

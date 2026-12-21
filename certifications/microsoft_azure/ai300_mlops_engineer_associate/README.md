@@ -29,7 +29,8 @@
 | 02/12/2026 | [02 — AutoML e MLflow em notebooks](02_ai300_mlops_02122026.md) | jobs com Python SDK, métricas, limites, guardrails e tracking |
 | 03/12/2026 | [03 — Responsible AI dashboard](03_ai300_mlops_03122026.md) | motivação da IA responsável e componentes do dashboard: explicações, erros, contrafactuais e causalidade |
 | 04/12/2026 | [04 — Scripts e command jobs com MLflow](04_ai300_mlops_04122026.md) | converter notebook em script, parâmetros com `argparse` e tracking de jobs |
-| 07/12/2026 | [05 — MLflow e ajuste de hiperparâmetros](05_ai300_mlops_07122006.md) | pesquisar experimentos e runs, definir espaços de busca e configurar sweep jobs |
+| 07/12/2026 | [05 — MLflow e ajuste de hiperparâmetros](05_ai300_mlops_07122026.md) | pesquisar experimentos e runs, definir espaços de busca e configurar sweep jobs |
+| 08/12/2026 | [06 — Early termination em sweep jobs](06_ai300_mlops_08122026.md) | encerrar trials com baixo desempenho usando políticas bandit, median stopping e truncation selection |
 
 ## Relacionado
 
