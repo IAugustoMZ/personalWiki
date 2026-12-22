@@ -1,6 +1,6 @@
 # Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)
 
-6 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow e ajuste de hiperparâmetros.
+8 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination e pipelines de componentes.
 
 ## Tópicos cobertos
 
@@ -19,6 +19,8 @@
 - Scripts de treinamento: conversão de notebook em script, refatoração em funções, command jobs com `command()` do Python SDK e parâmetros lidos com `argparse`
 - Busca e comparação de experimentos e runs com MLflow, incluindo filtros, ordenação e resultados de experimentos arquivados
 - Ajuste de hiperparâmetros com sweep jobs: espaços discretos e contínuos, amostragem grid, random, Sobol e Bayesian
+- Early termination em sweep jobs: políticas bandit, median stopping e truncation selection para encerrar trials com baixo desempenho
+- Pipelines de machine learning: componentes em sequência ou em paralelo, pipeline jobs, definição em YAML ou com o decorator `@pipeline` do Python SDK, e compute e datastore no nível do pipeline
 
 ## Notas
 
@@ -31,6 +33,7 @@
 | 04/12/2026 | [04 — Scripts e command jobs com MLflow](04_ai300_mlops_04122026.md) | converter notebook em script, parâmetros com `argparse` e tracking de jobs |
 | 07/12/2026 | [05 — MLflow e ajuste de hiperparâmetros](05_ai300_mlops_07122026.md) | pesquisar experimentos e runs, definir espaços de busca e configurar sweep jobs |
 | 08/12/2026 | [06 — Early termination em sweep jobs](06_ai300_mlops_08122026.md) | encerrar trials com baixo desempenho usando políticas bandit, median stopping e truncation selection |
+| 09/12/2026 | [07 — Pipelines de machine learning](07_ai300_mlops_09122026.md) | componentes, pipeline jobs, definição com `@pipeline` e YAML, compute e datastore no pipeline |
 
 ## Relacionado
 

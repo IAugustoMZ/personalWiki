@@ -53,7 +53,7 @@ pesquisável. A organização favorece três movimentos:
 | Estudar analytics e BI | [Power BI](courses/microsoft_power_bi_for_business_intelligence_and_data_science/README.md) | [Questões de revisão](questions/README.md) |
 | Preparar uma certificação | [Certificações](certifications/README.md) | [Databricks ML Practitioner](certifications/databricks/machine_learning_practitioner_associate/README.md) e [Azure AI-300](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md) |
 | Experimentar com ML no Azure | [AI-300: AutoML e MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/02_ai300_mlops_02122026.md) | configuração de jobs, limites de treinamento, comparação de modelos e tracking em notebooks |
-| Operacionalizar modelos no Azure | [AI-300: scripts e command jobs](certifications/microsoft_azure/ai300_mlops_engineer_associate/04_ai300_mlops_04122026.md) | Responsible AI dashboard, parâmetros com `argparse`, tracking e busca de runs com MLflow, sweep jobs e ajuste de hiperparâmetros |
+| Operacionalizar modelos no Azure | [AI-300: scripts e command jobs](certifications/microsoft_azure/ai300_mlops_engineer_associate/04_ai300_mlops_04122026.md) | Responsible AI dashboard, parâmetros com `argparse`, tracking e busca de runs com MLflow, sweep jobs com early termination e pipelines de componentes |
 | Consultar arquiteturas visuais | [Artefatos](artifacts/README.md) | diagramas de lakehouse, governança, ML e carreira |
 | Praticar idiomas | [Idiomas](languages/README.md) | notas do Duolingo e questões de revisão |
 | Revisitar leituras | [Livros](books/README.md) | [The Trusted Advisor](books/the_trusted_advisor/README.md) |
@@ -120,7 +120,7 @@ flowchart LR
 ### Azure AI-300: sequência de estudo
 
 A trilha de [Machine Learning Operations Engineer Associate](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md)
-reúne sete notas, do ciclo de vida de ML à avaliação responsável, à execução de scripts, ao tracking com MLflow e ao ajuste de hiperparâmetros:
+reúne oito notas, do ciclo de vida de ML à avaliação responsável, à execução de scripts, aos pipelines de componentes, ao tracking com MLflow e ao ajuste de hiperparâmetros:
 
 | Data | Conteúdo |
 |---|---|
@@ -131,6 +131,7 @@ reúne sete notas, do ciclo de vida de ML à avaliação responsável, à execu�
 | 04/12/2026 | [Scripts de treinamento, parâmetros com `argparse` e command jobs rastreados com MLflow](certifications/microsoft_azure/ai300_mlops_engineer_associate/04_ai300_mlops_04122026.md) |
 | 07/12/2026 | [MLflow e ajuste de hiperparâmetros](certifications/microsoft_azure/ai300_mlops_engineer_associate/05_ai300_mlops_07122026.md) |
 | 08/12/2026 | [Early termination em sweep jobs](certifications/microsoft_azure/ai300_mlops_engineer_associate/06_ai300_mlops_08122026.md) |
+| 09/12/2026 | [Pipelines de machine learning com componentes e `@pipeline`](certifications/microsoft_azure/ai300_mlops_engineer_associate/07_ai300_mlops_09122026.md) |
 
 ## Site de documentação
 
