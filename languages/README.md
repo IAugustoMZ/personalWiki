@@ -42,7 +42,7 @@ flowchart LR
     D --> A
 ```
 
-As notas seguem o padrão `NN_lan_<sigla>_DDMMYYYY.md`. As páginas de nível do Duolingo usam `NN_lan_<sigla>_duolingo_level_NN_DDMMYYYY.md`, com uma pasta dedicada para cada idioma. As notas de japonês, chinês e grego incluem romanização nos exemplos.
+As notas seguem o padrão `NN_lan_<sigla>_DDMMYYYY.md`. As páginas de nível do Duolingo usam `NN_lan_<sigla>_duolingo_level_NN_DDMMYYYY.md`, com uma pasta dedicada para cada idioma. Nas notas com texto em japonês, chinês ou grego, os exemplos trazem romanização (rōmaji, pinyin ou transliteração) ao lado.
 
 ## Questões de revisão
 
