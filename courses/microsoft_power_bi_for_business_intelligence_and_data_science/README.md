@@ -5,7 +5,7 @@
 ## Tópicos cobertos
 
 - Fundamentos de BI e introdução ao Power BI.
-- Dashboards de vendas, recursos humanos, logística, finanças, contabilidade e mercado de ações.
+- Dashboards de vendas, marketing, recursos humanos, logística, finanças, contabilidade e mercado de ações.
 - Power Query M, DAX, SQL Analytics e visualizações.
 - Estatística, machine learning, segmentação de clientes, detecção de anomalias e séries temporais.
 - Um caso de uso completo por nota (*Example Use Case*): KPIs, modelo de dados, medidas DAX, equações em LaTeX, diagramas Mermaid e dados de exemplo com resultados calculados.

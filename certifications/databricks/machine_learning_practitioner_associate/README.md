@@ -34,9 +34,7 @@
 - Introdução ao SparkML para Desenvolvimento de Modelos (Delta Lake, Spark DataFrame com Catalyst e Tungsten, Unity Catalog e lineage automatizado, Feature Store, módulos MLlib/SparkML: Pipeline, feature transformers, classification, regression e clustering)
 - Algoritmos e tuning no SparkML (KMeans e Bisecting KMeans, recomendação com ALS, FP-growth e PrefixSpan, Evaluator com AUC/AUPRC, CrossValidator vs TrainValidationSplit, paralelismo data/model/hyperparameter, Pipelines salvos como PipelineModel)
 - Avaliação e metadados no SparkML (BinaryClassificationEvaluator com areaUnderROC/areaUnderPR, colunas prediction e probability, metadados do modelo para reprodutibilidade, MLflow Models com flavors pyfunc e Spark, MLflow Model Registry com Unity Catalog)
-
 - Tuning distribuído: configuração de jobs, grid/random/Bayesian search, Optuna multiobjetivo e multimodelo, Ray Tune e paralelismo
-
 - Ray ecosystem e conceitos do Ray Tune: trainables, search spaces, search algorithms, schedulers, trials e ResultGrid
 - Deployment com Spark: overhead de planejamento e coordenação, throughput versus latência, modelos single-node em DataFrames e inferência nativa com SparkML
 - Inferência com Spark: padrões de batch, streaming e tempo real, `mlflow.pyfunc.spark_udf` para modelos single-node, pipelines SparkML e endpoints de serving

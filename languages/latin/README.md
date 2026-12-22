@@ -2,15 +2,18 @@
 
 Primeiras cinco unidades do curso de latim para falantes de inglês, com score atual 6.1 (A1 muito inicial). A numeração segue a ordem das unidades na seção 1. [Apresentação do curso pelo Duolingo](https://blog.duolingo.com/latin-alive-and-ready-to-be-learned/) · [Mapa das unidades no Duolingo Data](https://www.duolingodata.com/dat/lafen22v2.html).
 
-## Gramática em exemplos
+## Unidades do curso
 
-| Unidade | Conteúdo e exemplo |
+Os títulos seguem o [mapa das unidades no Duolingo Data](https://www.duolingodata.com/dat/lafen22v2.html).
+Os textos das lições não estão publicados nas fontes consultadas, por isso esta seção não traz exemplos.
+
+| Unidade | Tema |
 |---|---|
-| 1 | Frases básicas, sujeito e verbo no presente. *Puella domi scribit.* A menina escreve em casa. |
-| 2 | Saudações, nomes e perguntas simples. *Salvete, amici!* Olá, amigos. *Mihi nomen est Iulia.* Meu nome é Júlia. |
-| 3 | Residência e localização. *Livia Romae habitat.* Lívia mora em Roma. *Marcus in urbe habitat.* Marco mora na cidade. |
-| 4 | Plural de substantivos, verbos e numerais. *Duae filiae student.* Duas filhas estudam. |
-| 5 | Escola, leituras e aprendizado. *Magistra librum legit.* A professora lê um livro. *Discipulus linguam Latinam discit.* O aluno aprende latim. |
+| 1 | Usar frases básicas |
+| 2 | Cumprimentar pessoas |
+| 3 | Dizer onde as pessoas moram |
+| 4 | Formar o plural |
+| 5 | Falar sobre a escola |
 
 ## Questões de revisão
 

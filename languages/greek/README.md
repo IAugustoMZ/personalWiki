@@ -2,15 +2,18 @@
 
 Primeiras cinco unidades do curso de grego para falantes de inglês, com score atual 6.1 (A1 muito inicial). A numeração segue a ordem das unidades na seção 1. [Leitura e alfabeto no Duolingo](https://blog.duolingo.com/learning-other-writing-systems/) · [Mapa das unidades no Duolingo Data](https://duolingodata.com/dat/elfen95v2.html).
 
-## Gramática em exemplos
+## Unidades do curso
 
-| Unidade | Conteúdo e exemplo |
+Os títulos seguem o [mapa das unidades no Duolingo Data](https://duolingodata.com/dat/elfen95v2.html).
+Os textos das lições não estão publicados nas fontes consultadas, por isso esta seção não traz exemplos.
+
+| Unidade | Tema |
 |---|---|
-| 1 | Associe letras a sons. μ (mi) representa /m/ em μάτι (*máti*, olho). |
-| 2 | Reconheça maiúsculas e minúsculas. Ρ e ρ (rô) são a mesma letra. σ e ς (sigma) diferem pela posição na palavra. |
-| 3 | Use artigos definidos no singular. ο φίλος (*o fílos*, o amigo), η πόρτα (*i pórta*, a porta), το σπίτι (*to spíti*, a casa). |
-| 4 | Monte frases no presente. Η Άννα γράφει. (*I Ánna gráfi.* Anna escreve.) |
-| 5 | Leia palavras com dígrafos e marcas de acento. κουτί (*kutí*, caixa) usa ου para /u/. Em λεμόνι (*lemóni*, limão), o acento indica a sílaba tônica. |
+| 1 | Associar letras e sons |
+| 2 | Reconhecer letras |
+| 3 | Usar os artigos |
+| 4 | Formar frases básicas |
+| 5 | Ler qualquer palavra |
 
 ## Questões de revisão
 
