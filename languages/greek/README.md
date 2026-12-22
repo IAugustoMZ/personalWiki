@@ -4,6 +4,10 @@ Primeiras cinco unidades do curso de grego para falantes de inglês, com score a
 
 ## Gramática em exemplos
 
+Os títulos das unidades seguem o mapa do curso. Os exemplos abaixo são ilustrativos, escritos para
+cada tema; não são citações das lições do Duolingo, cujos textos não estão publicados nas fontes
+consultadas.
+
 | Unidade | Conteúdo e exemplo |
 |---|---|
 | 1 | Associe letras a sons. μ (mi) representa /m/ em μάτι (*máti*, olho). |

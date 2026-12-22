@@ -4,6 +4,10 @@ Primeiras cinco unidades do curso de latim para falantes de inglês, com score a
 
 ## Gramática em exemplos
 
+Os títulos das unidades seguem o mapa do curso. Os exemplos abaixo são ilustrativos, escritos para
+cada tema; não são citações das lições do Duolingo, cujos textos não estão publicados nas fontes
+consultadas.
+
 | Unidade | Conteúdo e exemplo |
 |---|---|
 | 1 | Frases básicas, sujeito e verbo no presente. *Puella domi scribit.* A menina escreve em casa. |
