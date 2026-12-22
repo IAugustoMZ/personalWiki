@@ -16,6 +16,7 @@
 - Engenharia de software com IA generativa e vibe coding, e a transição da formação para a contratação.
 - Computação quântica aplicada a profissionais de dados.
 - Inteligência artificial aplicada ao serviço público: arquitetura de dados no setor público, governo digital, governança de IA, prompts para documentos oficiais, valor público e conformidade com a LGPD.
+- Governança de dados, lógica e programação dinâmica, machine learning com JavaScript e Go, diversidade, equidade e inclusão, trabalho híbrido e remoto, e analytics de governo eletrônico (E-Gov).
 - Consultoria, ferramentas de IA e temas de desenvolvimento profissional.
 
 As notas vão de [00_def_pib_08012024.md](00_def_pib_08012024.md) a [77_def_pib_15062026.md](77_def_pib_15062026.md). Diagramas relacionados, inclusive a matriz de Eisenhower, o círculo de controle, o framework SMART de metas, o diagrama radial de marca pessoal e o fluxo da metodologia STAR, estão em [Artefatos](../../../artifacts/README.md).

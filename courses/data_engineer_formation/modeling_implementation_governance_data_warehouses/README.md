@@ -4,7 +4,7 @@
 
 ## Tópicos cobertos
 
-- Modelagem dimensional, Data Warehouse, Data Mart, Data Lake e Lakehouse.
+- Modelagem dimensional, Data Warehouse e Data Mart, com referências a Data Lake e Lakehouse.
 - Estratégias de migração, integração, qualidade e observabilidade de dados.
 - Governança, segurança, privacidade, catálogo, metadados e linhagem.
 - Backup, recuperação de desastre, Reverse ETL e arquitetura de dados.
