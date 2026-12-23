@@ -19,7 +19,7 @@ arquitetura, exemplos e lembretes de prova ficam organizados por domínio técni
 | Certificação | Conteúdo | Acesso |
 |---|---|---|
 | **Databricks Machine Learning Practitioner Associate** | preparação de dados, features, modelos, avaliação e deployment | [Abrir notas](databricks/machine_learning_practitioner_associate/README.md) |
-| **Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)** | oito notas sobre ciclo de vida de ML, endpoints batch e tempo real, experimentos AutoML, avaliação responsável, command jobs, pipelines de componentes, tracking com MLflow e ajuste de hiperparâmetros no Azure | [Abrir notas](microsoft_azure/ai300_mlops_engineer_associate/README.md) |
+| **Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)** | nove notas sobre ciclo de vida de ML, versionamento com Git e GitHub Actions, endpoints batch e tempo real, experimentos AutoML, avaliação responsável, command jobs, pipelines de componentes, tracking com MLflow e ajuste de hiperparâmetros no Azure | [Abrir notas](microsoft_azure/ai300_mlops_engineer_associate/README.md) |
 
 ## Fluxo de preparação
 
