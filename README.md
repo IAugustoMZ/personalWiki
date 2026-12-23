@@ -120,7 +120,7 @@ flowchart LR
 ### Azure AI-300: sequência de estudo
 
 A trilha de [Machine Learning Operations Engineer Associate](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md)
-reúne oito notas, do ciclo de vida de ML à avaliação responsável, à execução de scripts, aos pipelines de componentes, ao tracking com MLflow e ao ajuste de hiperparâmetros:
+reúne nove notas, do ciclo de vida de ML e do versionamento com GitHub Actions à avaliação responsável, à execução de scripts, aos pipelines de componentes, ao tracking com MLflow e ao ajuste de hiperparâmetros:
 
 | Data | Conteúdo |
 |---|---|
@@ -132,6 +132,7 @@ reúne oito notas, do ciclo de vida de ML à avaliação responsável, à execu�
 | 07/12/2026 | [MLflow e ajuste de hiperparâmetros](certifications/microsoft_azure/ai300_mlops_engineer_associate/05_ai300_mlops_07122026.md) |
 | 08/12/2026 | [Early termination em sweep jobs](certifications/microsoft_azure/ai300_mlops_engineer_associate/06_ai300_mlops_08122026.md) |
 | 09/12/2026 | [Pipelines de machine learning com componentes e `@pipeline`](certifications/microsoft_azure/ai300_mlops_engineer_associate/07_ai300_mlops_09122026.md) |
+| 10/12/2026 | [Versionamento de ativos de ML e automação de treinamento com GitHub Actions](certifications/microsoft_azure/ai300_mlops_engineer_associate/08_ai300_mlops_10122026.md) |
 
 ## Site de documentação
 

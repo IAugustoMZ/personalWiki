@@ -1,6 +1,6 @@
 # Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)
 
-8 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination e pipelines de componentes.
+9 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, versionamento de código com Git e GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination e pipelines de componentes.
 
 ## Tópicos cobertos
 
@@ -21,6 +21,8 @@
 - Ajuste de hiperparâmetros com sweep jobs: espaços discretos e contínuos, amostragem grid, random, Sobol e Bayesian
 - Early termination em sweep jobs: políticas bandit, median stopping e truncation selection para encerrar trials com baixo desempenho
 - Pipelines de machine learning: componentes em sequência ou em paralelo, pipeline jobs, definição em YAML ou com o decorator `@pipeline` do Python SDK, e compute e datastore no nível do pipeline
+- Versionamento de ativos de ML: código de treinamento, definições de jobs e componentes e arquivos de ambiente no Git; dados, modelos registrados, logs e segredos fora do repositório, em AML, Azure Data Lake Storage, GitHub Secrets ou Azure Key Vault
+- Automação de treinamento com GitHub Actions: rastreabilidade entre cada versão do modelo e a alteração revisada e aprovada que a produziu
 
 ## Notas
 
@@ -34,6 +36,7 @@
 | 07/12/2026 | [05 — MLflow e ajuste de hiperparâmetros](05_ai300_mlops_07122026.md) | pesquisar experimentos e runs, definir espaços de busca e configurar sweep jobs |
 | 08/12/2026 | [06 — Early termination em sweep jobs](06_ai300_mlops_08122026.md) | encerrar trials com baixo desempenho usando políticas bandit, median stopping e truncation selection |
 | 09/12/2026 | [07 — Pipelines de machine learning](07_ai300_mlops_09122026.md) | componentes, pipeline jobs, definição com `@pipeline` e YAML, compute e datastore no pipeline |
+| 10/12/2026 | [08 — Versionamento e automação com GitHub Actions](08_ai300_mlops_10122026.md) | o que versionar no Git, o que fica em serviços dedicados e automação de treinamento |
 
 ## Relacionado
 
