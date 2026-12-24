@@ -1,6 +1,6 @@
 # Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)
 
-9 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, versionamento de código com Git e GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination e pipelines de componentes.
+10 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, versionamento de código com Git, trunk-based development e validações em pull requests com GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination e pipelines de componentes.
 
 ## Tópicos cobertos
 
@@ -23,6 +23,10 @@
 - Pipelines de machine learning: componentes em sequência ou em paralelo, pipeline jobs, definição em YAML ou com o decorator `@pipeline` do Python SDK, e compute e datastore no nível do pipeline
 - Versionamento de ativos de ML: código de treinamento, definições de jobs e componentes e arquivos de ambiente no Git; dados, modelos registrados, logs e segredos fora do repositório, em AML, Azure Data Lake Storage, GitHub Secrets ou Azure Key Vault
 - Automação de treinamento com GitHub Actions: rastreabilidade entre cada versão do modelo e a alteração revisada e aprovada que a produziu
+- Trunk-based development: branches curtas, pull requests como ponto de validação e branch protection com status checks obrigatórios como quality gate
+- Workflows do GitHub Actions: triggers (`push`, `pull-request`, `workflow-dispatch`, `schedule` e `repository-dispatch`), jobs, runners e steps
+- Conexão segura do GitHub Actions ao Azure Machine Learning: secrets e variables, service principals com privilégio mínimo e workload identity federation com OpenID Connect
+- Disparo de command jobs e pipeline jobs a partir de workflows, incluindo eventos originados no Azure, como Event Grid, com intermediários como Logic Apps ou Azure Functions
 
 ## Notas
 
@@ -37,6 +41,7 @@
 | 08/12/2026 | [06 — Early termination em sweep jobs](06_ai300_mlops_08122026.md) | encerrar trials com baixo desempenho usando políticas bandit, median stopping e truncation selection |
 | 09/12/2026 | [07 — Pipelines de machine learning](07_ai300_mlops_09122026.md) | componentes, pipeline jobs, definição com `@pipeline` e YAML, compute e datastore no pipeline |
 | 10/12/2026 | [08 — Versionamento e automação com GitHub Actions](08_ai300_mlops_10122026.md) | o que versionar no Git, o que fica em serviços dedicados e automação de treinamento |
+| 11/12/2026 | [09 — Validações em pull requests e triggers do GitHub Actions](09_ai300_mlops_11122026.md) | trunk-based development, required status checks, workflows e jobs, autenticação com OIDC e disparo de jobs e pipelines no AML |
 
 ## Relacionado
 
