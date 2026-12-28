@@ -1,6 +1,6 @@
 # Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)
 
-10 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, versionamento de código com Git, trunk-based development e validações em pull requests com GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination e pipelines de componentes.
+11 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, versionamento de código com Git, trunk-based development e validações em pull requests com GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination, pipelines de componentes e deployment, promoção e rollback de modelos em endpoints online.
 
 ## Tópicos cobertos
 
@@ -27,6 +27,7 @@
 - Workflows do GitHub Actions: triggers (`push`, `pull-request`, `workflow-dispatch`, `schedule` e `repository-dispatch`), jobs, runners e steps
 - Conexão segura do GitHub Actions ao Azure Machine Learning: secrets e variables, service principals com privilégio mínimo e workload identity federation com OpenID Connect
 - Disparo de command jobs e pipeline jobs a partir de workflows, incluindo eventos originados no Azure, como Event Grid, com intermediários como Logic Apps ou Azure Functions
+- Deployment em endpoints online: registro de versões no MLflow, managed online endpoints com deployments que dividem o tráfego (blue-green), GitHub environments com regras de proteção para promoção em produção, rollback por alteração de tráfego e monitoramento com Azure Monitor e model monitoring (data drift, prediction drift, qualidade dos dados e feature attribution drift)
 
 ## Notas
 
@@ -42,6 +43,7 @@
 | 09/12/2026 | [07 — Pipelines de machine learning](07_ai300_mlops_09122026.md) | componentes, pipeline jobs, definição com `@pipeline` e YAML, compute e datastore no pipeline |
 | 10/12/2026 | [08 — Versionamento e automação com GitHub Actions](08_ai300_mlops_10122026.md) | o que versionar no Git, o que fica em serviços dedicados e automação de treinamento |
 | 11/12/2026 | [09 — Validações em pull requests e triggers do GitHub Actions](09_ai300_mlops_11122026.md) | trunk-based development, required status checks, workflows e jobs, autenticação com OIDC e disparo de jobs e pipelines no AML |
+| 14/12/2026 | [10 — Deployment, promoção e rollback com GitHub Actions](10_ai300_mlops_14122026.md) | registro de modelos MLflow, managed online endpoints, GitHub environments, blue-green deployment, rollback e monitoramento de predições |
 
 ## Relacionado
 
