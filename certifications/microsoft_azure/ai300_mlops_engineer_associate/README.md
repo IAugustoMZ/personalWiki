@@ -1,6 +1,6 @@
 # Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)
 
-12 notas sobre operacionalização de modelos de machine learning e de agentes de IA generativa no Azure: ciclo de vida de ML, versionamento de código com Git, trunk-based development e validações em pull requests com GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination, pipelines de componentes e deployment, promoção e rollback de modelos em endpoints online, e GenAIOps: ciclo de vida, especificação, avaliação e otimização de agentes com modelos de linguagem, RAG, fine-tuning e ferramentas do Azure.
+13 notas sobre operacionalização de modelos de machine learning e de agentes de IA generativa no Azure: ciclo de vida de ML, versionamento de código com Git, trunk-based development e validações em pull requests com GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination, pipelines de componentes e deployment, promoção e rollback de modelos em endpoints online, e GenAIOps: ciclo de vida, especificação, avaliação e otimização de agentes com modelos de linguagem, RAG, fine-tuning e ferramentas do Azure.
 
 ## Tópicos cobertos
 
