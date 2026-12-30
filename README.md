@@ -120,7 +120,7 @@ flowchart LR
 ### Azure AI-300: sequência de estudo
 
 A trilha de [Machine Learning Operations Engineer Associate](certifications/microsoft_azure/ai300_mlops_engineer_associate/README.md)
-reúne onze notas, do ciclo de vida de ML e do versionamento com GitHub Actions às validações de pull request e à avaliação responsável, à execução de scripts, aos pipelines de componentes, ao tracking com MLflow, ao ajuste de hiperparâmetros e à promoção e ao monitoramento de modelos em endpoints:
+reúne treze notas, do ciclo de vida de ML e do versionamento com GitHub Actions às validações de pull request e à avaliação responsável, à execução de scripts, aos pipelines de componentes, ao tracking com MLflow, ao ajuste de hiperparâmetros, à promoção e ao monitoramento de modelos em endpoints e à operacionalização de agentes de IA generativa (GenAIOps):
 
 | Data | Conteúdo |
 |---|---|
@@ -135,6 +135,8 @@ reúne onze notas, do ciclo de vida de ML e do versionamento com GitHub Actions 
 | 10/12/2026 | [Versionamento de ativos de ML e automação de treinamento com GitHub Actions](certifications/microsoft_azure/ai300_mlops_engineer_associate/08_ai300_mlops_10122026.md) |
 | 11/12/2026 | [Validações em pull requests, triggers do GitHub Actions e jobs no Azure Machine Learning](certifications/microsoft_azure/ai300_mlops_engineer_associate/09_ai300_mlops_11122026.md) |
 | 14/12/2026 | [Deployment, promoção e rollback com GitHub Actions, GitHub environments e monitoramento de predições](certifications/microsoft_azure/ai300_mlops_engineer_associate/10_ai300_mlops_14122026.md) |
+| 15/12/2026 | [GenAIOps: especificação, avaliação e otimização de agentes com RAG e fine-tuning](certifications/microsoft_azure/ai300_mlops_engineer_associate/11_ai300_mlops_15122026.md) |
+| 16/12/2026 | [GenAIOps: ciclo de vida e ferramentas do Azure para agentes](certifications/microsoft_azure/ai300_mlops_engineer_associate/12_ai300_mlops_16122026.md) |
 
 ## Site de documentação
 

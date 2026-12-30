@@ -1,6 +1,6 @@
 # Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)
 
-11 notas sobre operacionalização de modelos de machine learning no Azure: ciclo de vida de ML, versionamento de código com Git, trunk-based development e validações em pull requests com GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination, pipelines de componentes e deployment, promoção e rollback de modelos em endpoints online.
+13 notas sobre operacionalização de modelos de machine learning e de agentes de IA generativa no Azure: ciclo de vida de ML, versionamento de código com Git, trunk-based development e validações em pull requests com GitHub Actions, ingestão de dados, opções de treinamento, endpoints, experimentos AutoML, avaliação responsável, execução de scripts como command jobs, tracking com MLflow, ajuste de hiperparâmetros com early termination, pipelines de componentes e deployment, promoção e rollback de modelos em endpoints online, e GenAIOps: ciclo de vida, especificação, avaliação e otimização de agentes com modelos de linguagem, RAG, fine-tuning e ferramentas do Azure.
 
 ## Tópicos cobertos
 
@@ -28,6 +28,8 @@
 - Conexão segura do GitHub Actions ao Azure Machine Learning: secrets e variables, service principals com privilégio mínimo e workload identity federation com OpenID Connect
 - Disparo de command jobs e pipeline jobs a partir de workflows, incluindo eventos originados no Azure, como Event Grid, com intermediários como Logic Apps ou Azure Functions
 - Deployment em endpoints online: registro de versões no MLflow, managed online endpoints com deployments que dividem o tráfego (blue-green), GitHub environments com regras de proteção para promoção em produção, rollback por alteração de tráfego e monitoramento com Azure Monitor e model monitoring (data drift, prediction drift, qualidade dos dados e feature attribution drift)
+- GenAIOps: especificação de agentes (propósito, prompt sugerido, capacidades, avaliação e dados de teste), escolha de modelo, grounding com RAG ou fine-tuning e otimização iterativa contra uma rubrica de avaliação
+- Ciclo de vida do GenAIOps (loops de exploração, construção, operacionalização e gestão) e ferramentas do Azure: Azure Developer CLI, Foundry, Foundry IQ, Fabric Eventhouse, Azure AI Evaluation SDK, Microsoft Foundry Content Safety, Microsoft Agent Framework, tracing e monitoramento com Azure Monitor e Application Insights
 
 ## Notas
 
@@ -44,6 +46,8 @@
 | 10/12/2026 | [08 — Versionamento e automação com GitHub Actions](08_ai300_mlops_10122026.md) | o que versionar no Git, o que fica em serviços dedicados e automação de treinamento |
 | 11/12/2026 | [09 — Validações em pull requests e triggers do GitHub Actions](09_ai300_mlops_11122026.md) | trunk-based development, required status checks, workflows e jobs, autenticação com OIDC e disparo de jobs e pipelines no AML |
 | 14/12/2026 | [10 — Deployment, promoção e rollback com GitHub Actions](10_ai300_mlops_14122026.md) | registro de modelos MLflow, managed online endpoints, GitHub environments, blue-green deployment, rollback e monitoramento de predições |
+| 15/12/2026 | [11 — GenAIOps: especificação, avaliação e otimização de agentes](11_ai300_mlops_15122026.md) | definição de agentes, escolha de modelo, RAG, fine-tuning e otimização contra uma rubrica de avaliação |
+| 16/12/2026 | [12 — GenAIOps: ciclo de vida e ferramentas do Azure](12_ai300_mlops_16122026.md) | loops de exploração, construção, operacionalização e gestão, ferramentas do Azure para RAG, fine-tuning, avaliação, segurança e monitoramento |
 
 ## Relacionado
 
