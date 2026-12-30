@@ -136,6 +136,7 @@ reúne doze notas, do ciclo de vida de ML e do versionamento com GitHub Actions 
 | 11/12/2026 | [Validações em pull requests, triggers do GitHub Actions e jobs no Azure Machine Learning](certifications/microsoft_azure/ai300_mlops_engineer_associate/09_ai300_mlops_11122026.md) |
 | 14/12/2026 | [Deployment, promoção e rollback com GitHub Actions, GitHub environments e monitoramento de predições](certifications/microsoft_azure/ai300_mlops_engineer_associate/10_ai300_mlops_14122026.md) |
 | 15/12/2026 | [GenAIOps: especificação, avaliação e otimização de agentes com RAG e fine-tuning](certifications/microsoft_azure/ai300_mlops_engineer_associate/11_ai300_mlops_15122026.md) |
+| 16/12/2026 | [GenAIOps: ciclo de vida e ferramentas do Azure para agentes](certifications/microsoft_azure/ai300_mlops_engineer_associate/12_ai300_mlops_16122026.md) |
 
 ## Site de documentação
 

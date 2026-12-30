@@ -18,6 +18,7 @@
 | **Arquitetura de dados** | lakehouse, data mesh, data warehouse, pipelines e sistemas distribuídos |
 | **Databricks e ML** | Delta Lake, Unity Catalog, embeddings, serving e ciclo de vida de modelos |
 | **Azure Machine Learning** | pipelines de componentes e fluxos de operacionalização do AI-300 |
+| **GenAIOps** | ciclo de vida de aplicações de IA generativa comparado a DevOps e MLOps |
 | **Governança e processos** | ciclo de DataOps, observabilidade, mudança e estratégia |
 | **Carreira e desenvolvimento** | ikigai, matriz de Eisenhower, SMART, controle e marca pessoal |
 | **Comunicação** | perfis, frameworks e fluxos de comunicação |
